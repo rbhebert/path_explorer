@@ -24,7 +24,7 @@ button.ghost { background: transparent; color: var(--accent); }
 button:hover { filter: brightness(1.08); }
 button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
-/* header */
+
 .top { position: sticky; top: 0; z-index: 5; background: var(--panel); border-bottom: 1px solid var(--line);
   display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; padding: 10px 22px 0; flex-wrap: wrap; }
 .top h1 { font-size: 1.25rem; margin: 0; }
@@ -35,7 +35,7 @@ button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px s
 .tabs button.on { color: var(--ink); border-bottom-color: var(--accent); font-weight: 600; }
 #loading, #nosupport { padding: 40px; text-align: center; color: var(--muted); }
 
-/* explore layout */
+
 #tab-explore:not([hidden]) { display: grid; grid-template-columns: 330px 1fr; gap: 0; min-height: calc(100vh - 70px); }
 .filters { border-right: 1px solid var(--line); background: var(--panel); padding: 14px 16px 40px; overflow-y: auto;
   max-height: calc(100vh - 70px); position: sticky; top: 70px; }
@@ -104,7 +104,7 @@ table.grid td.cell:hover { outline: 1px solid var(--accent); }
 .pager { display: flex; gap: 6px; justify-content: center; margin-top: 14px; align-items: center; }
 .empty { color: var(--muted); padding: 20px 0; }
 
-/* docs */
+
 .tab.doc { max-width: 900px; margin: 0 auto; padding: 18px 24px 80px; }
 .tab.doc h2 { font-size: 1.35rem; }
 .tab.doc h3 { margin-top: 1.6em; }
@@ -127,7 +127,7 @@ table.codes td, table.codes th { border-bottom: 1px solid var(--line); padding: 
 table.codes td.n { text-align: right; font-variant-numeric: tabular-nums; color: var(--muted); }
 table.codes a { cursor: pointer; font-family: ui-monospace, Menlo, monospace; }
 
-/* detail dialog */
+
 dialog#detail { width: min(1100px, 95vw); max-height: 92vh; border: none; border-radius: 10px; padding: 0; box-shadow: 0 10px 40px rgba(0,0,0,.25); }
 dialog#detail::backdrop { background: rgba(20, 24, 30, .45); }
 #detail-body { padding: 16px 22px 26px; }
@@ -161,11 +161,9 @@ table.wv tr.match td:first-child { box-shadow: inset 3px 0 0 var(--accent); }
   .kv { grid-template-columns: 1fr; }
 }
 
-/* Notice: a bar fixed to the bottom of the window on every tab; the full citation sits
-   at the end of the page and on the How it was built tab. */
+
 :root { --notice-h: 44px; }
-/* Room below the citation footer: the fixed notice bar plus a gap. --notice-h is set from the
-   bar's real height in app.js (the text wraps to more lines on narrow windows). */
+
 body { padding-bottom: calc(var(--notice-h) + 28px); }
 #tab-explore:not([hidden]) { min-height: calc(100vh - 70px - var(--notice-h)); }
 .filters { max-height: calc(100vh - 70px - var(--notice-h)); }
@@ -178,7 +176,7 @@ footer.cite-foot .quote { color: #777; }
 .sub { color: #7a5a1c !important; }
 @media (max-width: 800px) { :root { --notice-h: 76px; } }
 
-/* restricted-use marks and data-files tables */
+
 .badge.ruf { background: #eef2f7; color: #43536b; border: 1px dashed #8796ad; }
 .wstrip span.ruf { border-style: dashed; }
 table.grid { border-collapse: collapse; font-size: 0.82rem; margin: 6px 0 14px; display: block; overflow-x: auto; }
@@ -189,14 +187,14 @@ table.grid td.cite { text-align: left; white-space: normal; min-width: 18rem; }
 #files ul.labels { columns: 2; font-size: 0.8rem; color: #444; max-height: 18rem; overflow-y: auto; }
 #files a[data-rufw] { cursor: pointer; }
 
-/* wave dates under the wave selector */
+
 details.wave-dates { font-size: 0.78rem; margin-top: 6px; }
 details.wave-dates summary { cursor: pointer; color: var(--muted, #555); }
 details.wave-dates table { border-collapse: collapse; margin: 4px 0; }
 details.wave-dates th { text-align: left; padding: 1px 8px 1px 0; font-weight: 600; }
 details.wave-dates td { padding: 1px 0; }
 details.wave-dates tr.special { font-style: italic; color: #666; }
-/* Special collections (4.5, 5.5, ATS, 7.5): italic labels in the wave strip and coverage grid. */
+
 .wstrip span { width: auto; min-width: 26px; padding: 0 2px; }
 .wstrip span.special, table.grid th.special { font-style: italic; }
 .badge.s-biomarker { background: #fbeaea; color: #8a2f2f; }
@@ -222,7 +220,6 @@ a.ref { cursor: pointer; text-decoration: underline dotted; }</style>
 <div id="loading">Loading the documentation tables…</div>
 <div id="nosupport" hidden>This browser can't decompress the embedded data (it needs DecompressionStream: Chrome 80+, Firefox 113+, Safari 16.4+).</div>
 
-<!-- ======================= Explore ======================= -->
 <section id="tab-explore" class="tab on" hidden>
   <aside class="filters" aria-label="Filters">
     <div class="fgroup">
@@ -278,14 +275,12 @@ a.ref { cursor: pointer; text-decoration: underline dotted; }</style>
   </div>
 </section>
 
-<!-- ======================= Presets ======================= -->
 <section id="tab-presets" class="tab doc" hidden>
   <h2>Preset searches</h2>
   <p>Starting points for common questions: products and devices, flavors and the use they refer to, use-status building blocks, topics, and skip-pattern and data problems. Each opens the Explore tab with its filters set; change them from there. Presets marked <span class="tag lit">literature</span> follow coding choices in the papers listed under References on the How it was built tab.</p>
   <div id="presets"></div>
 </section>
 
-<!-- ======================= Examples ======================= -->
 <section id="tab-examples" class="tab doc" hidden>
   <h2>Worked examples</h2>
   <p>Short questions answered with the explorer. Each button sets the filters or opens the item it talks about.</p>
@@ -337,7 +332,6 @@ a.ref { cursor: pointer; text-decoration: underline dotted; }</style>
   </article>
 </section>
 
-<!-- ======================= Method ======================= -->
 <section id="tab-method" class="tab doc" hidden>
   <h2>How it was built</h2>
   <p>Everything here comes from the documentation-only bundles of six PATH Study releases (listed under Citations below): codebooks, annotated questionnaires, the user guide, nonresponse reports, crosswalks, and the brand guide of the public-use files, and the codebooks of the restricted-use, biomarker, and linkage files. There are no PATH microdata.</p>
@@ -397,14 +391,12 @@ a.ref { cursor: pointer; text-decoration: underline dotted; }</style>
   <p>Built by <span data-meta="author"></span><span id="author-link"></span>. Please report any issues, errors in the tables, or feature suggestions through the contact details on that website.</p>
 </section>
 
-<!-- ======================= Data files ======================= -->
 <section id="tab-files" class="tab doc" hidden>
   <h2>Data files: sample, biomarkers, restricted-use files</h2>
   <p>What the other PATH Study releases add, read from their codebooks (no model output). The restricted-use and biomarker <em>data</em> need a data use agreement with ICPSR; their documentation is public.</p>
   <div id="files"></div>
 </section>
 
-<!-- ======================= Codes ======================= -->
 <section id="tab-codes" class="tab doc" hidden>
   <h2>Codes</h2>
   <p>The code lists used for the model tags, with the number of items carrying each code. Click a code to search for it.</p>
@@ -47336,27 +47328,13 @@ lT617X3sjh5fH0+O1tv596eX77SE5Oj8239H/AerJFlv50fnmq5pJ0e+t3w5Ou93LFqWEor0
 IhG92zETEU0Q0WKRjjGIRMy+LojoCYrWTUQ6osh7IxLqmlo/EupZXUEoFtH1TifG0QeiSIKj
 G50YxzR6gtBwMo6EBpYeyVhix81IwOgkvrF0QxCxYhG9G7emb4q9spLWGFovFrIGogP7sUjf
 MGKcXvf18fX1f5ultaQ=</script>
-<script>// PATH Study documentation explorer (built into output/explorer/index.html by
-// code/path_docs/13_build_explorer.R). Plain JavaScript, no libraries, no network.
-//
-// Data: one zlib-compressed JSON object embedded as base64 in <script id="data">:
-//   meta     counts for the documentation pages
-//   codes    code lists (codes + descriptions) from code/utils/path_taxonomy.R
-//   strings  distinct strings; text columns hold 0-based indices into it (-1 = none)
-//   vars     one entry per variable, column-wise (see 13_build_explorer.R)
-//   changes  one entry per wave-to-wave change in ASK text (06 and 10), column-wise
-// Waves: D.meta.waves lists them in calendar order (1-8 and the special collections 4.5,
-// 5.5, ATS, 7.5); data columns hold a wave as its 0-based index there, the filter state and
-// the URL as its label ("4.5", "ATS").
-// An item is a survey file (audience) x stem. Filters select variables; an item is shown
-// if any of its variables match, and its "waves" are the waves of matching variables.
-"use strict";
+<script>"use strict";
 
-let WAVES = [];   // wave labels, from D.meta.waves
+let WAVES = [];
 const PRIMARY = ["1", "2", "3", "4", "5", "6", "7", "8"];
-const wlab = (w) => (w === "ATS" ? "ATS" : "W" + w);              // short label of a wave label
-const wname = (w) => (w === "ATS" ? "PATH-ATS" : "Wave " + w);   // long label
-const wk = (k) => WAVES[k];                                        // data index -> label
+const wlab = (w) => (w === "ATS" ? "ATS" : "W" + w);
+const wname = (w) => (w === "ATS" ? "PATH-ATS" : "Wave " + w);
+const wk = (k) => WAVES[k];
 const sortWaves = (ws) => [...ws].sort((a, b) => WAVES.indexOf(a) - WAVES.indexOf(b));
 const PAGE_SIZE = 50;
 const SUBSTANTIVE = ["narrowed", "broadened", "redefined", "mixed"];
@@ -47367,7 +47345,6 @@ const GROUP_DESC = {
   mint_menthol: "menthol, mint, or cooling (three-way grouping)",
   other_non_tobacco: "any other non-tobacco flavor (three-way grouping)"
 };
-// Facets: state key, code list in D.codes, title, note shown under the title.
 const FACETS = [
   { key: "products", list: "products", title: "Product (broad)", note: "Topic tags from step 4." },
   { key: "domains", list: "domains", title: "Topic domain", note: "Topic tags from step 4." },
@@ -47425,13 +47402,13 @@ const PRESETS = [
   ]}
 ];
 
-let D;            // decoded data
-let V;            // per-variable helpers
-let ITEMS = [];   // items: {key, aud, stem, survey, vars: [i], changes: [j], ctypes: Set}
-let S = {};       // filter state
-let VIEW = { tab: "explore", item: null };   // open tab, and the key ("adult|AA0100NP") of an open item record
+let D;
+let V;
+let ITEMS = [];
+let S = {};
+let VIEW = { tab: "explore", item: null };
 const TABS = ["explore", "presets", "examples", "files", "codes", "method"];
-let RESULT = { items: [], hits: new Map() };   // hits: item index -> matched variable indices
+let RESULT = { items: [], hits: new Map() };
 const $ = (sel) => document.querySelector(sel);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const str = (i) => (i == null || i < 0 ? "" : D.strings[i]);
@@ -47442,7 +47419,6 @@ function emptyState() {
     sort: "first", page: 0 };
 }
 
-// ---- loading ------------------------------------------------------------------------------
 async function loadData() {
   const b64 = document.getElementById("data").textContent.trim();
   const bin = Uint8Array.from(atob(b64), (c) => c.charCodeAt(0));
@@ -47461,7 +47437,6 @@ function prepare() {
     V.groups[i] = [...gs];
     V.hay[i] = (str(v.var[i]) + " " + str(v.stem[i]) + " " + str(v.label[i])).toLowerCase();
   }
-  // items
   const byKey = new Map();
   for (let i = 0; i < n; i++) {
     const key = str(v.aud[i]) + "|" + str(v.stem[i]);
@@ -47477,7 +47452,7 @@ function prepare() {
   const c = D.changes;
   for (let j = 0; j < c.from.length; j++) {
     const k = idx.get(str(c.aud[j]) + "|" + str(c.stem[j]));
-    if (k === undefined) continue;   // changes of items outside the tagged variables
+    if (k === undefined) continue;
     ITEMS[k].changes.push(j); ITEMS[k].ctypes.add(c.type[j]);
   }
   ITEMS.byKey = idx;
@@ -47490,8 +47465,6 @@ function fullHay() {
     str(v.iask[i]) + " " + str(v.tterms[i]) + " " + str(v.fterms[i])).toLowerCase());
 }
 
-// ---- filtering ----------------------------------------------------------------------------
-// Release codes: 0 public, 1 restricted-use questionnaire files, 2 biomarker files (restricted-use).
 const isRestricted = (i) => D.vars.release[i][0] !== 0;
 const isBiomarker = (i) => D.vars.release[i][0] === 2;
 function codesOf(key, i) {
@@ -47509,7 +47482,6 @@ function selIdx(key) {
   const codes = f.list ? D.codes[f.list].codes : GROUPS;
   return S[key].map((c) => codes.indexOf(c)).filter((k) => k >= 0);
 }
-// Variables passing keyword, survey, wave and flag filters.
 function baseVars() {
   const v = D.vars, out = [];
   const terms = S.q.toLowerCase().split(/\s+/).filter(Boolean);
@@ -47577,7 +47549,6 @@ function sortItems() {
   }[S.sort] || cmpStem;
   RESULT.items.sort(by);
 }
-// Item counts per code for one facet, under all other filters.
 function facetCounts(f) {
   const counts = new Map();
   for (const i of RESULT.base) {
@@ -47590,14 +47561,6 @@ function facetCounts(f) {
   return counts;
 }
 
-// ---- state <-> URL hash ---------------------------------------------------------------------
-// Navigation (Dec 5, 2026): the hash holds the filters, the tab (tab=files) and an open item
-// record (item=adult|AA0100NP). Every step a user would want to undo adds a browser-history
-// entry: a tab, a filter or preset, a page of results, opening a record. Typing in the
-// keyword box replaces the entry after the first keystroke, so Back doesn't step through
-// letters. Back and Forward re-render from the URL (popstate): the tab, the filters, and the
-// record opening or closing. Closing a record the user opened goes back one entry, so Back
-// afterwards doesn't reopen it.
 const ARRAY_KEYS = ["surveys", "waves", "products", "domains", "types", "flavors", "groups", "references", "measures", "nicotine", "changes", "release"];
 const FLAG_KEYS = ["qfull", "wavesAll", "defs", "fgen", "serr", "derr"];
 function toHash() {
@@ -47615,10 +47578,9 @@ function viewFromHash(h) {
   const p = new URLSearchParams(h.replace(/^#/, ""));
   return { tab: TABS.includes(p.get("tab")) ? p.get("tab") : "explore", item: p.get("item") || null };
 }
-// Write the current state to the URL: a new history entry (push) or in place.
 function writeUrl(push, state) {
   const h = toHash(), url = h ? "#" + h : location.pathname + location.search;
-  if (push && location.hash.replace(/^#/, "") === h) return;   // nothing changed: no duplicate entry
+  if (push && location.hash.replace(/^#/, "") === h) return;
   if (push) history.pushState(state || null, "", url); else history.replaceState(state || null, "", url);
 }
 function fromHash(h) {
@@ -47630,7 +47592,6 @@ function fromHash(h) {
   if (p.get("page")) s.page = Number(p.get("page")) || 0;
   return s;
 }
-// A filter change: a new history entry unless opts.replace (keyword typing).
 function setState(patch, opts = {}) {
   S = Object.assign(S, patch);
   if (!("page" in patch)) S.page = 0;
@@ -47641,7 +47602,7 @@ function setState(patch, opts = {}) {
 }
 function applyPreset(s) {
   S = Object.assign(emptyState(), s);
-  S.waves = S.waves.map(String);   // presets may give waves as numbers
+  S.waves = S.waves.map(String);
   VIEW = { tab: "explore", item: null };
   writeUrl(true);
   showTab("explore");
@@ -47655,7 +47616,6 @@ function goTab(name) {
   window.scrollTo(0, 0);
 }
 
-// ---- rendering: filters -------------------------------------------------------------------------
 function renderChipsSelect(el, values, key, labelFn, titleFn) {
   el.innerHTML = values.map((x) => `<button type="button" data-v="${esc(x)}" class="${S[key].includes(x) ? "on" : ""}"${titleFn ? ` title="${esc(titleFn(x))}"` : ""}>${esc(labelFn ? labelFn(x) : x)}</button>`).join("");
   el.onclick = (e) => {
@@ -47665,7 +47625,6 @@ function renderChipsSelect(el, values, key, labelFn, titleFn) {
     setState({ [key]: key === "waves" ? sortWaves(cur) : cur });
   };
 }
-// Facets start collapsed (the author's choice); one opens when clicked or when it has a selection.
 const openFacets = new Set();
 const facetQuery = {};
 function renderFacets() {
@@ -47720,7 +47679,6 @@ function renderActive() {
   };
 }
 
-// ---- rendering: results -----------------------------------------------------------------------------
 function renderCoverage() {
   const v = D.vars, cnt = {};
   for (const [k, vs] of RESULT.hits) {
@@ -47791,18 +47749,15 @@ function renderList() {
 }
 function update() {
   run();
-  if (document.activeElement !== $("#q")) $("#q").value = S.q;   // don't move the cursor while typing
+  if (document.activeElement !== $("#q")) $("#q").value = S.q;
   $("#qfull").checked = !!S.qfull; $("#wavesAll").checked = !!S.wavesAll; $("#defs").checked = !!S.defs;
   $("#fgen").checked = !!S.fgen; $("#serr").checked = !!S.serr; $("#derr").checked = !!S.derr;
   $("#sort").value = S.sort;
-  // Survey chips: adult, youth, parent. The ever/never reference files and the few youth/parent
-  // items of neither kind have no chip (the author's choice); they show when no survey is chosen.
-  renderChipsSelect($("#f-surveys"), D.meta.surveys.filter((s) => !["youth/parent other", "ever/never reference"].includes(s)), "surveys");   // adult, youth, parent, biomarker
+  renderChipsSelect($("#f-surveys"), D.meta.surveys.filter((s) => !["youth/parent other", "ever/never reference"].includes(s)), "surveys");
   renderChipsSelect($("#f-waves"), WAVES, "waves", wlab, (w) => waveSpan(w, true));
   renderFacets(); renderActive(); renderCoverage(); renderList();
 }
 
-// ---- item record -------------------------------------------------------------------------------------
 function openItem(k, matched, opts = {}) {
   const it = ITEMS[k], v = D.vars, c = D.changes, ct = D.codes.change_types.codes;
   const hit = new Set(matched || (RESULT.hits.get(k) || []));
@@ -47813,7 +47768,7 @@ function openItem(k, matched, opts = {}) {
   const prod = unionCodes(it.vars, "products").map((x) => D.codes.products.codes[x]).join(", ");
   const dom = unionCodes(it.vars, "domains").map((x) => D.codes.domains.codes[x]).join(", ");
   const tagged = vs.filter((i) => v.tagged[i]);
-  const lm = vs.filter((i) => v.lmatch[i]);   // topic tags copied by label (05, special collections)
+  const lm = vs.filter((i) => v.lmatch[i]);
   const tfTable = tagged.length ? `<div class="d-sec"><h3>Product types, flavors, use <span class="tag model">model tag</span></h3>
     <table class="wv"><thead><tr><th>wave</th><th>variable</th><th>types</th><th>flavors</th><th>use reference</th><th>use measure</th><th>nicotine</th><th>words in the item</th></tr></thead><tbody>` +
     tagged.map((i) => `<tr class="${hit.has(i) ? "match" : ""}"><td>${wlab(wk(v.wave[i]))}</td><td><code>${esc(str(v.var[i]))}</code></td>
@@ -47857,7 +47812,6 @@ function openItem(k, matched, opts = {}) {
   dlg.scrollTop = 0;
   $("#d-close").onclick = () => dlg.close();
   if (!opts.fromUrl && VIEW.item !== it.key) {
-    // A record opened from another record replaces it, so Back returns to the list.
     const replace = !!VIEW.item;
     VIEW.item = it.key;
     writeUrl(!replace, { item: 1 });
@@ -47865,7 +47819,6 @@ function openItem(k, matched, opts = {}) {
   $("#d-copy").onclick = () => copy(it.stem);
 }
 
-// ---- wave dates (user guide Table 1.2) -------------------------------------------------------------------
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const shortDate = (d) => MONTHS[Number(d.slice(5, 7)) - 1] + " " + d.slice(0, 4);
 const longDate = (d) => `${MONTHS[Number(d.slice(5, 7)) - 1]} ${Number(d.slice(8, 10))}, ${d.slice(0, 4)}`;
@@ -47881,7 +47834,6 @@ function renderWaveDates() {
     `</table><div class="cite">Special collections (4.5, 5.5, PATH-ATS, 7.5) in italics.${D.meta.wave_dates.filter((r) => r.footnote_text).map((r) => ` *${esc(r.footnote_text)}`).join("")} Source: user guide Table 1.2, PDF p. ${D.meta.wave_dates[0].pdf_page}.</div>`;
 }
 
-// ---- data files tab ------------------------------------------------------------------------------------
 function renderFiles() {
   const P = D.panels, sp = P.sample, W = sp.wave_order, fmt = (x) => (x == null ? "" : Number(x).toLocaleString());
   const wl = (w) => (w === "ATS" ? "ATS" : "W" + w);
@@ -47892,7 +47844,6 @@ function renderFiles() {
   const files = `<table class="grid"><thead>${head}</thead><tbody>` + sp.files.map((f) =>
     `<tr><th>${esc(f.what)}</th>${W.map((w) => `<td title="${esc(f.detail[w] || "")}">${fmt(f.n[w])}</td>`).join("")}</tr>`).join("") + "</tbody></table>";
   const kv = (o) => Object.entries(o).map(([k, x]) => `${esc(k)}: ${fmt(x)}`).join(" · ");
-  // biomarkers: panel x wave, records per lab-panel file (summed over biomarker cores)
   const bp = P.biomarker.filter((b) => b.kind === "panel");
   const pname = (b) => b.panel.replace(/\s*-\s*Wave \d Biomarker Core\s*-?\s*/, " ").replace(/\s+/g, " ").trim();
   const names = [...new Set(bp.map((b) => (b.specimen.replace(/^(Adult|Youth) /, "")) + " · " + pname(b)))].sort();
@@ -47932,7 +47883,6 @@ function renderFiles() {
     const b = e.target.closest("a[data-bio]"); if (b) applyPreset({ surveys: ["biomarker"] }); };
 }
 
-// ---- docs tabs ----------------------------------------------------------------------------------------
 function renderPresets() {
   const countFor = (s) => { const save = S; S = Object.assign(emptyState(), s); run(); const n = RESULT.items.length; S = save; return n; };
   $("#presets").innerHTML = PRESETS.map((g, gi) => `<div class="preset-group"><h3>${esc(g.group)}</h3><div class="preset-grid">` +
@@ -47968,21 +47918,14 @@ function fillMeta() {
     const u = D.meta[el.dataset.metaHref];
     if (u) { el.href = u; el.textContent = u; }
   });
-  // Code paths become links when the build sets a public code URL (CODE_URL in
-  // 13_build_explorer.R); otherwise they stay plain text.
-  // Citations of every ICPSR study used (13_build_explorer.R, CITED), from the bundles' manifests.
   const cite1 = (c) => `${esc(c.citation)} <a href="${esc(c.doi_url)}">${esc(c.doi_url)}</a>`;
   $("#citations").innerHTML = D.meta.citations.map((c) => `<li>${cite1(c)}<br><span class="cite">Used for: ${esc(c.used_for)}.</span></li>`).join("");
   $("#foot-citations").innerHTML = D.meta.citations.map((c) => cite1(c) + ".").join(" ");
-  // Papers cited for coding choices (LITERATURE in path_taxonomy.R). In-text mentions are
-  // <a class="ref" data-ref="k"> without href (a "#" link would be read as filters).
   $("#references").innerHTML = D.meta.references.map((r, k) => `<li id="ref-${k}">${esc(r.reference)} <a href="${esc(r.doi)}">${esc(r.doi)}</a><br><span class="cite">Used for: ${esc(r.used_for)}.</span></li>`).join("");
-  // Documentation PDFs and pages (counted by the builder from the manifest and pdfinfo).
   const pc = D.meta.pdf_counts, n = (x) => Number(x).toLocaleString();
   $("#pdf-counts").innerHTML = `<p>The six bundles hold ${n(pc.registered.pdfs)} documentation PDFs with ${n(pc.registered.pages)} pages (${n(pc.distinct.pdfs)} distinct files, ${n(pc.distinct.pages)} pages, once identical copies are accounted for). The pipeline reads ${n(pc.read.pdfs)} of them, ${n(pc.read.pages)} pages:</p>
     <table class="grid"><thead><tr><th>documents</th><th>PDFs</th><th>pages</th></tr></thead><tbody>${pc.by_use.map((u) => `<tr><th>${esc(u.use)}</th><td>${n(u.pdfs)}</td><td>${n(u.pages)}</td></tr>`).join("")}</tbody></table>
     <p class="cite">Not read: Spanish questionnaires and showcards, consent forms, the restricted-use questionnaires, and other copies of the user guide.</p>`;
-  // Author's website: shown only when set in 13_build_explorer.R (AUTHOR_URL).
   if (typeof D.meta.author_url === "string" && D.meta.author_url) {
     const a = document.createElement("a"); a.href = D.meta.author_url; a.textContent = D.meta.author_url;
     const box = $("#author-link"); box.textContent = " ("; box.appendChild(a); box.appendChild(document.createTextNode(")"));
@@ -48007,7 +47950,6 @@ function toast(msg) {
   document.body.appendChild(t); setTimeout(() => t.remove(), 1800);
 }
 
-// ---- export --------------------------------------------------------------------------------------------
 function csv(rows) {
   return rows.map((r) => r.map((x) => { const s = String(x ?? ""); return /[",\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; }).join(",")).join("\n");
 }
@@ -48039,13 +47981,12 @@ function exportVars() {
   download("path_variables.csv", csv(rows));
 }
 
-// ---- wiring --------------------------------------------------------------------------------------------
 function wire() {
   document.querySelectorAll(".tabs button").forEach((b) => (b.onclick = () => goTab(b.dataset.tab)));
   let tmr;
   $("#q").oninput = (e) => { clearTimeout(tmr); tmr = setTimeout(() => {
     const q = e.target.value.trim();
-    setState({ q }, { replace: !!S.q && !!q });   // the first keystroke adds an entry, the rest replace it
+    setState({ q }, { replace: !!S.q && !!q });
   }, 220); };
   for (const k of FLAG_KEYS) { const el = document.getElementById(k); if (el) el.onchange = () => setState({ [k]: el.checked ? 1 : 0 }); }
   $("#sort").onchange = (e) => setState({ sort: e.target.value });
@@ -48060,23 +48001,18 @@ function wire() {
     openItem(k, []);
   }));
   $("#detail").addEventListener("click", (e) => { if (e.target.id === "detail") $("#detail").close(); });
-  // In-text references open the method tab at the reference.
   document.querySelectorAll("a.ref[data-ref]").forEach((a) => (a.onclick = () => {
     goTab("method");
     const li = document.getElementById("ref-" + a.dataset.ref); if (li) li.scrollIntoView();
   }));
-  // Closing a record (button, Esc, backdrop): drop it from the URL. If opening it added a
-  // history entry, step back over that entry; otherwise (a shared link) edit the URL in place.
   $("#detail").addEventListener("close", () => {
-    if (!VIEW.item) return;   // closed by Back/Forward: the URL is already right
+    if (!VIEW.item) return;
     VIEW.item = null;
     if (history.state && history.state.item) history.back(); else writeUrl(false);
   });
-  // Back/Forward and edits of the hash (both fire popstate) re-render from the URL.
   window.addEventListener("popstate", renderFromUrl);
 }
 
-// Keep --notice-h equal to the fixed notice bar's height, so the end of the page is never under it.
 function fitNotice() {
   const n = document.getElementById("notice");
   if (n && n.offsetHeight) document.documentElement.style.setProperty("--notice-h", n.offsetHeight + "px");
@@ -48103,7 +48039,6 @@ async function main() {
   fitNotice();
   window.addEventListener("resize", fitNotice);
 }
-// Any error during start-up is shown on the page instead of leaving "Loading..." up.
 if (typeof window !== "undefined" && typeof document !== "undefined" && !window.__EXPLORER_TEST__) main().catch((e) => {
   $("#loading").textContent = "The explorer could not start: " + (e && e.message ? e.message : e) +
     ". Please report this with your browser name and version.";

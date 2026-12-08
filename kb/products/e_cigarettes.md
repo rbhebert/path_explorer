@@ -294,7 +294,7 @@ User guide Appendix E rows whose description mentions this product (keyword matc
 | 3 | R03_YV1118_OS | Youth | entirely_excluded |  | In past 30 days, how you usually got your own [electronic nicotine products/cartridges/e-liquid] – specify | User guide E.5, PDF p. 228 |
 | 3 | R03_YV1120_NB | Youth | replaced_by_derived | R03R_Y_YV1006_NB | Age range when first tried [primary electronic nicotine product], even one or two times, even one or two puffs (3 levels) | User guide E.6, PDF p. 236 |
 | 3 | R03_YV1121 | Youth | replaced_by_derived | R03R_Y_YV1007 | Age range when first started using [primary electronic nicotine product]s fairly regularly (3 levels) | User guide E.6, PDF p. 236 |
-| 3 | R03_YV1131_OS | Youth | entirely_excluded |  | In past 30 days, used [electronic nicotine products/ cartridges/e- liquid] flavored to taste like some other flavor – specify | User guide E.5, PDF p. 228 |
+| 3 | R03_YV1131_OS | Youth | entirely_excluded |  | In past 30 days, used [electronic nicotine products/ cartridges/e-liquid] flavored to taste like some other flavor – specify | User guide E.5, PDF p. 228 |
 | 3 | R03_YV2011_OS | Youth | entirely_excluded |  | Flavor of first [secondary electronic nicotine product] used – specify | User guide E.5, PDF p. 228 |
 | 3 | R03_YV9035_OS | Youth | entirely_excluded |  | Ever used some other electronic nicotine product – specify | User guide E.5, PDF p. 228 |
 | 3 | R03_YX0203_OS | Youth | entirely_excluded |  | In past 30 days, has noticed e-cigarettes or other electronic nicotine products being advertised – specify | User guide E.5, PDF p. 230 |

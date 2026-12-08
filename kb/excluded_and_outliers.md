@@ -418,7 +418,7 @@ Source: ICPSR 36498 (PATH Study public-use files), version V25, and ICPSR 37786 
 | 1 | R01_PT0034 | Youth/Parent | replaced_by_derived | R01R_Y_PY0034 | 1 | Number of visits youth made to ER or urgent care for a health problem in past 12 months (as reported by parent or emancipated youth) | E.2, PDF p. 207 |
 | 1 | R01_PT0035 | Youth/Parent | replaced_by_derived | R01R_Y_PY0035 | 1 | Youth’s overall health status (as reported by parent or emancipated youth) | E.2, PDF p. 207 |
 | 1 | R01_PT0036_01 | Youth/Parent | replaced_by_derived | R01R_Y_PY0036_01 | 1 | Medications youth has taken for asthma in past 12 months: Quick-relief inhaler (as reported by parent or emancipated youth) | E.2, PDF p. 207 |
-| 1 | R01_PT0036_02 | Youth/Parent | replaced_by_derived | R01R_Y_PY0036_02 | 1 | Medications youth has taken for asthma in past 12 months: Controller/long- acting inhaler (as reported by parent or emancipated youth) | E.2, PDF p. 208 |
+| 1 | R01_PT0036_02 | Youth/Parent | replaced_by_derived | R01R_Y_PY0036_02 | 1 | Medications youth has taken for asthma in past 12 months: Controller/long-acting inhaler (as reported by parent or emancipated youth) | E.2, PDF p. 208 |
 | 1 | R01_PT0036_03 | Youth/Parent | replaced_by_derived | R01R_Y_PY0036_03 | 1 | Medications youth has taken for asthma in past 12 months: Other controlling medication (as reported by parent or emancipated youth) | E.2, PDF p. 208 |
 | 1 | R01_PT0036_04 | Youth/Parent | replaced_by_derived | R01R_Y_PY0036_04 | 1 | Medications youth has taken for asthma in past 12 months: Oral or injected steroid medication (as reported by parent or emancipated youth) | E.2, PDF p. 208 |
 | 1 | R01_PT0036_05 | Youth/Parent | replaced_by_derived | R01R_Y_PY0036_05 | 1 | Medications youth has taken for asthma in past 12 months: Oxygen therapy (as reported by parent or emancipated youth) | E.2, PDF p. 208 |
@@ -504,7 +504,7 @@ Source: ICPSR 36498 (PATH Study public-use files), version V25, and ICPSR 37786 
 | 1 | R01_YT0034 | Youth/Parent | replaced_by_derived | R01R_Y_PY0034 | 1 | Number of visits youth made to ER or urgent care for a health problem in past 12 months (as reported by parent or emancipated youth) | E.2, PDF p. 207 |
 | 1 | R01_YT0035 | Youth/Parent | replaced_by_derived | R01R_Y_PY0035 | 1 | Youth’s overall health status (as reported by parent or emancipated youth) | E.2, PDF p. 207 |
 | 1 | R01_YT0036_01 | Youth/Parent | replaced_by_derived | R01R_Y_PY0036_01 | 1 | Medications youth has taken for asthma in past 12 months: Quick-relief inhaler (as reported by parent or emancipated youth) | E.2, PDF p. 207 |
-| 1 | R01_YT0036_02 | Youth/Parent | replaced_by_derived | R01R_Y_PY0036_02 | 1 | Medications youth has taken for asthma in past 12 months: Controller/long- acting inhaler (as reported by parent or emancipated youth) | E.2, PDF p. 208 |
+| 1 | R01_YT0036_02 | Youth/Parent | replaced_by_derived | R01R_Y_PY0036_02 | 1 | Medications youth has taken for asthma in past 12 months: Controller/long-acting inhaler (as reported by parent or emancipated youth) | E.2, PDF p. 208 |
 | 1 | R01_YT0036_03 | Youth/Parent | replaced_by_derived | R01R_Y_PY0036_03 | 1 | Medications youth has taken for asthma in past 12 months: Other controlling medication (as reported by parent or emancipated youth) | E.2, PDF p. 208 |
 | 1 | R01_YT0036_04 | Youth/Parent | replaced_by_derived | R01R_Y_PY0036_04 | 1 | Medications youth has taken for asthma in past 12 months: Oral or injected steroid medication (as reported by parent or emancipated youth) | E.2, PDF p. 208 |
 | 1 | R01_YT0036_05 | Youth/Parent | replaced_by_derived | R01R_Y_PY0036_05 | 1 | Medications youth has taken for asthma in past 12 months: Oxygen therapy (as reported by parent or emancipated youth) | E.2, PDF p. 208 |
@@ -1226,7 +1226,7 @@ Source: ICPSR 36498 (PATH Study public-use files), version V25, and ICPSR 37786 
 | 3 | R03_YV1033_OS | Youth | entirely_excluded |  |  | Where[electronic nicotine products/cartridges/e-liquid] is purchased – specify | E.5, PDF p. 228 |
 | 3 | R03_YV1049 | Youth | entirely_excluded |  |  | Brand of e-liquid usually/last used – specify | E.5, PDF p. 228 |
 | 3 | R03_YV1118_OS | Youth | entirely_excluded |  |  | In past 30 days, how you usually got your own [electronic nicotine products/cartridges/e-liquid] – specify | E.5, PDF p. 228 |
-| 3 | R03_YV1131_OS | Youth | entirely_excluded |  |  | In past 30 days, used [electronic nicotine products/ cartridges/e- liquid] flavored to taste like some other flavor – specify | E.5, PDF p. 228 |
+| 3 | R03_YV1131_OS | Youth | entirely_excluded |  |  | In past 30 days, used [electronic nicotine products/ cartridges/e-liquid] flavored to taste like some other flavor – specify | E.5, PDF p. 228 |
 | 3 | R03_YV2011_OS | Youth | entirely_excluded |  |  | Flavor of first [secondary electronic nicotine product] used – specify | E.5, PDF p. 228 |
 | 3 | R03_YV9035_OS | Youth | entirely_excluded |  |  | Ever used some other electronic nicotine product – specify | E.5, PDF p. 228 |
 | 3 | R03_YX0136 | Youth | entirely_excluded |  |  | Currently pregnant | E.5, PDF p. 229 |
@@ -2699,7 +2699,7 @@ Source: ICPSR 36498 (PATH Study public-use files), version V25, and ICPSR 37786 
 | 5 | R05_YM0073 | Youth | entirely_excluded |  |  | How well you write in English (youth) | E.11, PDF p. 270 |
 | 5 | R05_YN0129_OS | Youth | entirely_excluded |  |  | In past 12 months, tried to completely stop using: Other – specify | E.11, PDF p. 270 |
 | 5 | R05_YN0336_OS | Youth | entirely_excluded |  |  | Main reason you used a nicotine patch, nicotine gum, nicotine inhaler, nicotine nasal spray or lozenge (past year tobacco users) – specify | E.11, PDF p. 270 |
-| 5 | R05_YN0349H_OS | Youth | entirely_excluded |  |  | Strength of nicotine patch last used (past year tobacco non- users): Some other strength – specify | E.11, PDF p. 271 |
+| 5 | R05_YN0349H_OS | Youth | entirely_excluded |  |  | Strength of nicotine patch last used (past year tobacco non-users): Some other strength – specify | E.11, PDF p. 271 |
 | 5 | R05_YN0349_OS | Youth | entirely_excluded |  |  | Strength of nicotine patch last used (past year tobacco users): Some other strength – specify | E.11, PDF p. 270 |
 | 5 | R05_YP1033_OS | Youth | entirely_excluded |  |  | Retail location where your pipe tobacco is purchased most of the time: Somewhere else – specify | E.11, PDF p. 271 |
 | 5 | R05_YP1118_OS | Youth | entirely_excluded |  |  | In past 30 days, how you usually got your own pipe tobacco – specify | E.11, PDF p. 271 |
@@ -3173,7 +3173,7 @@ Source: ICPSR 36498 (PATH Study public-use files), version V25, and ICPSR 37786 
 | 5.5 | X05_AM0072_OS | Adult | entirely_excluded |  |  | Other language spoken at home: Some other language – specify | E.13, PDF p. 282 |
 | 5.5 | X05_AN0336_OS | Adult | entirely_excluded |  |  | Main reason you used a nicotine patch, gum, inhaler, nasal spray, lozenge or pill: Some other reason – specify (current established, current experimental or recent former established non-electronic tobacco users) | E.13, PDF p. 285 |
 | 5.5 | X05_AN0349E_OS | Adult | entirely_excluded |  |  | Strength of nicotine patch last used (current or recent former established non-marijuana electronic nicotine product users): Some other strength – specify | E.13, PDF p. 286 |
-| 5.5 | X05_AN0349H_OS | Adult | entirely_excluded |  |  | Strength of nicotine patch last used (former experimental or long- term former established tobacco users): Some other strength – specify | E.13, PDF p. 286 |
+| 5.5 | X05_AN0349H_OS | Adult | entirely_excluded |  |  | Strength of nicotine patch last used (former experimental or long-term former established tobacco users): Some other strength – specify | E.13, PDF p. 286 |
 | 5.5 | X05_AN0349_OS | Adult | entirely_excluded |  |  | Strength of nicotine patch last used (current or recent former established non-electronic tobacco users): Some other strength – specify | E.13, PDF p. 286 |
 | 5.5 | X05_AP1011_OS | Adult | entirely_excluded |  |  | Flavor of pipe tobacco when first started smoking: Some other flavor – specify | E.13, PDF p. 285 |
 | 5.5 | X05_AP1012_OS | Adult | entirely_excluded |  |  | Pipe tobacco flavor usually/last smoked: Some other flavor – specify | E.13, PDF p. 285 |
@@ -3517,36 +3517,36 @@ Source: ICPSR 36498 (PATH Study public-use files), version V25, and ICPSR 37786 
 | 5.5 | X05_AX0145_30 | Adult | replaced_by_derived | X05R_A_AX0145_NONTOB | 0 | Type of cancer is a non-tobacco related cancer (2 levels) | E.14, PDF p. 294 |
 | 5.5 | X05_AX0145_31 | Adult | replaced_by_derived | X05R_A_AX0145_NONTOB | 0 | Type of cancer is a non-tobacco related cancer (2 levels) | E.14, PDF p. 294 |
 | 5.5 | X05_AX0146_NB_01 | Adult | replaced_by_derived | X05R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.14, PDF p. 296 |
-| 5.5 | X05_AX0146_NB_02 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
-| 5.5 | X05_AX0146_NB_03 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
-| 5.5 | X05_AX0146_NB_04 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
-| 5.5 | X05_AX0146_NB_05 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
+| 5.5 | X05_AX0146_NB_02 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
+| 5.5 | X05_AX0146_NB_03 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
+| 5.5 | X05_AX0146_NB_04 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
+| 5.5 | X05_AX0146_NB_05 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
 | 5.5 | X05_AX0146_NB_06 | Adult | replaced_by_derived | X05R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.14, PDF p. 296 |
 | 5.5 | X05_AX0146_NB_07 | Adult | replaced_by_derived | X05R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.14, PDF p. 296 |
 | 5.5 | X05_AX0146_NB_08 | Adult | replaced_by_derived | X05R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.14, PDF p. 296 |
-| 5.5 | X05_AX0146_NB_09 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
+| 5.5 | X05_AX0146_NB_09 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
 | 5.5 | X05_AX0146_NB_10 | Adult | replaced_by_derived | X05R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.14, PDF p. 296 |
 | 5.5 | X05_AX0146_NB_11 | Adult | replaced_by_derived | X05R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.14, PDF p. 296 |
-| 5.5 | X05_AX0146_NB_12 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
+| 5.5 | X05_AX0146_NB_12 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
 | 5.5 | X05_AX0146_NB_13 | Adult | replaced_by_derived | X05R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.14, PDF p. 296 |
 | 5.5 | X05_AX0146_NB_14 | Adult | replaced_by_derived | X05R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.14, PDF p. 296 |
-| 5.5 | X05_AX0146_NB_15 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
-| 5.5 | X05_AX0146_NB_16 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
+| 5.5 | X05_AX0146_NB_15 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
+| 5.5 | X05_AX0146_NB_16 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
 | 5.5 | X05_AX0146_NB_17 | Adult | replaced_by_derived | X05R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.14, PDF p. 296 |
-| 5.5 | X05_AX0146_NB_18 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
-| 5.5 | X05_AX0146_NB_19 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
+| 5.5 | X05_AX0146_NB_18 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
+| 5.5 | X05_AX0146_NB_19 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
 | 5.5 | X05_AX0146_NB_20 | Adult | replaced_by_derived | X05R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.14, PDF p. 296 |
-| 5.5 | X05_AX0146_NB_21 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
+| 5.5 | X05_AX0146_NB_21 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
 | 5.5 | X05_AX0146_NB_22 | Adult | replaced_by_derived | X05R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.14, PDF p. 296 |
-| 5.5 | X05_AX0146_NB_23 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
-| 5.5 | X05_AX0146_NB_24 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
-| 5.5 | X05_AX0146_NB_25 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
+| 5.5 | X05_AX0146_NB_23 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
+| 5.5 | X05_AX0146_NB_24 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
+| 5.5 | X05_AX0146_NB_25 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
 | 5.5 | X05_AX0146_NB_26 | Adult | replaced_by_derived | X05R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.14, PDF p. 296 |
-| 5.5 | X05_AX0146_NB_27 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
+| 5.5 | X05_AX0146_NB_27 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
 | 5.5 | X05_AX0146_NB_28 | Adult | replaced_by_derived | X05R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.14, PDF p. 296 |
-| 5.5 | X05_AX0146_NB_29 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
-| 5.5 | X05_AX0146_NB_30 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
-| 5.5 | X05_AX0146_NB_31 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
+| 5.5 | X05_AX0146_NB_29 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
+| 5.5 | X05_AX0146_NB_30 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
+| 5.5 | X05_AX0146_NB_31 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
 | 5.5 | X05_AX0148_NB | Adult | replaced_by_derived | X05R_A_AX0148_NB | 0 | Age range you were in when you were first told you had stomach or gastro-intestinal bleeding (6 levels) | E.14, PDF p. 294 |
 | 5.5 | X05_AX0150_NB | Adult | replaced_by_derived | X05R_A_AX0150_NB | 0 | Age range you were in when you were first told you had osteoporosis (6 levels) | E.14, PDF p. 294 |
 | 5.5 | X05_AX0152_NB | Adult | replaced_by_derived | X05R_A_AX0152_NB | 0 | Age range you were in when you were first told you had cataract or glaucoma (6 levels) | E.14, PDF p. 294 |
@@ -3565,36 +3565,36 @@ Source: ICPSR 36498 (PATH Study public-use files), version V25, and ICPSR 37786 
 | 5.5 | X05_AX0263_NB | Adult | replaced_by_derived | X05R_A_AX0280_NB | 0 | Age range you were in when you were first told you had diabetes, sugar diabetes, high blood sugar or borderline diabetes (6 levels) | E.14, PDF p. 293 |
 | 5.5 | X05_AX0264_NB | Adult | replaced_by_derived | X05R_A_AX0143_NB | 0 | Age range you were in when you were first told you had an ulcer (6 levels) | E.14, PDF p. 293 |
 | 5.5 | X05_AX0265_NB_01 | Adult | replaced_by_derived | X05R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.14, PDF p. 296 |
-| 5.5 | X05_AX0265_NB_02 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
-| 5.5 | X05_AX0265_NB_03 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
-| 5.5 | X05_AX0265_NB_04 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
-| 5.5 | X05_AX0265_NB_05 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
+| 5.5 | X05_AX0265_NB_02 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
+| 5.5 | X05_AX0265_NB_03 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
+| 5.5 | X05_AX0265_NB_04 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
+| 5.5 | X05_AX0265_NB_05 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
 | 5.5 | X05_AX0265_NB_06 | Adult | replaced_by_derived | X05R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.14, PDF p. 296 |
 | 5.5 | X05_AX0265_NB_07 | Adult | replaced_by_derived | X05R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.14, PDF p. 296 |
 | 5.5 | X05_AX0265_NB_08 | Adult | replaced_by_derived | X05R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.14, PDF p. 296 |
-| 5.5 | X05_AX0265_NB_09 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
+| 5.5 | X05_AX0265_NB_09 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
 | 5.5 | X05_AX0265_NB_10 | Adult | replaced_by_derived | X05R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.14, PDF p. 296 |
 | 5.5 | X05_AX0265_NB_11 | Adult | replaced_by_derived | X05R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.14, PDF p. 296 |
-| 5.5 | X05_AX0265_NB_12 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
+| 5.5 | X05_AX0265_NB_12 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
 | 5.5 | X05_AX0265_NB_13 | Adult | replaced_by_derived | X05R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.14, PDF p. 296 |
 | 5.5 | X05_AX0265_NB_14 | Adult | replaced_by_derived | X05R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.14, PDF p. 296 |
-| 5.5 | X05_AX0265_NB_15 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
-| 5.5 | X05_AX0265_NB_16 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
+| 5.5 | X05_AX0265_NB_15 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
+| 5.5 | X05_AX0265_NB_16 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
 | 5.5 | X05_AX0265_NB_17 | Adult | replaced_by_derived | X05R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.14, PDF p. 296 |
-| 5.5 | X05_AX0265_NB_18 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
-| 5.5 | X05_AX0265_NB_19 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
+| 5.5 | X05_AX0265_NB_18 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
+| 5.5 | X05_AX0265_NB_19 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
 | 5.5 | X05_AX0265_NB_20 | Adult | replaced_by_derived | X05R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.14, PDF p. 296 |
-| 5.5 | X05_AX0265_NB_21 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
+| 5.5 | X05_AX0265_NB_21 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
 | 5.5 | X05_AX0265_NB_22 | Adult | replaced_by_derived | X05R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.14, PDF p. 296 |
-| 5.5 | X05_AX0265_NB_23 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
-| 5.5 | X05_AX0265_NB_24 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
-| 5.5 | X05_AX0265_NB_25 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
+| 5.5 | X05_AX0265_NB_23 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
+| 5.5 | X05_AX0265_NB_24 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
+| 5.5 | X05_AX0265_NB_25 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
 | 5.5 | X05_AX0265_NB_26 | Adult | replaced_by_derived | X05R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.14, PDF p. 296 |
-| 5.5 | X05_AX0265_NB_27 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
+| 5.5 | X05_AX0265_NB_27 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
 | 5.5 | X05_AX0265_NB_28 | Adult | replaced_by_derived | X05R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.14, PDF p. 296 |
-| 5.5 | X05_AX0265_NB_29 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
-| 5.5 | X05_AX0265_NB_30 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
-| 5.5 | X05_AX0265_NB_31 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
+| 5.5 | X05_AX0265_NB_29 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
+| 5.5 | X05_AX0265_NB_30 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
+| 5.5 | X05_AX0265_NB_31 | Adult | replaced_by_derived | X05R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6levels) | E.14, PDF p. 295 |
 | 5.5 | X05_AX0266_NB | Adult | replaced_by_derived | X05R_A_AX0148_NB | 0 | Age range you were in when you were first told you had stomach or gastro-intestinal bleeding (6 levels) | E.14, PDF p. 294 |
 | 5.5 | X05_AX0267_NB | Adult | replaced_by_derived | X05R_A_AX0150_NB | 0 | Age range you were in when you were first told you had osteoporosis (6 levels) | E.14, PDF p. 294 |
 | 5.5 | X05_AX0268_NB | Adult | replaced_by_derived | X05R_A_AX0198_NB | 0 | Age range you were in when you were first told you had a bone fracture because you have fragile bones (6 levels) | E.14, PDF p. 294 |
@@ -4130,7 +4130,7 @@ Source: ICPSR 36498 (PATH Study public-use files), version V25, and ICPSR 37786 
 | 6 | R06_YM0073 | Youth | entirely_excluded |  |  | How well you write in English (youth) | E.17, PDF p. 314 |
 | 6 | R06_YN0129_OS | Youth | entirely_excluded |  |  | In past 12 months, tried to completely stop using: Other – specify | E.17, PDF p. 314 |
 | 6 | R06_YN0336_OS | Youth | entirely_excluded |  |  | Main reason you used a nicotine patch, nicotine gum, nicotine inhaler, nicotine nasal spray or lozenge (past year tobacco users): Some other reason – specify | E.17, PDF p. 314 |
-| 6 | R06_YN0349H_OS | Youth | entirely_excluded |  |  | Strength of nicotine patch last used (past year tobacco non- users): Some other strength – specify | E.17, PDF p. 314 |
+| 6 | R06_YN0349H_OS | Youth | entirely_excluded |  |  | Strength of nicotine patch last used (past year tobacco non-users): Some other strength – specify | E.17, PDF p. 314 |
 | 6 | R06_YN0349_OS | Youth | entirely_excluded |  |  | Strength of nicotine patch last used (past year tobacco users): Some other strength – specify | E.17, PDF p. 314 |
 | 6 | R06_YP1033_OS | Youth | entirely_excluded |  |  | Retail location where your pipe tobacco is purchased most of the time: Somewhere else – specify | E.17, PDF p. 314 |
 | 6 | R06_YP1118_OS | Youth | entirely_excluded |  |  | In past 30 days, how you usually got your own pipe tobacco: Some other way – specify | E.17, PDF p. 314 |
@@ -4335,37 +4335,37 @@ Source: ICPSR 36498 (PATH Study public-use files), version V25, and ICPSR 37786 
 | 6 | R06_AX0145_30 | Adult | replaced_by_derived | R06R_A_AX0145_NONTOB | 1 | Type of cancer is a non-tobacco related cancer (2 levels) | E.18, PDF p. 320 |
 | 6 | R06_AX0145_31 | Adult | replaced_by_derived | R06R_A_AX0145_NONTOB | 1 | Type of cancer is a non-tobacco related cancer (2 levels) | E.18, PDF p. 320 |
 | 6 | R06_AX0146_01 | Adult | replaced_by_derived | R06R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 323 |
-| 6 | R06_AX0146_02 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
-| 6 | R06_AX0146_03 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
-| 6 | R06_AX0146_04 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
-| 6 | R06_AX0146_05 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
+| 6 | R06_AX0146_02 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
+| 6 | R06_AX0146_03 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
+| 6 | R06_AX0146_04 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
+| 6 | R06_AX0146_05 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
 | 6 | R06_AX0146_06 | Adult | replaced_by_derived | R06R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 323 |
 | 6 | R06_AX0146_07 | Adult | replaced_by_derived | R06R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 323 |
 | 6 | R06_AX0146_08 | Adult | replaced_by_derived | R06R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 323 |
-| 6 | R06_AX0146_09 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
+| 6 | R06_AX0146_09 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
 | 6 | R06_AX0146_10 | Adult | replaced_by_derived | R06R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 323 |
 | 6 | R06_AX0146_11 | Adult | replaced_by_derived | R06R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 323 |
-| 6 | R06_AX0146_12 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
+| 6 | R06_AX0146_12 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
 | 6 | R06_AX0146_13 | Adult | replaced_by_derived | R06R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 323 |
 | 6 | R06_AX0146_14 | Adult | replaced_by_derived | R06R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 323 |
-| 6 | R06_AX0146_15 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
-| 6 | R06_AX0146_16 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
+| 6 | R06_AX0146_15 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
+| 6 | R06_AX0146_16 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
 | 6 | R06_AX0146_17 | Adult | replaced_by_derived | R06R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 323 |
-| 6 | R06_AX0146_18 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
-| 6 | R06_AX0146_19 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
+| 6 | R06_AX0146_18 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
+| 6 | R06_AX0146_19 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
 | 6 | R06_AX0146_20 | Adult | replaced_by_derived | R06R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 323 |
-| 6 | R06_AX0146_21 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
+| 6 | R06_AX0146_21 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
 | 6 | R06_AX0146_22 | Adult | replaced_by_derived | R06R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 323 |
-| 6 | R06_AX0146_23 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
-| 6 | R06_AX0146_24 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
-| 6 | R06_AX0146_25 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
+| 6 | R06_AX0146_23 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
+| 6 | R06_AX0146_24 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
+| 6 | R06_AX0146_25 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
 | 6 | R06_AX0146_26 | Adult | replaced_by_derived | R06R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 323 |
-| 6 | R06_AX0146_27 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
+| 6 | R06_AX0146_27 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
 | 6 | R06_AX0146_28 | Adult | replaced_by_derived | R06R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 323 |
-| 6 | R06_AX0146_29 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
-| 6 | R06_AX0146_30 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
-| 6 | R06_AX0146_31 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
-| 6 | R06_AX0148 | Adult | replaced_by_derived | R06R_A_AX0148 | 1 | Age range you were in when you were first told you had stomach or gastro- intestinal bleeding (6 levels) | E.18, PDF p. 318 |
+| 6 | R06_AX0146_29 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
+| 6 | R06_AX0146_30 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
+| 6 | R06_AX0146_31 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
+| 6 | R06_AX0148 | Adult | replaced_by_derived | R06R_A_AX0148 | 1 | Age range you were in when you were first told you had stomach or gastro-intestinal bleeding (6 levels) | E.18, PDF p. 318 |
 | 6 | R06_AX0150 | Adult | replaced_by_derived | R06R_A_AX0150 | 1 | Age range you were in when you were first told you had osteoporosis (6 levels) | E.18, PDF p. 318 |
 | 6 | R06_AX0152 | Adult | replaced_by_derived | R06R_A_AX0152 | 1 | Age range you were in when you were first told you had cataract or glaucoma (6 levels) | E.18, PDF p. 319 |
 | 6 | R06_AX0198 | Adult | replaced_by_derived | R06R_A_AX0198 | 1 | Age range you were in when you were first told you had a bone fracture because you have fragile bones (6 levels) | E.18, PDF p. 318 |
@@ -4383,37 +4383,37 @@ Source: ICPSR 36498 (PATH Study public-use files), version V25, and ICPSR 37786 
 | 6 | R06_AX0263 | Adult | replaced_by_derived | R06R_A_AX0280 | 1 | Age range you were in when you were first told you had diabetes, sugar diabetes, high blood sugar or borderline diabetes (6 levels) | E.18, PDF p. 318 |
 | 6 | R06_AX0264 | Adult | replaced_by_derived | R06R_A_AX0143 | 1 | Age range you were in when you were first told you had an ulcer (6 levels) | E.18, PDF p. 318 |
 | 6 | R06_AX0265_01 | Adult | replaced_by_derived | R06R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 323 |
-| 6 | R06_AX0265_02 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
-| 6 | R06_AX0265_03 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
-| 6 | R06_AX0265_04 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
-| 6 | R06_AX0265_05 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
+| 6 | R06_AX0265_02 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
+| 6 | R06_AX0265_03 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
+| 6 | R06_AX0265_04 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
+| 6 | R06_AX0265_05 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
 | 6 | R06_AX0265_06 | Adult | replaced_by_derived | R06R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 323 |
 | 6 | R06_AX0265_07 | Adult | replaced_by_derived | R06R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 323 |
 | 6 | R06_AX0265_08 | Adult | replaced_by_derived | R06R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 323 |
-| 6 | R06_AX0265_09 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
+| 6 | R06_AX0265_09 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
 | 6 | R06_AX0265_10 | Adult | replaced_by_derived | R06R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 323 |
 | 6 | R06_AX0265_11 | Adult | replaced_by_derived | R06R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 323 |
-| 6 | R06_AX0265_12 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
+| 6 | R06_AX0265_12 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
 | 6 | R06_AX0265_13 | Adult | replaced_by_derived | R06R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 323 |
 | 6 | R06_AX0265_14 | Adult | replaced_by_derived | R06R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 323 |
-| 6 | R06_AX0265_15 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
-| 6 | R06_AX0265_16 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
+| 6 | R06_AX0265_15 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
+| 6 | R06_AX0265_16 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
 | 6 | R06_AX0265_17 | Adult | replaced_by_derived | R06R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 323 |
-| 6 | R06_AX0265_18 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
-| 6 | R06_AX0265_19 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
+| 6 | R06_AX0265_18 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
+| 6 | R06_AX0265_19 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
 | 6 | R06_AX0265_20 | Adult | replaced_by_derived | R06R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 323 |
-| 6 | R06_AX0265_21 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
+| 6 | R06_AX0265_21 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
 | 6 | R06_AX0265_22 | Adult | replaced_by_derived | R06R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 323 |
-| 6 | R06_AX0265_23 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
-| 6 | R06_AX0265_24 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
-| 6 | R06_AX0265_25 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
+| 6 | R06_AX0265_23 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
+| 6 | R06_AX0265_24 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
+| 6 | R06_AX0265_25 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
 | 6 | R06_AX0265_26 | Adult | replaced_by_derived | R06R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 323 |
-| 6 | R06_AX0265_27 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
+| 6 | R06_AX0265_27 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
 | 6 | R06_AX0265_28 | Adult | replaced_by_derived | R06R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 323 |
-| 6 | R06_AX0265_29 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
-| 6 | R06_AX0265_30 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
-| 6 | R06_AX0265_31 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
-| 6 | R06_AX0266 | Adult | replaced_by_derived | R06R_A_AX0148 | 1 | Age range you were in when you were first told you had stomach or gastro- intestinal bleeding (6 levels) | E.18, PDF p. 318 |
+| 6 | R06_AX0265_29 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
+| 6 | R06_AX0265_30 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
+| 6 | R06_AX0265_31 | Adult | replaced_by_derived | R06R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.18, PDF p. 322 |
+| 6 | R06_AX0266 | Adult | replaced_by_derived | R06R_A_AX0148 | 1 | Age range you were in when you were first told you had stomach or gastro-intestinal bleeding (6 levels) | E.18, PDF p. 318 |
 | 6 | R06_AX0267 | Adult | replaced_by_derived | R06R_A_AX0150 | 1 | Age range you were in when you were first told you had osteoporosis (6 levels) | E.18, PDF p. 318 |
 | 6 | R06_AX0268 | Adult | replaced_by_derived | R06R_A_AX0198 | 1 | Age range you were in when you were first told you had a bone fracture because you have fragile bones (6 levels) | E.18, PDF p. 318 |
 | 6 | R06_AX0269 | Adult | replaced_by_derived | R06R_A_AX0152 | 1 | Age range you were in when you were first told you had cataract or glaucoma (6 levels) | E.18, PDF p. 319 |
@@ -5159,37 +5159,37 @@ Source: ICPSR 36498 (PATH Study public-use files), version V25, and ICPSR 37786 
 | 7 | R07_AX0145_30 | Adult | replaced_by_derived | R07R_A_AX0145_NONTOB | 1 | Type of cancer is a non-tobacco related cancer (2 levels) | E.20, PDF p. 344 |
 | 7 | R07_AX0145_31 | Adult | replaced_by_derived | R07R_A_AX0145_NONTOB | 1 | Type of cancer is a non-tobacco related cancer (2 levels) | E.20, PDF p. 344 |
 | 7 | R07_AX0146_01 | Adult | replaced_by_derived | R07R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 346 |
-| 7 | R07_AX0146_02 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
-| 7 | R07_AX0146_03 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
-| 7 | R07_AX0146_04 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
-| 7 | R07_AX0146_05 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
+| 7 | R07_AX0146_02 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
+| 7 | R07_AX0146_03 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
+| 7 | R07_AX0146_04 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
+| 7 | R07_AX0146_05 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
 | 7 | R07_AX0146_06 | Adult | replaced_by_derived | R07R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 346 |
 | 7 | R07_AX0146_07 | Adult | replaced_by_derived | R07R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 346 |
 | 7 | R07_AX0146_08 | Adult | replaced_by_derived | R07R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 346 |
-| 7 | R07_AX0146_09 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
+| 7 | R07_AX0146_09 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
 | 7 | R07_AX0146_10 | Adult | replaced_by_derived | R07R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 346 |
 | 7 | R07_AX0146_11 | Adult | replaced_by_derived | R07R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 346 |
-| 7 | R07_AX0146_12 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
+| 7 | R07_AX0146_12 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
 | 7 | R07_AX0146_13 | Adult | replaced_by_derived | R07R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 346 |
 | 7 | R07_AX0146_14 | Adult | replaced_by_derived | R07R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 346 |
-| 7 | R07_AX0146_15 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
-| 7 | R07_AX0146_16 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
+| 7 | R07_AX0146_15 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
+| 7 | R07_AX0146_16 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
 | 7 | R07_AX0146_17 | Adult | replaced_by_derived | R07R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 346 |
-| 7 | R07_AX0146_18 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
-| 7 | R07_AX0146_19 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
+| 7 | R07_AX0146_18 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
+| 7 | R07_AX0146_19 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
 | 7 | R07_AX0146_20 | Adult | replaced_by_derived | R07R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 346 |
-| 7 | R07_AX0146_21 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
+| 7 | R07_AX0146_21 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
 | 7 | R07_AX0146_22 | Adult | replaced_by_derived | R07R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 346 |
-| 7 | R07_AX0146_23 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
-| 7 | R07_AX0146_24 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
-| 7 | R07_AX0146_25 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
+| 7 | R07_AX0146_23 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
+| 7 | R07_AX0146_24 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
+| 7 | R07_AX0146_25 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
 | 7 | R07_AX0146_26 | Adult | replaced_by_derived | R07R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 346 |
-| 7 | R07_AX0146_27 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
+| 7 | R07_AX0146_27 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
 | 7 | R07_AX0146_28 | Adult | replaced_by_derived | R07R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 346 |
-| 7 | R07_AX0146_29 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
-| 7 | R07_AX0146_30 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
-| 7 | R07_AX0146_31 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
-| 7 | R07_AX0148 | Adult | replaced_by_derived | R07R_A_AX0148 | 1 | Age range you were in when you were first told you had stomach or gastro- intestinal bleeding (6 levels) | E.20, PDF p. 343 |
+| 7 | R07_AX0146_29 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
+| 7 | R07_AX0146_30 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
+| 7 | R07_AX0146_31 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
+| 7 | R07_AX0148 | Adult | replaced_by_derived | R07R_A_AX0148 | 1 | Age range you were in when you were first told you had stomach or gastro-intestinal bleeding (6 levels) | E.20, PDF p. 343 |
 | 7 | R07_AX0150 | Adult | replaced_by_derived | R07R_A_AX0150 | 1 | Age range you were in when you were first told you had osteoporosis (6 levels) | E.20, PDF p. 343 |
 | 7 | R07_AX0198 | Adult | replaced_by_derived | R07R_A_AX0198 | 1 | Age range you were in when you were first told you had a bone fracture because you have fragile bones (6 levels) | E.20, PDF p. 343 |
 | 7 | R07_AX0249 | Adult | replaced_by_derived | R07R_A_AX0113 | 1 | Age range you were in when you were first told you had atrial fibrillation or Afib (6 levels) | E.20, PDF p. 343 |
@@ -5207,37 +5207,37 @@ Source: ICPSR 36498 (PATH Study public-use files), version V25, and ICPSR 37786 
 | 7 | R07_AX0263 | Adult | replaced_by_derived | R07R_A_AX0280 | 1 | Age range you were in when you were first told you had diabetes, sugar diabetes, high blood sugar or borderline diabetes (6 levels) | E.20, PDF p. 343 |
 | 7 | R07_AX0264 | Adult | replaced_by_derived | R07R_A_AX0143 | 1 | Age range you were in when you were first told you had an ulcer (6 levels) | E.20, PDF p. 343 |
 | 7 | R07_AX0265_01 | Adult | replaced_by_derived | R07R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 346 |
-| 7 | R07_AX0265_02 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
-| 7 | R07_AX0265_03 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
-| 7 | R07_AX0265_04 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
-| 7 | R07_AX0265_05 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
+| 7 | R07_AX0265_02 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
+| 7 | R07_AX0265_03 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
+| 7 | R07_AX0265_04 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
+| 7 | R07_AX0265_05 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
 | 7 | R07_AX0265_06 | Adult | replaced_by_derived | R07R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 346 |
 | 7 | R07_AX0265_07 | Adult | replaced_by_derived | R07R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 346 |
 | 7 | R07_AX0265_08 | Adult | replaced_by_derived | R07R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 346 |
-| 7 | R07_AX0265_09 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
+| 7 | R07_AX0265_09 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
 | 7 | R07_AX0265_10 | Adult | replaced_by_derived | R07R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 346 |
 | 7 | R07_AX0265_11 | Adult | replaced_by_derived | R07R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 346 |
-| 7 | R07_AX0265_12 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
+| 7 | R07_AX0265_12 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
 | 7 | R07_AX0265_13 | Adult | replaced_by_derived | R07R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 346 |
 | 7 | R07_AX0265_14 | Adult | replaced_by_derived | R07R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 346 |
-| 7 | R07_AX0265_15 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
-| 7 | R07_AX0265_16 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
+| 7 | R07_AX0265_15 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
+| 7 | R07_AX0265_16 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
 | 7 | R07_AX0265_17 | Adult | replaced_by_derived | R07R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 346 |
-| 7 | R07_AX0265_18 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
-| 7 | R07_AX0265_19 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
+| 7 | R07_AX0265_18 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
+| 7 | R07_AX0265_19 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
 | 7 | R07_AX0265_20 | Adult | replaced_by_derived | R07R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 346 |
-| 7 | R07_AX0265_21 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
+| 7 | R07_AX0265_21 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
 | 7 | R07_AX0265_22 | Adult | replaced_by_derived | R07R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 346 |
-| 7 | R07_AX0265_23 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
-| 7 | R07_AX0265_24 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
-| 7 | R07_AX0265_25 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
+| 7 | R07_AX0265_23 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
+| 7 | R07_AX0265_24 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
+| 7 | R07_AX0265_25 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
 | 7 | R07_AX0265_26 | Adult | replaced_by_derived | R07R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 346 |
-| 7 | R07_AX0265_27 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
+| 7 | R07_AX0265_27 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
 | 7 | R07_AX0265_28 | Adult | replaced_by_derived | R07R_A_AX0146_TOB | 1 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 346 |
-| 7 | R07_AX0265_29 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
-| 7 | R07_AX0265_30 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
-| 7 | R07_AX0265_31 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
-| 7 | R07_AX0266 | Adult | replaced_by_derived | R07R_A_AX0148 | 1 | Age range you were in when you were first told you had stomach or gastro- intestinal bleeding (6 levels) | E.20, PDF p. 343 |
+| 7 | R07_AX0265_29 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
+| 7 | R07_AX0265_30 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
+| 7 | R07_AX0265_31 | Adult | replaced_by_derived | R07R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.20, PDF p. 345 |
+| 7 | R07_AX0266 | Adult | replaced_by_derived | R07R_A_AX0148 | 1 | Age range you were in when you were first told you had stomach or gastro-intestinal bleeding (6 levels) | E.20, PDF p. 343 |
 | 7 | R07_AX0267 | Adult | replaced_by_derived | R07R_A_AX0150 | 1 | Age range you were in when you were first told you had osteoporosis (6 levels) | E.20, PDF p. 343 |
 | 7 | R07_AX0268 | Adult | replaced_by_derived | R07R_A_AX0198 | 1 | Age range you were in when you were first told you had a bone fracture because you have fragile bones (6 levels) | E.20, PDF p. 343 |
 | 7 | R07_AX0270 | Adult | replaced_by_derived | R07R_A_AX0074 | 1 | Age group when you had your first alcoholic drink, other than small tastes or sips (6 levels) | E.20, PDF p. 343 |
@@ -5781,7 +5781,7 @@ Source: ICPSR 36498 (PATH Study public-use files), version V25, and ICPSR 37786 
 | 7.5 | X07_YM1942_12M | Youth | entirely_excluded |  |  | In past 12 months, was intubated because of COVID-19 | E.21, PDF p. 364 |
 | 7.5 | X07_YN0129_OS | Youth | entirely_excluded |  |  | In past 12 months, tried to completely stop using: Other – specify | E.21, PDF p. 364 |
 | 7.5 | X07_YN0336_OS | Youth | entirely_excluded |  |  | Main reason you used a nicotine patch, nicotine gum, nicotine inhaler, nicotine nasal spray or lozenge (past year tobacco users): Some other reason – specify | E.21, PDF p. 364 |
-| 7.5 | X07_YN0349H_OS | Youth | entirely_excluded |  |  | Strength of nicotine patch last used (past year tobacco non- users): Some other strength – specify | E.21, PDF p. 364 |
+| 7.5 | X07_YN0349H_OS | Youth | entirely_excluded |  |  | Strength of nicotine patch last used (past year tobacco non-users): Some other strength – specify | E.21, PDF p. 364 |
 | 7.5 | X07_YN0349_OS | Youth | entirely_excluded |  |  | Strength of nicotine patch last used (past year tobacco users): Some other strength – specify | E.21, PDF p. 364 |
 | 7.5 | X07_YP1033_OS | Youth | entirely_excluded |  |  | Retail location where your pipe tobacco is purchased most of the time: Somewhere else – specify | E.21, PDF p. 364 |
 | 7.5 | X07_YP1118_OS | Youth | entirely_excluded |  |  | In past 30 days, how you usually got your own pipe tobacco: Some other way – specify | E.21, PDF p. 364 |
@@ -5992,37 +5992,37 @@ Source: ICPSR 36498 (PATH Study public-use files), version V25, and ICPSR 37786 
 | 7.5 | X07_AX0145_30 | Adult | replaced_by_derived | X07R_A_AX0145_NONTOB | 0 | Type of cancer is a non-tobacco related cancer (2 levels) | E.22, PDF p. 370 |
 | 7.5 | X07_AX0145_31 | Adult | replaced_by_derived | X07R_A_AX0145_NONTOB | 0 | Type of cancer is a non-tobacco related cancer (2 levels) | E.22, PDF p. 370 |
 | 7.5 | X07_AX0146_01 | Adult | replaced_by_derived | X07R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 372 |
-| 7.5 | X07_AX0146_02 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
-| 7.5 | X07_AX0146_03 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
-| 7.5 | X07_AX0146_04 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
-| 7.5 | X07_AX0146_05 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
+| 7.5 | X07_AX0146_02 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
+| 7.5 | X07_AX0146_03 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
+| 7.5 | X07_AX0146_04 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
+| 7.5 | X07_AX0146_05 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
 | 7.5 | X07_AX0146_06 | Adult | replaced_by_derived | X07R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 372 |
 | 7.5 | X07_AX0146_07 | Adult | replaced_by_derived | X07R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 372 |
 | 7.5 | X07_AX0146_08 | Adult | replaced_by_derived | X07R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 372 |
-| 7.5 | X07_AX0146_09 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
+| 7.5 | X07_AX0146_09 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
 | 7.5 | X07_AX0146_10 | Adult | replaced_by_derived | X07R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 372 |
 | 7.5 | X07_AX0146_11 | Adult | replaced_by_derived | X07R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 372 |
-| 7.5 | X07_AX0146_12 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
+| 7.5 | X07_AX0146_12 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
 | 7.5 | X07_AX0146_13 | Adult | replaced_by_derived | X07R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 372 |
 | 7.5 | X07_AX0146_14 | Adult | replaced_by_derived | X07R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 372 |
-| 7.5 | X07_AX0146_15 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
-| 7.5 | X07_AX0146_16 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
+| 7.5 | X07_AX0146_15 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
+| 7.5 | X07_AX0146_16 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
 | 7.5 | X07_AX0146_17 | Adult | replaced_by_derived | X07R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 372 |
-| 7.5 | X07_AX0146_18 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
-| 7.5 | X07_AX0146_19 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
+| 7.5 | X07_AX0146_18 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
+| 7.5 | X07_AX0146_19 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
 | 7.5 | X07_AX0146_20 | Adult | replaced_by_derived | X07R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 372 |
-| 7.5 | X07_AX0146_21 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
+| 7.5 | X07_AX0146_21 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
 | 7.5 | X07_AX0146_22 | Adult | replaced_by_derived | X07R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 372 |
-| 7.5 | X07_AX0146_23 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
-| 7.5 | X07_AX0146_24 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
-| 7.5 | X07_AX0146_25 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
+| 7.5 | X07_AX0146_23 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
+| 7.5 | X07_AX0146_24 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
+| 7.5 | X07_AX0146_25 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
 | 7.5 | X07_AX0146_26 | Adult | replaced_by_derived | X07R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 372 |
-| 7.5 | X07_AX0146_27 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
+| 7.5 | X07_AX0146_27 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
 | 7.5 | X07_AX0146_28 | Adult | replaced_by_derived | X07R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 372 |
-| 7.5 | X07_AX0146_29 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
-| 7.5 | X07_AX0146_30 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
-| 7.5 | X07_AX0146_31 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
-| 7.5 | X07_AX0148 | Adult | replaced_by_derived | X07R_A_AX0148 | 0 | Age range you were in when you were first told you had stomach or gastro- intestinal bleeding (6 levels) | E.22, PDF p. 369 |
+| 7.5 | X07_AX0146_29 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
+| 7.5 | X07_AX0146_30 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
+| 7.5 | X07_AX0146_31 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
+| 7.5 | X07_AX0148 | Adult | replaced_by_derived | X07R_A_AX0148 | 0 | Age range you were in when you were first told you had stomach or gastro-intestinal bleeding (6 levels) | E.22, PDF p. 369 |
 | 7.5 | X07_AX0150 | Adult | replaced_by_derived | X07R_A_AX0150 | 0 | Age range you were in when you were first told you had osteoporosis (6 levels) | E.22, PDF p. 369 |
 | 7.5 | X07_AX0198 | Adult | replaced_by_derived | X07R_A_AX0198 | 0 | Age range you were in when you were first told you had a bone fracture because you have fragile bones (6 levels) | E.22, PDF p. 369 |
 | 7.5 | X07_AX0249 | Adult | replaced_by_derived | X07R_A_AX0113 | 0 | Age range you were in when you were first told you had atrial fibrillation or Afib (6 levels) | E.22, PDF p. 369 |
@@ -6040,37 +6040,37 @@ Source: ICPSR 36498 (PATH Study public-use files), version V25, and ICPSR 37786 
 | 7.5 | X07_AX0263 | Adult | replaced_by_derived | X07R_A_AX0280 | 0 | Age range you were in when you were first told you had diabetes, sugar diabetes, high blood sugar or borderline diabetes (6 levels) | E.22, PDF p. 369 |
 | 7.5 | X07_AX0264 | Adult | replaced_by_derived | X07R_A_AX0143 | 0 | Age range you were in when you were first told you had an ulcer (6 levels) | E.22, PDF p. 369 |
 | 7.5 | X07_AX0265_01 | Adult | replaced_by_derived | X07R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 372 |
-| 7.5 | X07_AX0265_02 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
-| 7.5 | X07_AX0265_03 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
-| 7.5 | X07_AX0265_04 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
-| 7.5 | X07_AX0265_05 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
+| 7.5 | X07_AX0265_02 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
+| 7.5 | X07_AX0265_03 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
+| 7.5 | X07_AX0265_04 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
+| 7.5 | X07_AX0265_05 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
 | 7.5 | X07_AX0265_06 | Adult | replaced_by_derived | X07R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 372 |
 | 7.5 | X07_AX0265_07 | Adult | replaced_by_derived | X07R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 372 |
 | 7.5 | X07_AX0265_08 | Adult | replaced_by_derived | X07R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 372 |
-| 7.5 | X07_AX0265_09 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
+| 7.5 | X07_AX0265_09 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
 | 7.5 | X07_AX0265_10 | Adult | replaced_by_derived | X07R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 372 |
 | 7.5 | X07_AX0265_11 | Adult | replaced_by_derived | X07R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 372 |
-| 7.5 | X07_AX0265_12 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
+| 7.5 | X07_AX0265_12 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
 | 7.5 | X07_AX0265_13 | Adult | replaced_by_derived | X07R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 372 |
 | 7.5 | X07_AX0265_14 | Adult | replaced_by_derived | X07R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 372 |
-| 7.5 | X07_AX0265_15 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
-| 7.5 | X07_AX0265_16 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
+| 7.5 | X07_AX0265_15 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
+| 7.5 | X07_AX0265_16 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
 | 7.5 | X07_AX0265_17 | Adult | replaced_by_derived | X07R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 372 |
-| 7.5 | X07_AX0265_18 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
-| 7.5 | X07_AX0265_19 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
+| 7.5 | X07_AX0265_18 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
+| 7.5 | X07_AX0265_19 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
 | 7.5 | X07_AX0265_20 | Adult | replaced_by_derived | X07R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 372 |
-| 7.5 | X07_AX0265_21 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
+| 7.5 | X07_AX0265_21 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
 | 7.5 | X07_AX0265_22 | Adult | replaced_by_derived | X07R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 372 |
-| 7.5 | X07_AX0265_23 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
-| 7.5 | X07_AX0265_24 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
-| 7.5 | X07_AX0265_25 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
+| 7.5 | X07_AX0265_23 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
+| 7.5 | X07_AX0265_24 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
+| 7.5 | X07_AX0265_25 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
 | 7.5 | X07_AX0265_26 | Adult | replaced_by_derived | X07R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 372 |
-| 7.5 | X07_AX0265_27 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
+| 7.5 | X07_AX0265_27 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
 | 7.5 | X07_AX0265_28 | Adult | replaced_by_derived | X07R_A_AX0146_TOB | 0 | Age range when first tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 372 |
-| 7.5 | X07_AX0265_29 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
-| 7.5 | X07_AX0265_30 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
-| 7.5 | X07_AX0265_31 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco- related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
-| 7.5 | X07_AX0266 | Adult | replaced_by_derived | X07R_A_AX0148 | 0 | Age range you were in when you were first told you had stomach or gastro- intestinal bleeding (6 levels) | E.22, PDF p. 369 |
+| 7.5 | X07_AX0265_29 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
+| 7.5 | X07_AX0265_30 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
+| 7.5 | X07_AX0265_31 | Adult | replaced_by_derived | X07R_A_AX0146_NONTOB | 0 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.22, PDF p. 371 |
+| 7.5 | X07_AX0266 | Adult | replaced_by_derived | X07R_A_AX0148 | 0 | Age range you were in when you were first told you had stomach or gastro-intestinal bleeding (6 levels) | E.22, PDF p. 369 |
 | 7.5 | X07_AX0267 | Adult | replaced_by_derived | X07R_A_AX0150 | 0 | Age range you were in when you were first told you had osteoporosis (6 levels) | E.22, PDF p. 369 |
 | 7.5 | X07_AX0268 | Adult | replaced_by_derived | X07R_A_AX0198 | 0 | Age range you were in when you were first told you had a bone fracture because you have fragile bones (6 levels) | E.22, PDF p. 369 |
 | 7.5 | X07_AX0270 | Adult | replaced_by_derived | X07R_A_AX0074 | 0 | Age group when you had your first alcoholic drink, other than small tastes or sips (6 levels) | E.22, PDF p. 369 |
@@ -6823,7 +6823,7 @@ Source: ICPSR 36498 (PATH Study public-use files), version V25, and ICPSR 37786 
 | 8 | R08_AX0146_29 | Adult | replaced_by_derived | R08R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.24, PDF p. 395 |
 | 8 | R08_AX0146_30 | Adult | replaced_by_derived | R08R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.24, PDF p. 395 |
 | 8 | R08_AX0146_31 | Adult | replaced_by_derived | R08R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.24, PDF p. 395 |
-| 8 | R08_AX0148 | Adult | replaced_by_derived | R08R_A_AX0148 | 1 | Age range you were in when you were first told you had stomach or gastro- intestinal bleeding (6 levels) | E.24, PDF p. 393 |
+| 8 | R08_AX0148 | Adult | replaced_by_derived | R08R_A_AX0148 | 1 | Age range you were in when you were first told you had stomach or gastro-intestinal bleeding (6 levels) | E.24, PDF p. 393 |
 | 8 | R08_AX0150 | Adult | replaced_by_derived | R08R_A_AX0150 | 1 | Age range you were in when you were first told you had osteoporosis (6 levels) | E.24, PDF p. 393 |
 | 8 | R08_AX0198 | Adult | replaced_by_derived | R08R_A_AX0198 | 1 | Age range you were in when you were first told you had a bone fracture because you have fragile bones (6 levels) | E.24, PDF p. 393 |
 | 8 | R08_AX0249 | Adult | replaced_by_derived | R08R_A_AX0113 | 1 | Age range you were in when you were first told you had atrial fibrillation or Afib (6 levels) | E.24, PDF p. 392 |
@@ -6871,7 +6871,7 @@ Source: ICPSR 36498 (PATH Study public-use files), version V25, and ICPSR 37786 
 | 8 | R08_AX0265_29 | Adult | replaced_by_derived | R08R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.24, PDF p. 395 |
 | 8 | R08_AX0265_30 | Adult | replaced_by_derived | R08R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.24, PDF p. 395 |
 | 8 | R08_AX0265_31 | Adult | replaced_by_derived | R08R_A_AX0146_NONTOB | 1 | Age range when first non tobacco-related cancer was diagnosed (6 levels) | E.24, PDF p. 395 |
-| 8 | R08_AX0266 | Adult | replaced_by_derived | R08R_A_AX0148 | 1 | Age range you were in when you were first told you had stomach or gastro- intestinal bleeding (6 levels) | E.24, PDF p. 393 |
+| 8 | R08_AX0266 | Adult | replaced_by_derived | R08R_A_AX0148 | 1 | Age range you were in when you were first told you had stomach or gastro-intestinal bleeding (6 levels) | E.24, PDF p. 393 |
 | 8 | R08_AX0267 | Adult | replaced_by_derived | R08R_A_AX0150 | 1 | Age range you were in when you were first told you had osteoporosis (6 levels) | E.24, PDF p. 393 |
 | 8 | R08_AX0268 | Adult | replaced_by_derived | R08R_A_AX0198 | 1 | Age range you were in when you were first told you had a bone fracture because you have fragile bones (6 levels) | E.24, PDF p. 393 |
 | 8 | R08_AX0270 | Adult | replaced_by_derived | R08R_A_AX0074 | 1 | Age group when you had your first alcoholic drink, other than small tastes or sips (6 levels) | E.24, PDF p. 393 |
@@ -7441,7 +7441,7 @@ Source: ICPSR 36498 (PATH Study public-use files), version V25, and ICPSR 37786 
 | 4 | R04_AC9002_NN | Adult | 1 | How long smoking/smoked cigarettes fairly regularly – Number | F.4, PDF p. 412 |
 | 4 | R04_AC9029_NN | Adult | 1 | How long since you last smoked a cigarette – Number (Some day or current experimental smokers) | F.4, PDF p. 412 |
 | 4 | R04_AC1024_NN | Adult | 1 | Time to first cigarette after waking on days smoked – Number (current smokers) | F.4, PDF p. 412 |
-| 4 | R04_AC1024_30D_NN | Adult | 1 | Time to first cigarette after waking on days smoked – Number (non- current smokers) | F.4, PDF p. 412 |
+| 4 | R04_AC1024_30D_NN | Adult | 1 | Time to first cigarette after waking on days smoked – Number (non-current smokers) | F.4, PDF p. 412 |
 | 4 | R04_AC1051MC_NN | Adult | 1 | How long smoked regular brand of manufactured cigarettes – Number | F.4, PDF p. 412 |
 | 4 | R04_AV1006_RS | Adult | 0 | Age when first used an electronic nicotine product, even one or two times | F.4, PDF p. 412 |
 | 4 | R04_AV1007_NB | Adult | 0 | Age when first started using electronic nicotine products fairly regularly | F.4, PDF p. 412 |
@@ -7470,7 +7470,7 @@ Source: ICPSR 36498 (PATH Study public-use files), version V25, and ICPSR 37786 
 | 4 | R04_AG1021CG | Adult | 1 | Average number of cigarillos now smoked each day | F.4, PDF p. 413 |
 | 4 | R04_AG9029CG_NN | Adult | 1 | Time since last smoked cigarillos – Number (Some day or current experimental smokers) | F.4, PDF p. 413 |
 | 4 | R04_AG1024CG_NN | Adult | 1 | Time to first cigarillo after waking on days smoked – Number (current smokers) | F.4, PDF p. 413 |
-| 4 | R04_AG1024CG_30D_NN | Adult | 1 | Time to first cigarillo after waking on days smoked – Number (non- current smokers) | F.4, PDF p. 413 |
+| 4 | R04_AG1024CG_30D_NN | Adult | 1 | Time to first cigarillo after waking on days smoked – Number (non-current smokers) | F.4, PDF p. 413 |
 | 4 | R04_AG1040CG | Adult | 1 | Number of cigarillos that come/came in box or pack usually buy/bought | F.4, PDF p. 413 |
 | 4 | R04_AG1006FC_RS | Adult | 0 | Age when first smoked part or all of a filtered cigar, even one or two puffs | F.4, PDF p. 413 |
 | 4 | R04_AG1007FC_NB | Adult | 0 | Age when first started smoking filtered cigars fairly regularly | F.4, PDF p. 413 |
@@ -7481,7 +7481,7 @@ Source: ICPSR 36498 (PATH Study public-use files), version V25, and ICPSR 37786 
 | 4 | R04_AP1007_NB | Adult | 0 | Age when first started smoking a pipe filled with tobacco fairly regularly | F.4, PDF p. 413 |
 | 4 | R04_AP9029_NN | Adult | 1 | Time since last smoked a pipe filled with tobacco – Number (Some day or current experimental smokers) | F.4, PDF p. 413 |
 | 4 | R04_AP1024_NN | Adult | 1 | Time to first pipe bowl after waking on days smoked – Number (current smokers) | F.4, PDF p. 413 |
-| 4 | R04_AP1024_30D_NN | Adult | 1 | Time to first pipe bowl after waking on days smoked – Number (non- current smokers) | F.4, PDF p. 413 |
+| 4 | R04_AP1024_30D_NN | Adult | 1 | Time to first pipe bowl after waking on days smoked – Number (non-current smokers) | F.4, PDF p. 413 |
 | 4 | R04_AP1051_NN | Adult | 1 | How long smoked regular brand of pipe tobacco – Number | F.4, PDF p. 414 |
 | 4 | R04_AH1006_RS | Adult | 0 | Age when first smoked tobacco in a hookah, even one or two puffs | F.4, PDF p. 414 |
 | 4 | R04_AU1006_RS | Adult | 0 | Age when first used snus, even one or two times | F.4, PDF p. 414 |
@@ -7627,7 +7627,7 @@ Source: ICPSR 36498 (PATH Study public-use files), version V25, and ICPSR 37786 
 | 5 | R05_AG9029CG_NN | Adult | 1 | Time since last smoked cigarillos – Number (Some day or current experimental smokers) | F.6, PDF p. 418 |
 | 5 | R05_AG1023CG | Adult | 1 | In past 30 days, average number of cigarillos smoked per day on days smoked | F.6, PDF p. 418 |
 | 5 | R05_AG1024CG_NN | Adult | 1 | Time to first cigarillo after waking on days smoked – Number (current smokers) | F.6, PDF p. 418 |
-| 5 | R05_AG1024CG_30D_NN | Adult | 1 | Time to first cigarillo after waking on days smoked – Number (non- current smokers) | F.6, PDF p. 418 |
+| 5 | R05_AG1024CG_30D_NN | Adult | 1 | Time to first cigarillo after waking on days smoked – Number (non-current smokers) | F.6, PDF p. 418 |
 | 5 | R05_AG1051CG_NN | Adult | 1 | How long smoked regular brand of cigarillo – Number | F.6, PDF p. 418 |
 | 5 | R05_AG1020FC_NB | Adult | 0 | Age when first started smoking filtered cigars every day | F.6, PDF p. 418 |
 | 5 | R05_AG9029FC_NN | Adult | 1 | Time since last smoked filtered cigars – Number (Some day or current experimental smokers) | F.6, PDF p. 418 |
@@ -7891,7 +7891,7 @@ Source: ICPSR 36498 (PATH Study public-use files), version V25, and ICPSR 37786 
 | 6 | R06_AX0133 | Adult | 0 | Age when you were first told you had pre-cancerous oral lesions | F.9, PDF p. 426 |
 | 6 | R06_AX0280 | Adult | 0 | Age when you were first told you had diabetes, sugar diabetes, high blood sugar, or borderline diabetes | F.9, PDF p. 426 |
 | 6 | R06_AX0143 | Adult | 0 | Age when you were first told you had an ulcer | F.9, PDF p. 426 |
-| 6 | R06_AX0148 | Adult | 0 | Age when you were first told you had stomach or other gastro- intestinal bleeding | F.9, PDF p. 427 |
+| 6 | R06_AX0148 | Adult | 0 | Age when you were first told you had stomach or other gastro-intestinal bleeding | F.9, PDF p. 427 |
 | 6 | R06_AX0152 | Adult | 0 | Age when you were first told you had a cataract or glaucoma | F.9, PDF p. 427 |
 | 6 | R06_AX0146_07 | Adult | 0 | Age when colon cancer was first diagnosed | F.9, PDF p. 427 |
 | 6 | R06_AX0146_13 | Adult | 0 | Age when liver cancer was first diagnosed | F.9, PDF p. 427 |
@@ -8035,7 +8035,7 @@ Source: ICPSR 36498 (PATH Study public-use files), version V25, and ICPSR 37786 
 | 7 | R07_AX0133 | Adult | 0 | Age when you were first told you had pre-cancerous oral lesions | F.10, PDF p. 431 |
 | 7 | R07_AX0280 | Adult | 0 | Age when you were first told you had diabetes, sugar diabetes, high blood sugar, or borderline diabetes | F.10, PDF p. 431 |
 | 7 | R07_AX0143 | Adult | 0 | Age when you were first told you had an ulcer | F.10, PDF p. 431 |
-| 7 | R07_AX0148 | Adult | 0 | Age when you were first told you had stomach or other gastro- intestinal bleeding | F.10, PDF p. 431 |
+| 7 | R07_AX0148 | Adult | 0 | Age when you were first told you had stomach or other gastro-intestinal bleeding | F.10, PDF p. 431 |
 | 7 | R07_AX0146_02 | Adult | 0 | Age when blood cancer was first diagnosed | F.10, PDF p. 431 |
 | 7 | R07_AX0146_16 | Adult | 0 | Age when skin cancer (melanoma) was first diagnosed | F.10, PDF p. 431 |
 | 7 | R07_AX0146_19 | Adult | 0 | Age when ovarian cancer was first diagnosed | F.10, PDF p. 431 |
@@ -8176,7 +8176,7 @@ Source: ICPSR 36498 (PATH Study public-use files), version V25, and ICPSR 37786 
 | 7.5 | X07_AX0115 | Adult | 0 | Age when you were first told you had high cholesterol | F.11, PDF p. 435 |
 | 7.5 | X07_AX0120 | Adult | 0 | Age when you were first told you had COPD | F.11, PDF p. 435 |
 | 7.5 | X07_AX0729_NN | Adult | 0 | Time since you had your teeth cleaned by a dentist, hygienist, or other dental professional - Number | F.11, PDF p. 435 |
-| 7.5 | X07_AX0148 | Adult | 0 | Age when you were first told you had stomach or other gastro- intestinal bleeding | F.11, PDF p. 435 |
+| 7.5 | X07_AX0148 | Adult | 0 | Age when you were first told you had stomach or other gastro-intestinal bleeding | F.11, PDF p. 435 |
 | 7.5 | X07_AX0289 | Adult | 0 | Age when you had your first seizure | F.11, PDF p. 435 |
 | 7.5 | X07_AX0762 | Adult | 0 | Age when you were first told you that you had a psychotic illness or episode | F.11, PDF p. 435 |
 | 7.5 | X07_AM1937_12M | Adult | 0 | In past 12 months, total number of days hospitalized because of COVID-19 | F.11, PDF p. 435 |
@@ -8339,7 +8339,7 @@ Source: ICPSR 36498 (PATH Study public-use files), version V25, and ICPSR 37786 
 | 8 | R08_AX0696 | Adult | 1 | In the last seven days, number of times used dental floss or any other device to clean between teeth | F.12, PDF p. 440 |
 | 8 | R08_AX0133 | Adult | 0 | Age when you were first told you had pre-cancerous oral lesions | F.12, PDF p. 440 |
 | 8 | R08_AX0280 | Adult | 0 | Age when you were first told you had diabetes, sugar diabetes, high blood sugar, or borderline diabetes | F.12, PDF p. 440 |
-| 8 | R08_AX0148 | Adult | 0 | Age when you were first told you had stomach or other gastro- intestinal bleeding | F.12, PDF p. 440 |
+| 8 | R08_AX0148 | Adult | 0 | Age when you were first told you had stomach or other gastro-intestinal bleeding | F.12, PDF p. 440 |
 | 8 | R08_AX0146_01 | Adult | 0 | Age when bladder cancer was first diagnosed | F.12, PDF p. 440 |
 | 8 | R08_AX0146_14 | Adult | 0 | Age when lung cancer was first diagnosed | F.12, PDF p. 440 |
 | 8 | R08_AX0146_23 | Adult | 0 | Age when skin (non-melanoma) cancer was first diagnosed | F.12, PDF p. 440 |
