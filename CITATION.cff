@@ -1,0 +1,80 @@
+cff-version: 1.2.0
+message: "If you use this site, please cite it as below, and cite the PATH Study releases it documents (listed under references)."
+type: dataset
+title: "PATH Study documentation explorer"
+abstract: "An unofficial, searchable guide to the documentation of the Population Assessment of Tobacco and Health (PATH) Study, built from ICPSR documentation-only bundles. No microdata."
+authors:
+  - family-names: Hebert
+    given-names: Reginald
+    website: "https://reginaldhebert.com/"
+license: CC-BY-4.0
+date-released: "2026-12-07"
+url: "https://reginaldhebert.com/path_explorer/"
+repository: "https://github.com/rbhebert/path_explorer"
+keywords:
+  - PATH Study
+  - tobacco
+  - survey documentation
+  - codebooks
+  - ICPSR
+references:
+  - type: data
+    title: "Population Assessment of Tobacco and Health (PATH) Study [United States] Public-Use Files"
+    authors:
+      - name: "United States Department of Health and Human Services. National Institutes of Health. National Institute on Drug Abuse"
+      - name: "United States Department of Health and Human Services. Food and Drug Administration. Center for Tobacco Products"
+    publisher:
+      name: "Inter-university Consortium for Political and Social Research"
+    version: "v25"
+    date-released: "2026-07-09"
+    doi: "10.3886/ICPSR36498.v25"
+  - type: data
+    title: "Population Assessment of Tobacco and Health (PATH) Study [United States] Special Collection Public-Use Files"
+    authors:
+      - name: "United States Department of Health and Human Services. National Institutes of Health. National Institute on Drug Abuse"
+      - name: "United States Department of Health and Human Services. Food and Drug Administration. Center for Tobacco Products"
+    publisher:
+      name: "Inter-university Consortium for Political and Social Research"
+    version: "v10"
+    date-released: "2026-07-08"
+    doi: "10.3886/ICPSR37786.v10"
+  - type: data
+    title: "Population Assessment of Tobacco and Health (PATH) Study [United States] Restricted-Use Files"
+    authors:
+      - name: "United States Department of Health and Human Services. National Institutes of Health. National Institute on Drug Abuse"
+      - name: "United States Department of Health and Human Services. Food and Drug Administration. Center for Tobacco Products"
+    publisher:
+      name: "Inter-university Consortium for Political and Social Research"
+    version: "v47"
+    date-released: "2026-07-09"
+    doi: "10.3886/ICPSR36231.v47"
+  - type: data
+    title: "Population Assessment of Tobacco and Health (PATH) Study [United States] Special Collection Restricted-Use Files"
+    authors:
+      - name: "United States Department of Health and Human Services. National Institutes of Health. National Institute on Drug Abuse"
+      - name: "United States Department of Health and Human Services. Food and Drug Administration. Center for Tobacco Products"
+    publisher:
+      name: "Inter-university Consortium for Political and Social Research"
+    version: "v14"
+    date-released: "2026-04-13"
+    doi: "10.3886/ICPSR37519.v14"
+  - type: data
+    title: "Population Assessment of Tobacco and Health (PATH) Study [United States] Biomarker Restricted-Use Files"
+    authors:
+      - name: "United States Department of Health and Human Services. National Institutes of Health. National Institute on Drug Abuse"
+      - name: "United States Department of Health and Human Services. Food and Drug Administration. Center for Tobacco Products"
+    publisher:
+      name: "Inter-university Consortium for Political and Social Research"
+    version: "v27"
+    date-released: "2025-12-10"
+    doi: "10.3886/ICPSR36840.v27"
+  - type: data
+    title: "Population Assessment of Tobacco and Health (PATH) Study [United States] Master Linkage Files"
+    authors:
+      - name: "United States Department of Health and Human Services. National Institutes of Health. National Institute on Drug Abuse"
+      - name: "United States Department of Health and Human Services. Food and Drug Administration. Center for Tobacco Products"
+    publisher:
+      name: "Inter-university Consortium for Political and Social Research"
+    version: "v21"
+    date-released: "2026-07-07"
+    doi: "10.3886/ICPSR38008.v21"

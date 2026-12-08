@@ -1,0 +1,3002 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.10" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>PATH documentation: bidis_kreteks_skip_patterns.md</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      white-space: pre-wrap;
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+<style>body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;max-width:60rem;margin:0 auto; padding:1rem 1.5rem 3rem;line-height:1.5;color:#1d2433}table{border-collapse:collapse;font-size:.88rem; display:block;overflow-x:auto}th,td{border:1px solid #d6dbe3;padding:3px 7px;text-align:left;vertical-align:top} th{background:#f1f4f8}code{background:#f1f4f8;padding:0 3px;border-radius:3px} pre{background:#f1f4f8;padding:8px;overflow-x:auto}.kbnav{font-size:.85rem;border-bottom:1px solid #d6dbe3; padding-bottom:6px;margin-bottom:1rem}.kbnav a{margin-right:1rem}</style>
+</head>
+<body>
+<div class="kbnav"><a href="../../index.html">&larr; PATH documentation explorer</a><a href="../README.html">Knowledge base contents</a><a href="bidis_kreteks_skip_patterns.md">Markdown source</a></div>
+<h1 id="skip-patterns-bidis_kreteks">Skip patterns: bidis_kreteks</h1>
+<p>Who was asked the items tagged <code>bidis_kreteks</code> [model
+tag], and how that changed between waves. Overview:
+products/bidis_kreteks.md.</p>
+<p>Source: ICPSR 36498 (PATH Study public-use files), version V25, and
+ICPSR 37786 (Special Collection public-use files: Waves 4.5, 5.5, 7.5,
+PATH-ATS), version V10; documentation-only bundles. Built on 2026-12-07;
+see README.md for provenance labels.</p>
+<h2 id="skip-patterns-who-was-asked-and-how-they-changed">Skip patterns
+(who was asked) and how they changed</h2>
+<p>188 items have a skip pattern (ASK text) in at least one wave; 82 of
+them change between waves (128 changes). For each changing item: the
+first-wave text from the codebook, then each change with its type and
+one-line description [model tag] and the new text.</p>
+<p>Change types [model tag]: broadened 11; mixed 32; narrowed 1;
+redefined 74; wording_only 10</p>
+<ul>
+<li><strong>youth YB1022BD</strong> (In past 30 days, number of days
+smoked a bidi on days smoked). Wave 1: "Past 30 day bidi users
+(R01_PAST30DAY_BIDI = 1)." (36498-1002-Codebook.pdf p. 412)
+<ul>
+<li>W1 to W2: broadened [model tag]: Past 30 day bidi users became youth
+bidi/kretek smokers, adding kretek. New text: "Youth respondents who are
+past 30 day bidi/kretek smokers." (36498-2002-Codebook.pdf p. 605)</li>
+</ul></li>
+<li><strong>youth YB1022KK</strong> (In past 30 days, number of days
+smoked a kretek on days smoked). Wave 1: "Past 30 day kretek users
+(R01_PAST30DAY_KRETEK = 1)." (36498-1002-Codebook.pdf p. 437)
+<ul>
+<li>W1 to W2: broadened [model tag]: Past 30 day kretek users became
+past 30 day bidi/kretek smokers, adding bidis to the product list. New
+text: "Youth respondents who are past 30 day bidi/kretek smokers."
+(36498-2002-Codebook.pdf p. 607)</li>
+</ul></li>
+<li><strong>youth YB1023BD</strong> (In past 30 days, number of bidis
+smoked on days smoked). Wave 1: "Past 30 day bidi users
+(R01_PAST30DAY_BIDI = 1)." (36498-1002-Codebook.pdf p. 413)
+<ul>
+<li>W1 to W2: broadened [model tag]: Past 30 day bidi users became youth
+bidi/kretek smokers, adding kretek. New text: "Youth respondents who are
+past 30 day bidi/kretek smokers." (36498-2002-Codebook.pdf p. 606)</li>
+</ul></li>
+<li><strong>youth YB1023KK</strong> (In past 30 days, number of kreteks
+smoked on days smoked). Wave 1: "Past 30 day kretek users
+(R01_PAST30DAY_KRETEK = 1)." (36498-1002-Codebook.pdf p. 437)
+<ul>
+<li>W1 to W2: broadened [model tag]: Past 30 day kretek users became
+past 30 day bidi/kretek smokers, adding bidis to the product list. New
+text: "Youth respondents who are past 30 day bidi/kretek smokers."
+(36498-2002-Codebook.pdf p. 608)</li>
+</ul></li>
+<li><strong>youth YB1112BD</strong> (Last time you smoked a bidi, even
+one or two puffs). Wave 1: "Respondents who have ever smoked a bidi
+(R01_YB9102_01 = 1)." (36498-1002-Codebook.pdf p. 412)
+<ul>
+<li>W1 to W2: broadened [model tag]: The product list expanded from
+bidis to bidis/kretek, adding products. New text: "Youth respondents who
+have ever smoked a bidi/kretek." (36498-2002-Codebook.pdf p. 604)</li>
+</ul></li>
+<li><strong>youth YB1112KK</strong> (Last time you smoked a kretek, even
+one or two puffs). Wave 1: "Respondents who have ever smoked a kretek
+(R01_YB9102_02 = 1)." (36498-1002-Codebook.pdf p. 436)
+<ul>
+<li>W1 to W2: broadened [model tag]: Product list broadened from kretek
+only to bidi/kretek, and now specified as youth respondents. New text:
+"Youth respondents who have ever smoked a bidi/kretek."
+(36498-2002-Codebook.pdf p. 606)</li>
+</ul></li>
+<li><strong>youth YB9102_12M_01</strong> (In past 12 months, tried bidis
+even one or two times). Wave 2: "Continuing youth respondents."
+(36498-2002-Codebook.pdf p. 602)
+<ul>
+<li>W2 to W3: broadened [model tag]: New baseline youth who have ever
+seen or heard of and ever used bidis or kreteks were added to continuing
+youth. New text: "Continuing youth respondents, or new baseline youth
+respondents who have ever seen or heard of bidis or kreteks and have
+ever used bidis or kreteks." (36498-3002-Codebook.pdf p. 594)</li>
+<li>W3 to W4: wording_only [model tag]: The wording changed from 'used'
+to 'smoked' bidis or kreteks and the cohort clauses were reordered; the
+eligible population is the same. New text: "New baseline youth
+respondents who have ever seen or heard of bidis or kreteks and have
+ever smoked bidis or kreteks, or continuing youth respondents."
+(36498-4002-Codebook.pdf p. 577)</li>
+</ul></li>
+<li><strong>youth YB9102_12M_02</strong> (In past 12 months, tried
+kreteks even one or two times). Wave 2: "Continuing youth respondents."
+(36498-2002-Codebook.pdf p. 603)
+<ul>
+<li>W2 to W3: broadened [model tag]: New baseline youth who have ever
+seen or heard of and ever used bidis or kreteks were added to continuing
+youth. New text: "Continuing youth respondents, or new baseline youth
+respondents who have ever seen or heard of bidis or kreteks and have
+ever used bidis or kreteks." (36498-3002-Codebook.pdf p. 595)</li>
+<li>W3 to W4: wording_only [model tag]: The wording changed from 'used'
+to 'smoked' bidis or kreteks and the cohort clauses were reordered; the
+eligible population is the same. New text: "New baseline youth
+respondents who have ever seen or heard of bidis or kreteks and have
+ever smoked bidis or kreteks, or continuing youth respondents."
+(36498-4002-Codebook.pdf p. 577)</li>
+</ul></li>
+<li><strong>youth YB9102_12M_03</strong> (In past 12 months, never tried
+bidis or kreteks). Wave 2: "Continuing youth respondents."
+(36498-2002-Codebook.pdf p. 603)
+<ul>
+<li>W2 to W3: broadened [model tag]: New baseline youth who have ever
+seen or heard of and ever used bidis or kreteks were added to continuing
+youth. New text: "Continuing youth respondents, or new baseline youth
+respondents who have ever seen or heard of bidis or kreteks and have
+ever used bidis or kreteks." (36498-3002-Codebook.pdf p. 596)</li>
+<li>W3 to W4: wording_only [model tag]: The wording changed from 'used'
+to 'smoked' bidis or kreteks and the cohort clauses were reordered; the
+eligible population is the same. New text: "New baseline youth
+respondents who have ever seen or heard of bidis or kreteks and have
+ever smoked bidis or kreteks, or continuing youth respondents."
+(36498-4002-Codebook.pdf p. 578)</li>
+</ul></li>
+<li><strong>youth YB9102_30D_01</strong> (In past 30 days, tried bidis
+even one or two times). Wave 3: "Continuing youth respondents who have
+used bidis or kreteks in the past 12 months, or new baseline youth
+respondents who have ever seen or heard of bidis or kreteks and have
+ever used bidis or kreteks and have used bidis or kreteks in the past 12
+months." (36498-3002-Codebook.pdf p. 596)
+<ul>
+<li>W3 to W4: wording_only [model tag]: The wording changed from 'used'
+to 'smoked' bidis or kreteks and the cohort clauses were reordered; the
+eligible population is the same. New text: "New baseline youth
+respondents who have ever seen or heard of bidis or kreteks and have
+ever smoked bidis or kreteks and have smoked bidis or kreteks in the
+past 12 months, or continuing youth respondents who have smoked bidis or
+kreteks in the past 12 months." (36498-4002-Codebook.pdf p. 579)</li>
+</ul></li>
+<li><strong>youth YB9102_30D_02</strong> (In past 30 days, tried kreteks
+even one or two times). Wave 3: "Continuing youth respondents who have
+used bidis or kreteks in the past 12 months, or new baseline youth
+respondents who have ever seen or heard of bidis or kreteks and have
+ever used bidis or kreteks and have used bidis or kreteks in the past 12
+months." (36498-3002-Codebook.pdf p. 597)
+<ul>
+<li>W3 to W4: wording_only [model tag]: The wording changed from 'used'
+to 'smoked' bidis or kreteks and the cohort clauses were reordered; the
+eligible population is the same. New text: "New baseline youth
+respondents who have ever seen or heard of bidis or kreteks and have
+ever smoked bidis or kreteks and have smoked bidis or kreteks in the
+past 12 months, or continuing youth respondents who have smoked bidis or
+kreteks in the past 12 months." (36498-4002-Codebook.pdf p. 580)</li>
+</ul></li>
+<li><strong>youth YB9102_30D_03</strong> (In past 30 days, never tried
+bidis or kreteks). Wave 3: "Continuing youth respondents who have used
+bidis or kreteks in the past 12 months, or new baseline youth
+respondents who have ever seen or heard of bidis or kreteks and have
+ever used bidis or kreteks and have used bidis or kreteks in the past 12
+months." (36498-3002-Codebook.pdf p. 598)
+<ul>
+<li>W3 to W4: wording_only [model tag]: The wording changed from 'used'
+to 'smoked' bidis or kreteks and the cohort clauses were reordered; the
+eligible population is the same. New text: "New baseline youth
+respondents who have ever seen or heard of bidis or kreteks and have
+ever smoked bidis or kreteks and have smoked bidis or kreteks in the
+past 12 months, or continuing youth respondents who have smoked bidis or
+kreteks in the past 12 months." (36498-4002-Codebook.pdf p. 581)</li>
+</ul></li>
+<li><strong>youth YN0129_11</strong> (In past 12 months, tried to
+completely stop using: Bidis). Wave 5: "Youth respondents who are past
+30 day tobacco users and are past 30 day "not-light" traditional cigar
+smokers or past 30 day "not-light" cigarillo smokers or past 30 day
+"not-light" filtered cigar smokers or past 30 day pipe smokers or past
+30 day hookah smokers or past 30 day "not-light" snus pouch users or
+past 30 day "not-light" smokeless tobacco users or past 30 day
+dissolvable tobacco users or past 30 day bidi smokers or past 30 day
+kretek smokers and have not tried to completely stop using all tobacco
+products within the past 12 months or did not know or refused to report
+whether they have tried to completely stop using all tobacco products
+within the past 12 months and have tried to completely stop using any
+tobacco product in the past 12 months." (36498-5002-Codebook.pdf p. 664)
+<ul>
+<li>W6 to W7: mixed [model tag]: Dissolvable tobacco users and kretek
+smokers were dropped from the product list and IQOS users were added;
+the quit-attempt conditions are unchanged. New text: "Youth respondents
+who are past 30 day tobacco users and are past 30 day "not-light"
+traditional cigar smokers or past 30 day "not-light" cigarillo smokers
+or past 30 day "not-light" filtered cigar smokers or past 30 day pipe
+smokers or past 30 day hookah smokers or past 30 day "not-light" snus
+pouch users or past 30 day "not-light" smokeless tobacco users or past
+30 day IQOS users or past 30 day bidi smokers and have not tried to
+completely stop using all tobacco products within the past 12 months or
+did not know or refused to report whether they have tried to completely
+stop using all tobacco products within the past 12 months and have tried
+to completely stop using any tobacco product in the past 12 months."
+(36498-7002-Codebook.pdf p. 842)</li>
+</ul></li>
+<li><strong>youth YR0230</strong> (In past 30 days, how often noticed
+health warnings on packages of bidis or kreteks). Wave 1: "Past 30 day
+users of bidis or kreteks (R01_PAST30DAY_BIDI = 1 OR
+R01_PAST30DAY_KRETEK = 1)." (36498-1002-Codebook.pdf p. 610)
+<ul>
+<li>W1 to W2: wording_only [model tag]: Past 30 day bidi or kretek users
+restated as bidi smokers or kretek smokers; same condition. New text:
+"Youth respondents who are past 30 day bidi smokers or are past 30 day
+kretek smokers." (36498-2002-Codebook.pdf p. 829)</li>
+</ul></li>
+<li><strong>youth YX0300BC</strong> (Considered switching completely
+from using bidis to smoking cigarettes). Wave 1: "Past 30 days users of
+bidis who have ever tried smoking cigarettes (R01_PAST30DAY_BIDI = 1 AND
+R01_YC1002 = 1)." (36498-1002-Codebook.pdf p. 480)
+<ul>
+<li>W1 to W2: broadened [model tag]: Past 30 day bidi users who ever
+smoked a cigarette became past 30 day users of any of products 1-11 who
+ever smoked a cigarette, adding products. New text: "Youth respondents
+who are past 30 day [USEPROD(1-11)] users and have ever smoked a
+cigarette. This question asks about switching from each product the
+respondent has used in the past 30 days, to cigarettes."
+(36498-2002-Codebook.pdf p. 632)</li>
+</ul></li>
+<li><strong>youth YX0300KC</strong> (Considered switching completely
+from using kreteks to smoking cigarettes). Wave 1: "Past 30 days users
+of kreteks who have ever tried smoking cigarettes (R01_PAST30DAY_KRETEK
+= 1 AND R01_YC1002 = 1)." (36498-1002-Codebook.pdf p. 481)
+<ul>
+<li>W1 to W2: broadened [model tag]: Eligibility changed from past 30
+day kretek users who ever smoked a cigarette to past 30 day users of any
+of 11 listed products who ever smoked a cigarette. New text: "Youth
+respondents who are past 30 day [USEPROD(1-11)] users and have ever
+smoked a cigarette. This question asks about switching from each product
+the respondent has used in the past 30 days, to cigarettes."
+(36498-2002-Codebook.pdf p. 633)</li>
+</ul></li>
+<li><strong>youth YX0301</strong> (Agree/disagree: Considered switching
+completely from using [other tobacco products used in past 30 days] to
+using e-cigarettes or other electronic nicotine products). Wave 3:
+"Youth respondents who have ever used electronic nicotine products and
+are past 30 days users of at least one non- electronic tobacco product."
+(36498-3002-Codebook.pdf p. 684)
+<ul>
+<li>W3 to W4: wording_only [model tag]: Only a hyphenation/spacing fix
+in 'non-electronic'. New text: "Youth respondents who have ever used
+electronic nicotine products and are past 30 days users of at least one
+non-electronic tobacco product." (36498-4002-Codebook.pdf p. 673)</li>
+<li>W4 to W5: wording_only [model tag]: 'Electronic nicotine products'
+replaced by 'an ENP'; same condition. New text: "Youth respondents who
+have ever used an ENP and are past 30 days users of at least one
+non-electronic tobacco product." (36498-5002-Codebook.pdf p. 780)</li>
+<li>W4.5 to W5 (special collection): wording_only [model tag]:
+'Electronic nicotine products' replaced by 'an ENP'; same condition. New
+text: "Youth respondents who have ever used an ENP and are past 30 days
+users of at least one non-electronic tobacco product."
+(36498-5002-Codebook.pdf p. 780)</li>
+</ul></li>
+<li><strong>youth YX0307B_01</strong> (Have not considered switching
+from bidis to another product). Wave 1: "Past 30 days users of bidis
+(R01_PAST30DAY_BIDI = 1)." (36498-1002-Codebook.pdf p. 545)
+<ul>
+<li>W1 to W2: redefined [model tag]: Past 30 day bidi users became past
+30 day users of any listed product who have heard of but never used at
+least one other product. New text: "Youth respondents who are past 30
+day [USEPROD(1-12)] users and have heard of but never used at least one
+other product. This question asks about switching from each product the
+respondent uses to any of the products they have heard of but never
+used." (36498-2002-Codebook.pdf p. 737)</li>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 836)</li>
+</ul></li>
+<li><strong>youth YX0307B_02</strong> (Considered switching from bidis
+to cigarettes). Wave 1: "Past 30 days users of bidis (R01_PAST30DAY_BIDI
+= 1)." (36498-1002-Codebook.pdf p. 546)
+<ul>
+<li>W1 to W2: redefined [model tag]: Past 30 day bidi users became past
+30 day users of any listed product who have heard of but never used at
+least one other product. New text: "Youth respondents who are past 30
+day [USEPROD(1-12)] users and have heard of but never used at least one
+other product. This question asks about switching from each product the
+respondent uses to any of the products they have heard of but never
+used." (36498-2002-Codebook.pdf p. 738)</li>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 837)</li>
+</ul></li>
+<li><strong>youth YX0307B_03</strong> (Considered switching from bidis
+to e-cigarettes or other electronic nicotine products). Wave 1: "Past 30
+days users of bidis (R01_PAST30DAY_BIDI = 1)." (36498-1002-Codebook.pdf
+p. 547)
+<ul>
+<li>W1 to W2: redefined [model tag]: Past 30 day bidi users became past
+30 day users of any listed product who have heard of but never used at
+least one other product. New text: "Youth respondents who are past 30
+day [USEPROD(1-12)] users and have heard of but never used at least one
+other product. This question asks about switching from each product the
+respondent uses to any of the products they have heard of but never
+used." (36498-2002-Codebook.pdf p. 739)</li>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 838)</li>
+</ul></li>
+<li><strong>youth YX0307B_04</strong> (Considered switching from bidis
+to traditional cigars). Wave 1: "Past 30 days users of bidis
+(R01_PAST30DAY_BIDI = 1)." (36498-1002-Codebook.pdf p. 548)
+<ul>
+<li>W1 to W2: redefined [model tag]: Past 30 day bidi users became past
+30 day users of any listed product who have heard of but never used at
+least one other product. New text: "Youth respondents who are past 30
+day [USEPROD(1-12)] users and have heard of but never used at least one
+other product. This question asks about switching from each product the
+respondent uses to any of the products they have heard of but never
+used." (36498-2002-Codebook.pdf p. 740)</li>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 839)</li>
+</ul></li>
+<li><strong>youth YX0307B_05</strong> (Considered switching from bidis
+to cigarillos). Wave 1: "Past 30 days users of bidis (R01_PAST30DAY_BIDI
+= 1)." (36498-1002-Codebook.pdf p. 548)
+<ul>
+<li>W1 to W2: redefined [model tag]: Past 30 day bidi users became past
+30 day users of any listed product who have heard of but never used at
+least one other product. New text: "Youth respondents who are past 30
+day [USEPROD(1-12)] users and have heard of but never used at least one
+other product. This question asks about switching from each product the
+respondent uses to any of the products they have heard of but never
+used." (36498-2002-Codebook.pdf p. 741)</li>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 841)</li>
+</ul></li>
+<li><strong>youth YX0307B_06</strong> (Considered switching from bidis
+to filtered cigars). Wave 1: "Past 30 days users of bidis
+(R01_PAST30DAY_BIDI = 1)." (36498-1002-Codebook.pdf p. 549)
+<ul>
+<li>W1 to W2: redefined [model tag]: Past 30 day bidi users became past
+30 day users of any listed product who have heard of but never used at
+least one other product. New text: "Youth respondents who are past 30
+day [USEPROD(1-12)] users and have heard of but never used at least one
+other product. This question asks about switching from each product the
+respondent uses to any of the products they have heard of but never
+used." (36498-2002-Codebook.pdf p. 742)</li>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 842)</li>
+</ul></li>
+<li><strong>youth YX0307B_07</strong> (Considered switching from bidis
+to pipes). Wave 1: "Past 30 days users of bidis (R01_PAST30DAY_BIDI =
+1)." (36498-1002-Codebook.pdf p. 550)
+<ul>
+<li>W1 to W2: redefined [model tag]: Past 30 day bidi users became past
+30 day users of any listed product who have heard of but never used at
+least one other product. New text: "Youth respondents who are past 30
+day [USEPROD(1-12)] users and have heard of but never used at least one
+other product. This question asks about switching from each product the
+respondent uses to any of the products they have heard of but never
+used." (36498-2002-Codebook.pdf p. 743)</li>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 843)</li>
+</ul></li>
+<li><strong>youth YX0307B_08</strong> (Considered switching from bidis
+to hookahs). Wave 1: "Past 30 days users of bidis (R01_PAST30DAY_BIDI =
+1)." (36498-1002-Codebook.pdf p. 550)
+<ul>
+<li>W1 to W2: redefined [model tag]: Past 30 day bidi users became past
+30 day users of any listed product who have heard of but never used at
+least one other product. New text: "Youth respondents who are past 30
+day [USEPROD(1-12)] users and have heard of but never used at least one
+other product. This question asks about switching from each product the
+respondent uses to any of the products they have heard of but never
+used." (36498-2002-Codebook.pdf p. 744)</li>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 844)</li>
+</ul></li>
+<li><strong>youth YX0307B_09</strong> (Considered switching from bidis
+to snus). Wave 1: "Past 30 days users of bidis (R01_PAST30DAY_BIDI =
+1)." (36498-1002-Codebook.pdf p. 551)
+<ul>
+<li>W1 to W2: redefined [model tag]: Past 30 day bidi users became past
+30 day users of any listed product who have heard of but never used at
+least one other product. New text: "Youth respondents who are past 30
+day [USEPROD(1-12)] users and have heard of but never used at least one
+other product. This question asks about switching from each product the
+respondent uses to any of the products they have heard of but never
+used." (36498-2002-Codebook.pdf p. 745)</li>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 846)</li>
+</ul></li>
+<li><strong>youth YX0307B_10</strong> (Considered switching from bidis
+to other smokeless tobacco such as moist snuff, dip, spit, or chewing
+tobacco). Wave 2: "Youth respondents who are past 30 day [USEPROD(1-12)]
+users and have heard of but never used at least one other product. This
+question asks about switching from each product the respondent uses to
+any of the products they have heard of but never used."
+(36498-2002-Codebook.pdf p. 746)
+<ul>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 847)</li>
+</ul></li>
+<li><strong>youth YX0307B_11</strong> (Considered switching from bidis
+to dissolvable tobacco). Wave 1: "Past 30 days users of bidis
+(R01_PAST30DAY_BIDI = 1)." (36498-1002-Codebook.pdf p. 552)
+<ul>
+<li>W1 to W3: redefined [model tag]: Past 30 day bidi users became past
+30 day tobacco users who are not users of every tobacco product. New
+text: "Youth respondents who are past 30 day tobacco users and are not
+past 30 day users of every tobacco product." (36498-3002-Codebook.pdf p.
+848)</li>
+</ul></li>
+<li><strong>youth YX0307B_12</strong> (Considered switching from bidis
+to kreteks). Wave 1: "Past 30 days users of bidis (R01_PAST30DAY_BIDI =
+1)." (36498-1002-Codebook.pdf p. 553)
+<ul>
+<li>W1 to W2: redefined [model tag]: Past 30 day bidi users became past
+30 day users of any listed product who have heard of but never used at
+least one other product. New text: "Youth respondents who are past 30
+day [USEPROD(1-12)] users and have heard of but never used at least one
+other product. This question asks about switching from each product the
+respondent uses to any of the products they have heard of but never
+used." (36498-2002-Codebook.pdf p. 747)</li>
+</ul></li>
+<li><strong>youth YX0307B_13</strong> (Considered switching from bidis
+to kreteks). Wave 2: "Youth respondents who are past 30 day
+[USEPROD(1-12)] users and have heard of but never used at least one
+other product. This question asks about switching from each product the
+respondent uses to any of the products they have heard of but never
+used." (36498-2002-Codebook.pdf p. 748)
+<ul>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 849)</li>
+</ul></li>
+<li><strong>youth YX0307B_14</strong> (Considered switching from bidis
+to IQOS). Wave 6: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-6002-Codebook.pdf p. 1006)
+<ul>
+<li>W7 to W7.5 (special collection): wording_only [model tag]: Only an
+ASK Specification with variable names was added; the population of past
+30 day tobacco users not using every product is unchanged. New text:
+"Youth respondents who are past 30 day tobacco users and are not past 30
+day users of every tobacco product. ASK Specification: IF
+X07_PAST30DAY_TOB = 1 AND (X07_PAST30DAY_CIGS != 1 OR
+X07_PAST30DAY_EPRODS != 1 OR X07_PAST30DAY_GTRAD != 1 OR
+X07_PAST30DAY_GRILLO != 1 OR X07_PAST30DAY_GFILTR != 1 OR
+X07_PAST30DAY_PIPE != 1 OR X07_PAST30DAY_HOOK != 1 OR X07_PAST30DAY_SNUS
+!= 1 OR X07_PAST30DAY_SMKLS != 1 OR X07_PAST30DAY_IQOS != 1 OR
+X07_PAST30DAY_BIDI != 1)." (37786-4002-Codebook.pdf p. 1054)</li>
+</ul></li>
+<li><strong>youth YX0307C_11</strong> (Considered switching from
+cigarettes to dissolvable tobacco). Wave 2: "Youth respondents who are
+past 30 day [USEPROD(1-12)] users and have heard of but never used at
+least one other product. This question asks about switching from each
+product the respondent uses to any of the products they have heard of
+but never used." (36498-2002-Codebook.pdf p. 785)
+<ul>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 697)</li>
+</ul></li>
+<li><strong>youth YX0307C_12</strong> (Considered switching from
+cigarettes to bidis). Wave 2: "Youth respondents who are past 30 day
+[USEPROD(1-12)] users and have heard of but never used at least one
+other product. This question asks about switching from each product the
+respondent uses to any of the products they have heard of but never
+used." (36498-2002-Codebook.pdf p. 786)
+<ul>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 698)</li>
+</ul></li>
+<li><strong>youth YX0307C_13</strong> (Considered switching from
+cigarettes to kreteks). Wave 2: "Youth respondents who are past 30 day
+[USEPROD(1-12)] users and have heard of but never used at least one
+other product. This question asks about switching from each product the
+respondent uses to any of the products they have heard of but never
+used." (36498-2002-Codebook.pdf p. 787)
+<ul>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 699)</li>
+</ul></li>
+<li><strong>youth YX0307D_10</strong> (Considered switching from
+dissolvable tobacco to other smokeless tobacco such as moist snuff, dip,
+spit, or chewing tobacco). Wave 1: "Past 30 days users of dissolvable
+tobacco (R01_PAST30DAY_DISS = 1)." (36498-1002-Codebook.pdf p. 543)
+<ul>
+<li>W1 to W3: mixed [model tag]: Eligibility changed from past 30 day
+dissolvable users to any past 30 day tobacco user (broader) who is not a
+past 30 day user of every product (narrower). New text: "Youth
+respondents who are past 30 day tobacco users and are not past 30 day
+users of every tobacco product." (36498-3002-Codebook.pdf p. 832)</li>
+</ul></li>
+<li><strong>youth YX0307D_11</strong> (Considered switching from
+dissolvable tobacco to bidis). Wave 1: "Past 30 days users of
+dissolvable tobacco (R01_PAST30DAY_DISS = 1)." (36498-1002-Codebook.pdf
+p. 544)
+<ul>
+<li>W1 to W2: mixed [model tag]: Eligibility changed from past 30 day
+dissolvable users to past 30 day users of any of 12 products (broader)
+who have also heard of but never used at least one other product
+(narrower). New text: "Youth respondents who are past 30 day
+[USEPROD(1-12)] users and have heard of but never used at least one
+other product. This question asks about switching from each product the
+respondent uses to any of the products they have heard of but never
+used." (36498-2002-Codebook.pdf p. 733)</li>
+</ul></li>
+<li><strong>youth YX0307D_12</strong> (Considered switching from
+dissolvable tobacco to bidis). Wave 1: "Past 30 days users of
+dissolvable tobacco (R01_PAST30DAY_DISS = 1)." (36498-1002-Codebook.pdf
+p. 545)
+<ul>
+<li>W1 to W2: mixed [model tag]: Eligibility changed from past 30 day
+dissolvable users to past 30 day users of any of 12 products (broader)
+who have also heard of but never used at least one other product
+(narrower). New text: "Youth respondents who are past 30 day
+[USEPROD(1-12)] users and have heard of but never used at least one
+other product. This question asks about switching from each product the
+respondent uses to any of the products they have heard of but never
+used." (36498-2002-Codebook.pdf p. 734)</li>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 833)</li>
+</ul></li>
+<li><strong>youth YX0307D_13</strong> (Considered switching from
+dissolvable tobacco to kreteks). Wave 2: "Youth respondents who are past
+30 day [USEPROD(1-12)] users and have heard of but never used at least
+one other product. This question asks about switching from each product
+the respondent uses to any of the products they have heard of but never
+used." (36498-2002-Codebook.pdf p. 735)
+<ul>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 834)</li>
+</ul></li>
+<li><strong>youth YX0307E_10</strong> (Considered switching from
+electronic nicotine products to smokeless tobacco such as snuff, dip,
+spit, or chew). Wave 1: "Past 30 day users of e-cigarettes
+(R01_PAST30DAY_ECIGS = 1)." (36498-1002-Codebook.pdf p. 488)
+<ul>
+<li>W1 to W2: redefined [model tag]: Past 30 day e-cigarette users
+became past 30 day users of any listed product who have heard of but
+never used at least one other product. New text: "Youth respondents who
+are past 30 day [USEPROD(1-12)] users and have heard of but never used
+at least one other product. This question asks about switching from each
+product the respondent uses to any of the products they have heard of
+but never used." (36498-2002-Codebook.pdf p. 644)</li>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 711)</li>
+</ul></li>
+<li><strong>youth YX0307E_11</strong> (Considered switching from
+electronic nicotine products to dissolvable tobacco). Wave 1: "Past 30
+day users of e-cigarettes (R01_PAST30DAY_ECIGS = 1)."
+(36498-1002-Codebook.pdf p. 489)
+<ul>
+<li>W1 to W2: redefined [model tag]: Past 30 day e-cigarette users
+became past 30 day users of any listed product who have heard of but
+never used at least one other product. New text: "Youth respondents who
+are past 30 day [USEPROD(1-12)] users and have heard of but never used
+at least one other product. This question asks about switching from each
+product the respondent uses to any of the products they have heard of
+but never used." (36498-2002-Codebook.pdf p. 645)</li>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 712)</li>
+</ul></li>
+<li><strong>youth YX0307E_12</strong> (Considered switching from
+electronic nicotine products to bidis). Wave 1: "Past 30 day users of
+e-cigarettes (R01_PAST30DAY_ECIGS = 1)." (36498-1002-Codebook.pdf p.
+490)
+<ul>
+<li>W1 to W2: redefined [model tag]: Past 30 day e-cigarette users
+became past 30 day users of any listed product who have heard of but
+never used at least one other product. New text: "Youth respondents who
+are past 30 day [USEPROD(1-12)] users and have heard of but never used
+at least one other product. This question asks about switching from each
+product the respondent uses to any of the products they have heard of
+but never used." (36498-2002-Codebook.pdf p. 646)</li>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 713)</li>
+</ul></li>
+<li><strong>youth YX0307E_13</strong> (Considered switching from
+electronic nicotine products to kreteks). Wave 2: "Youth respondents who
+are past 30 day [USEPROD(1-12)] users and have heard of but never used
+at least one other product. This question asks about switching from each
+product the respondent uses to any of the products they have heard of
+but never used." (36498-2002-Codebook.pdf p. 647)
+<ul>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 714)</li>
+</ul></li>
+<li><strong>youth YX0307F_10</strong> (Considered switching from
+filtered cigars to smokeless tobacco such as snuff, dip, spit, or chew).
+Wave 1: "Past 30 days users of filtered cigars (R01_PAST30DAY_FC = 1)."
+(36498-1002-Codebook.pdf p. 512)
+<ul>
+<li>W1 to W2: mixed [model tag]: Eligibility changed from past 30 day
+filtered cigar users to past 30 day users of any of 12 products
+(broader) who have also heard of but never used at least one other
+product (narrower). New text: "Youth respondents who are past 30 day
+[USEPROD(1-12)] users and have heard of but never used at least one
+other product. This question asks about switching from each product the
+respondent uses to any of the products they have heard of but never
+used." (36498-2002-Codebook.pdf p. 681)</li>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 756)</li>
+</ul></li>
+<li><strong>youth YX0307F_11</strong> (Considered switching from
+filtered cigars to dissolvable tobacco). Wave 1: "Past 30 days users of
+filtered cigars (R01_PAST30DAY_FC = 1)." (36498-1002-Codebook.pdf p.
+512)
+<ul>
+<li>W1 to W2: mixed [model tag]: Eligibility changed from past 30 day
+filtered cigar users to past 30 day users of any of 12 products
+(broader) who have also heard of but never used at least one other
+product (narrower). New text: "Youth respondents who are past 30 day
+[USEPROD(1-12)] users and have heard of but never used at least one
+other product. This question asks about switching from each product the
+respondent uses to any of the products they have heard of but never
+used." (36498-2002-Codebook.pdf p. 682)</li>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 757)</li>
+</ul></li>
+<li><strong>youth YX0307F_12</strong> (Considered switching from
+filtered cigars to bidis). Wave 1: "Past 30 days users of filtered
+cigars (R01_PAST30DAY_FC = 1)." (36498-1002-Codebook.pdf p. 513)
+<ul>
+<li>W1 to W2: mixed [model tag]: Eligibility changed from past 30 day
+filtered cigar users to past 30 day users of any of 12 products
+(broader) who have also heard of but never used at least one other
+product (narrower). New text: "Youth respondents who are past 30 day
+[USEPROD(1-12)] users and have heard of but never used at least one
+other product. This question asks about switching from each product the
+respondent uses to any of the products they have heard of but never
+used." (36498-2002-Codebook.pdf p. 683)</li>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 758)</li>
+</ul></li>
+<li><strong>youth YX0307F_13</strong> (Considered switching from
+filtered cigars to kreteks). Wave 2: "Youth respondents who are past 30
+day [USEPROD(1-12)] users and have heard of but never used at least one
+other product. This question asks about switching from each product the
+respondent uses to any of the products they have heard of but never
+used." (36498-2002-Codebook.pdf p. 684)
+<ul>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 759)</li>
+</ul></li>
+<li><strong>youth YX0307G_10</strong> (Considered switching from
+cigarillos to smokeless tobacco such as snuff, dip, spit, or chew). Wave
+1: "Past 30 days users of cigarillos (R01_PAST30DAY_CL = 1)."
+(36498-1002-Codebook.pdf p. 504)
+<ul>
+<li>W1 to W2: redefined [model tag]: Past 30 day cigarillo users became
+past 30 day users of any listed product who have heard of but never used
+at least one other product. New text: "Youth respondents who are past 30
+day [USEPROD(1-12)] users and have heard of but never used at least one
+other product. This question asks about switching from each product the
+respondent uses to any of the products they have heard of but never
+used." (36498-2002-Codebook.pdf p. 669)</li>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 741)</li>
+</ul></li>
+<li><strong>youth YX0307G_11</strong> (Considered switching from
+cigarillos to dissolvable tobacco). Wave 1: "Past 30 days users of
+cigarillos (R01_PAST30DAY_CL = 1)." (36498-1002-Codebook.pdf p. 505)
+<ul>
+<li>W1 to W2: redefined [model tag]: Past 30 day cigarillo users became
+past 30 day users of any listed product who have heard of but never used
+at least one other product. New text: "Youth respondents who are past 30
+day [USEPROD(1-12)] users and have heard of but never used at least one
+other product. This question asks about switching from each product the
+respondent uses to any of the products they have heard of but never
+used." (36498-2002-Codebook.pdf p. 670)</li>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 742)</li>
+</ul></li>
+<li><strong>youth YX0307G_12</strong> (Considered switching from
+cigarillos to bidis). Wave 1: "Past 30 days users of cigarillos
+(R01_PAST30DAY_CL = 1)." (36498-1002-Codebook.pdf p. 505)
+<ul>
+<li>W1 to W2: redefined [model tag]: Past 30 day cigarillo users became
+past 30 day users of any listed product who have heard of but never used
+at least one other product. New text: "Youth respondents who are past 30
+day [USEPROD(1-12)] users and have heard of but never used at least one
+other product. This question asks about switching from each product the
+respondent uses to any of the products they have heard of but never
+used." (36498-2002-Codebook.pdf p. 671)</li>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 743)</li>
+</ul></li>
+<li><strong>youth YX0307G_13</strong> (Considered switching from
+cigarillos to kreteks). Wave 2: "Youth respondents who are past 30 day
+[USEPROD(1-12)] users and have heard of but never used at least one
+other product. This question asks about switching from each product the
+respondent uses to any of the products they have heard of but never
+used." (36498-2002-Codebook.pdf p. 672)
+<ul>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 744)</li>
+</ul></li>
+<li><strong>youth YX0307H_10</strong> (Considered switching from hookahs
+to smokeless tobacco such as snuff, dip, spit, or chew). Wave 1: "Past
+30 days users of hookah (R01_YH1112 = 1, 2 OR 3)."
+(36498-1002-Codebook.pdf p. 527)
+<ul>
+<li>W1 to W2: mixed [model tag]: Eligibility changed from past 30 day
+hookah users to past 30 day users of any of 12 products (broader) who
+have also heard of but never used at least one other product (narrower).
+New text: "Youth respondents who are past 30 day [USEPROD(1-12)] users
+and have heard of but never used at least one other product. This
+question asks about switching from each product the respondent uses to
+any of the products they have heard of but never used."
+(36498-2002-Codebook.pdf p. 706)</li>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 786)</li>
+</ul></li>
+<li><strong>youth YX0307H_11</strong> (Considered switching from hookahs
+to dissolvable tobacco). Wave 1: "Past 30 days users of hookah
+(R01_YH1112 = 1, 2 OR 3)." (36498-1002-Codebook.pdf p. 528)
+<ul>
+<li>W1 to W2: mixed [model tag]: Eligibility changed from past 30 day
+hookah users to past 30 day users of any of 12 products (broader) who
+have also heard of but never used at least one other product (narrower).
+New text: "Youth respondents who are past 30 day [USEPROD(1-12)] users
+and have heard of but never used at least one other product. This
+question asks about switching from each product the respondent uses to
+any of the products they have heard of but never used."
+(36498-2002-Codebook.pdf p. 707)</li>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 787)</li>
+</ul></li>
+<li><strong>youth YX0307H_12</strong> (Considered switching from hookahs
+to bidis). Wave 1: "Past 30 days users of hookah (R01_YH1112 = 1, 2 OR
+3)." (36498-1002-Codebook.pdf p. 529)
+<ul>
+<li>W1 to W2: mixed [model tag]: Eligibility changed from past 30 day
+hookah users to past 30 day users of any of 12 products (broader) who
+have also heard of but never used at least one other product (narrower).
+New text: "Youth respondents who are past 30 day [USEPROD(1-12)] users
+and have heard of but never used at least one other product. This
+question asks about switching from each product the respondent uses to
+any of the products they have heard of but never used."
+(36498-2002-Codebook.pdf p. 709)</li>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 788)</li>
+</ul></li>
+<li><strong>youth YX0307H_13</strong> (Considered switching from hookahs
+to kreteks). Wave 2: "Youth respondents who are past 30 day
+[USEPROD(1-12)] users and have heard of but never used at least one
+other product. This question asks about switching from each product the
+respondent uses to any of the products they have heard of but never
+used." (36498-2002-Codebook.pdf p. 710)
+<ul>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 789)</li>
+</ul></li>
+<li><strong>youth YX0307K_01</strong> (Have not considered switching
+from kreteks to another product). Wave 1: "Past 30 days users of kreteks
+(R01_PAST30DAY_KRETEK = 1)." (36498-1002-Codebook.pdf p. 553)
+<ul>
+<li>W1 to W2: mixed [model tag]: Eligibility changed from past 30 day
+kretek users to past 30 day users of any of 12 products (broader) who
+have also heard of but never used at least one other product (narrower).
+New text: "Youth respondents who are past 30 day [USEPROD(1-12)] users
+and have heard of but never used at least one other product. This
+question asks about switching from each product the respondent uses to
+any of the products they have heard of but never used."
+(36498-2002-Codebook.pdf p. 749)</li>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 851)</li>
+</ul></li>
+<li><strong>youth YX0307K_02</strong> (Considered switching from kreteks
+to cigarettes). Wave 1: "Past 30 days users of kreteks
+(R01_PAST30DAY_KRETEK = 1)." (36498-1002-Codebook.pdf p. 554)
+<ul>
+<li>W1 to W2: mixed [model tag]: Eligibility changed from past 30 day
+kretek users to past 30 day users of any of 12 products (broader) who
+have also heard of but never used at least one other product (narrower).
+New text: "Youth respondents who are past 30 day [USEPROD(1-12)] users
+and have heard of but never used at least one other product. This
+question asks about switching from each product the respondent uses to
+any of the products they have heard of but never used."
+(36498-2002-Codebook.pdf p. 750)</li>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 852)</li>
+</ul></li>
+<li><strong>youth YX0307K_03</strong> (Considered switching from kreteks
+to e-cigarettes or other electronic nicotine products). Wave 1: "Past 30
+days users of kreteks (R01_PAST30DAY_KRETEK = 1)."
+(36498-1002-Codebook.pdf p. 555)
+<ul>
+<li>W1 to W2: mixed [model tag]: Eligibility changed from past 30 day
+kretek users to past 30 day users of any of 12 products (broader) who
+have also heard of but never used at least one other product (narrower).
+New text: "Youth respondents who are past 30 day [USEPROD(1-12)] users
+and have heard of but never used at least one other product. This
+question asks about switching from each product the respondent uses to
+any of the products they have heard of but never used."
+(36498-2002-Codebook.pdf p. 752)</li>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 853)</li>
+</ul></li>
+<li><strong>youth YX0307K_04</strong> (Considered switching from kreteks
+to traditional cigars). Wave 1: "Past 30 days users of kreteks
+(R01_PAST30DAY_KRETEK = 1)." (36498-1002-Codebook.pdf p. 555)
+<ul>
+<li>W1 to W2: mixed [model tag]: Eligibility changed from past 30 day
+kretek users to past 30 day users of any of 12 products (broader) who
+have also heard of but never used at least one other product (narrower).
+New text: "Youth respondents who are past 30 day [USEPROD(1-12)] users
+and have heard of but never used at least one other product. This
+question asks about switching from each product the respondent uses to
+any of the products they have heard of but never used."
+(36498-2002-Codebook.pdf p. 753)</li>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 854)</li>
+</ul></li>
+<li><strong>youth YX0307K_05</strong> (Considered switching from kreteks
+to cigarillos). Wave 1: "Past 30 days users of kreteks
+(R01_PAST30DAY_KRETEK = 1)." (36498-1002-Codebook.pdf p. 556)
+<ul>
+<li>W1 to W2: mixed [model tag]: Eligibility changed from past 30 day
+kretek users to past 30 day users of any of 12 products (broader) who
+have also heard of but never used at least one other product (narrower).
+New text: "Youth respondents who are past 30 day [USEPROD(1-12)] users
+and have heard of but never used at least one other product. This
+question asks about switching from each product the respondent uses to
+any of the products they have heard of but never used."
+(36498-2002-Codebook.pdf p. 754)</li>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 856)</li>
+</ul></li>
+<li><strong>youth YX0307K_06</strong> (Considered switching from kreteks
+to filtered cigars). Wave 1: "Past 30 days users of kreteks
+(R01_PAST30DAY_KRETEK = 1)." (36498-1002-Codebook.pdf p. 557)
+<ul>
+<li>W1 to W2: mixed [model tag]: Eligibility changed from past 30 day
+kretek users to past 30 day users of any of 12 products (broader) who
+have also heard of but never used at least one other product (narrower).
+New text: "Youth respondents who are past 30 day [USEPROD(1-12)] users
+and have heard of but never used at least one other product. This
+question asks about switching from each product the respondent uses to
+any of the products they have heard of but never used."
+(36498-2002-Codebook.pdf p. 755)</li>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 857)</li>
+</ul></li>
+<li><strong>youth YX0307K_07</strong> (Considered switching from kreteks
+to pipes). Wave 1: "Past 30 days users of kreteks (R01_PAST30DAY_KRETEK
+= 1)." (36498-1002-Codebook.pdf p. 558)
+<ul>
+<li>W1 to W2: mixed [model tag]: Eligibility changed from past 30 day
+kretek users to past 30 day users of any of 12 products (broader) who
+have also heard of but never used at least one other product (narrower).
+New text: "Youth respondents who are past 30 day [USEPROD(1-12)] users
+and have heard of but never used at least one other product. This
+question asks about switching from each product the respondent uses to
+any of the products they have heard of but never used."
+(36498-2002-Codebook.pdf p. 756)</li>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 858)</li>
+</ul></li>
+<li><strong>youth YX0307K_08</strong> (Considered switching from kreteks
+to hookahs). Wave 1: "Past 30 days users of kreteks
+(R01_PAST30DAY_KRETEK = 1)." (36498-1002-Codebook.pdf p. 558)
+<ul>
+<li>W1 to W2: mixed [model tag]: Eligibility changed from past 30 day
+kretek users to past 30 day users of any of 12 products (broader) who
+have also heard of but never used at least one other product (narrower).
+New text: "Youth respondents who are past 30 day [USEPROD(1-12)] users
+and have heard of but never used at least one other product. This
+question asks about switching from each product the respondent uses to
+any of the products they have heard of but never used."
+(36498-2002-Codebook.pdf p. 757)</li>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 859)</li>
+</ul></li>
+<li><strong>youth YX0307K_09</strong> (Considered switching from kreteks
+to snus). Wave 1: "Past 30 days users of kreteks (R01_PAST30DAY_KRETEK =
+1)." (36498-1002-Codebook.pdf p. 559)
+<ul>
+<li>W1 to W2: mixed [model tag]: Eligibility changed from past 30 day
+kretek users to past 30 day users of any of 12 products (broader) who
+have also heard of but never used at least one other product (narrower).
+New text: "Youth respondents who are past 30 day [USEPROD(1-12)] users
+and have heard of but never used at least one other product. This
+question asks about switching from each product the respondent uses to
+any of the products they have heard of but never used."
+(36498-2002-Codebook.pdf p. 758)</li>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 861)</li>
+</ul></li>
+<li><strong>youth YX0307K_10</strong> (Considered switching from kreteks
+to other smokeless tobacco such as moist snuff, dip, spit, or chewing
+tobacco). Wave 1: "Past 30 days users of kreteks (R01_PAST30DAY_KRETEK =
+1)." (36498-1002-Codebook.pdf p. 560)
+<ul>
+<li>W1 to W2: mixed [model tag]: Eligibility changed from past 30 day
+kretek users to past 30 day users of any of 12 products (broader) who
+have also heard of but never used at least one other product (narrower).
+New text: "Youth respondents who are past 30 day [USEPROD(1-12)] users
+and have heard of but never used at least one other product. This
+question asks about switching from each product the respondent uses to
+any of the products they have heard of but never used."
+(36498-2002-Codebook.pdf p. 759)</li>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 862)</li>
+</ul></li>
+<li><strong>youth YX0307K_11</strong> (Considered switching from kreteks
+to dissolvable tobacco). Wave 2: "Youth respondents who are past 30 day
+[USEPROD(1-12)] users and have heard of but never used at least one
+other product. This question asks about switching from each product the
+respondent uses to any of the products they have heard of but never
+used." (36498-2002-Codebook.pdf p. 760)
+<ul>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 863)</li>
+</ul></li>
+<li><strong>youth YX0307K_12</strong> (Considered switching from kreteks
+to bidis). Wave 1: "Past 30 days users of kreteks (R01_PAST30DAY_KRETEK
+= 1)." (36498-1002-Codebook.pdf p. 560)
+<ul>
+<li>W1 to W3: mixed [model tag]: Eligibility changed from past 30 day
+kretek users to any past 30 day tobacco user (broader) who is not a past
+30 day user of every product (narrower). New text: "Youth respondents
+who are past 30 day tobacco users and are not past 30 day users of every
+tobacco product." (36498-3002-Codebook.pdf p. 864)</li>
+</ul></li>
+<li><strong>youth YX0307P_10</strong> (Considered switching from pipes
+to smokeless tobacco such as snuff, dip, spit, or chewing tobacco). Wave
+1: "Past 30 days users of pipes (R01_PAST30DAY_PIPE = 1)."
+(36498-1002-Codebook.pdf p. 520)
+<ul>
+<li>W1 to W2: mixed [model tag]: Eligibility changed from past 30 day
+pipe users to past 30 day users of any of 12 products (broader) who have
+also heard of but never used at least one other product (narrower). New
+text: "Youth respondents who are past 30 day [USEPROD(1-12)] users and
+have heard of but never used at least one other product. This question
+asks about switching from each product the respondent uses to any of the
+products they have heard of but never used." (36498-2002-Codebook.pdf p.
+694)</li>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 771)</li>
+</ul></li>
+<li><strong>youth YX0307P_11</strong> (Considered switching from pipes
+to dissolvable tobacco). Wave 1: "Past 30 days users of pipes
+(R01_PAST30DAY_PIPE = 1)." (36498-1002-Codebook.pdf p. 520)
+<ul>
+<li>W1 to W2: mixed [model tag]: Eligibility changed from past 30 day
+pipe users to past 30 day users of any of 12 products (broader) who have
+also heard of but never used at least one other product (narrower). New
+text: "Youth respondents who are past 30 day [USEPROD(1-12)] users and
+have heard of but never used at least one other product. This question
+asks about switching from each product the respondent uses to any of the
+products they have heard of but never used." (36498-2002-Codebook.pdf p.
+695)</li>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 772)</li>
+</ul></li>
+<li><strong>youth YX0307P_12</strong> (Considered switching from pipes
+to bidis). Wave 1: "Past 30 days users of pipes (R01_PAST30DAY_PIPE =
+1)." (36498-1002-Codebook.pdf p. 521)
+<ul>
+<li>W1 to W2: mixed [model tag]: Eligibility changed from past 30 day
+pipe users to past 30 day users of any of 12 products (broader) who have
+also heard of but never used at least one other product (narrower). New
+text: "Youth respondents who are past 30 day [USEPROD(1-12)] users and
+have heard of but never used at least one other product. This question
+asks about switching from each product the respondent uses to any of the
+products they have heard of but never used." (36498-2002-Codebook.pdf p.
+696)</li>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 773)</li>
+</ul></li>
+<li><strong>youth YX0307P_13</strong> (Considered switching from pipes
+to kreteks). Wave 2: "Youth respondents who are past 30 day
+[USEPROD(1-12)] users and have heard of but never used at least one
+other product. This question asks about switching from each product the
+respondent uses to any of the products they have heard of but never
+used." (36498-2002-Codebook.pdf p. 697)
+<ul>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 774)</li>
+</ul></li>
+<li><strong>youth YX0307S_10</strong> (Considered switching from
+smokeless tobacco to dissolvable tobacco). Wave 1: "Past 30 days users
+of smokeless tobacco (R01_PAST30DAY_SMOKELESS = 1)."
+(36498-1002-Codebook.pdf p. 568)
+<ul>
+<li>W1 to W2: mixed [model tag]: Eligibility changed from past 30 day
+smokeless tobacco users to past 30 day users of any of 12 products
+(broader) who have also heard of but never used at least one other
+product (narrower). New text: "Youth respondents who are past 30 day
+[USEPROD(1-12)] users and have heard of but never used at least one
+other product. This question asks about switching from each product the
+respondent uses to any of the products they have heard of but never
+used." (36498-2002-Codebook.pdf p. 772)</li>
+</ul></li>
+<li><strong>youth YX0307S_11</strong> (Considered switching from
+smokeless tobacco to dissolvable tobacco). Wave 1: "Past 30 days users
+of smokeless tobacco (R01_PAST30DAY_SMOKELESS = 1)."
+(36498-1002-Codebook.pdf p. 568)
+<ul>
+<li>W1 to W2: mixed [model tag]: Eligibility changed from past 30 day
+smokeless tobacco users to past 30 day users of any of 12 products
+(broader) who have also heard of but never used at least one other
+product (narrower). New text: "Youth respondents who are past 30 day
+[USEPROD(1-12)] users and have heard of but never used at least one
+other product. This question asks about switching from each product the
+respondent uses to any of the products they have heard of but never
+used." (36498-2002-Codebook.pdf p. 773)</li>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 817)</li>
+</ul></li>
+<li><strong>youth YX0307S_12</strong> (Considered switching from
+smokeless tobacco to bidis). Wave 2: "Youth respondents who are past 30
+day [USEPROD(1-12)] users and have heard of but never used at least one
+other product. This question asks about switching from each product the
+respondent uses to any of the products they have heard of but never
+used." (36498-2002-Codebook.pdf p. 774)
+<ul>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 818)</li>
+</ul></li>
+<li><strong>youth YX0307T_10</strong> (Considered switching from
+traditional cigars to smokeless tobacco such as snuff, dip, spit, or
+chew). Wave 1: "Past 30 days users of traditional cigars
+(R01_PAST30DAY_TC = 1)." (36498-1002-Codebook.pdf p. 496)
+<ul>
+<li>W1 to W2: mixed [model tag]: Eligibility changed from past 30 day
+traditional cigar users to past 30 day users of any of 12 products
+(broader) who have also heard of but never used at least one other
+product (narrower). New text: "Youth respondents who are past 30 day
+[USEPROD(1-12)] users and have heard of but never used at least one
+other product. This question asks about switching from each product the
+respondent uses to any of the products they have heard of but never
+used." (36498-2002-Codebook.pdf p. 656)</li>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 726)</li>
+</ul></li>
+<li><strong>youth YX0307T_11</strong> (Considered switching from
+traditional cigars to dissolvable tobacco). Wave 1: "Past 30 days users
+of traditional cigars (R01_PAST30DAY_TC = 1)." (36498-1002-Codebook.pdf
+p. 497)
+<ul>
+<li>W1 to W2: mixed [model tag]: Eligibility changed from past 30 day
+traditional cigar users to past 30 day users of any of 12 products
+(broader) who have also heard of but never used at least one other
+product (narrower). New text: "Youth respondents who are past 30 day
+[USEPROD(1-12)] users and have heard of but never used at least one
+other product. This question asks about switching from each product the
+respondent uses to any of the products they have heard of but never
+used." (36498-2002-Codebook.pdf p. 657)</li>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 727)</li>
+</ul></li>
+<li><strong>youth YX0307T_12</strong> (Considered switching from
+traditional cigars to bidis). Wave 1: "Past 30 days users of traditional
+cigars (R01_PAST30DAY_TC = 1)." (36498-1002-Codebook.pdf p. 497)
+<ul>
+<li>W1 to W2: mixed [model tag]: Eligibility changed from past 30 day
+traditional cigar users to past 30 day users of any of 12 products
+(broader) who have also heard of but never used at least one other
+product (narrower). New text: "Youth respondents who are past 30 day
+[USEPROD(1-12)] users and have heard of but never used at least one
+other product. This question asks about switching from each product the
+respondent uses to any of the products they have heard of but never
+used." (36498-2002-Codebook.pdf p. 658)</li>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 728)</li>
+</ul></li>
+<li><strong>youth YX0307T_13</strong> (Considered switching from
+traditional cigars to kreteks). Wave 2: "Youth respondents who are past
+30 day [USEPROD(1-12)] users and have heard of but never used at least
+one other product. This question asks about switching from each product
+the respondent uses to any of the products they have heard of but never
+used." (36498-2002-Codebook.pdf p. 659)
+<ul>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 729)</li>
+</ul></li>
+<li><strong>youth YX0307U_10</strong> (Considered switching from snus to
+smokeless tobacco such as snuff, dip, spit, or chew). Wave 1: "Past 30
+days users of snus pouches (R01_PAST30DAY_SNUS = 1)."
+(36498-1002-Codebook.pdf p. 535)
+<ul>
+<li>W1 to W2: mixed [model tag]: Eligibility changed from past 30 day
+snus users to past 30 day users of any of 12 products (broader) who have
+also heard of but never used at least one other product (narrower). New
+text: "Youth respondents who are past 30 day [USEPROD(1-12)] users and
+have heard of but never used at least one other product. This question
+asks about switching from each product the respondent uses to any of the
+products they have heard of but never used." (36498-2002-Codebook.pdf p.
+719)</li>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 801)</li>
+</ul></li>
+<li><strong>youth YX0307U_11</strong> (Considered switching from snus to
+dissolvable tobacco). Wave 1: "Past 30 days users of snus pouches
+(R01_PAST30DAY_SNUS = 1)." (36498-1002-Codebook.pdf p. 536)
+<ul>
+<li>W1 to W2: mixed [model tag]: Eligibility changed from past 30 day
+snus users to past 30 day users of any of 12 products (broader) who have
+also heard of but never used at least one other product (narrower). New
+text: "Youth respondents who are past 30 day [USEPROD(1-12)] users and
+have heard of but never used at least one other product. This question
+asks about switching from each product the respondent uses to any of the
+products they have heard of but never used." (36498-2002-Codebook.pdf p.
+720)</li>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 802)</li>
+</ul></li>
+<li><strong>youth YX0307U_12</strong> (Considered switching from snus to
+bidis). Wave 1: "Past 30 days users of snus pouches (R01_PAST30DAY_SNUS
+= 1)." (36498-1002-Codebook.pdf p. 537)
+<ul>
+<li>W1 to W2: mixed [model tag]: Eligibility changed from past 30 day
+snus users to past 30 day users of any of 12 products (broader) who have
+also heard of but never used at least one other product (narrower). New
+text: "Youth respondents who are past 30 day [USEPROD(1-12)] users and
+have heard of but never used at least one other product. This question
+asks about switching from each product the respondent uses to any of the
+products they have heard of but never used." (36498-2002-Codebook.pdf p.
+721)</li>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 803)</li>
+</ul></li>
+<li><strong>youth YX0307U_13</strong> (Considered switching from snus to
+kreteks). Wave 2: "Youth respondents who are past 30 day [USEPROD(1-12)]
+users and have heard of but never used at least one other product. This
+question asks about switching from each product the respondent uses to
+any of the products they have heard of but never used."
+(36498-2002-Codebook.pdf p. 723)
+<ul>
+<li>W2 to W3: redefined [model tag]: The eligibility changed from users
+of specific listed products who have heard of but never used another
+product to past 30 day tobacco users who are not users of every tobacco
+product. New text: "Youth respondents who are past 30 day tobacco users
+and are not past 30 day users of every tobacco product."
+(36498-3002-Codebook.pdf p. 804)</li>
+</ul></li>
+<li><strong>youth YX0620</strong> (How long you think someone has to use
+other kinds of smoked tobacco (cigars, pipes, hookah, bidis, kreteks)
+before it harms their health). Wave 1: "All respondents."
+(36498-1002-Codebook.pdf p. 473)
+<ul>
+<li>W1 to W2: narrowed [model tag]: Universe went from all respondents
+to youth respondents only. New text: "All youth respondents."
+(36498-2002-Codebook.pdf p. 623)</li>
+</ul></li>
+<li><strong>parent PT0021</strong> (Youth has ever used a tobacco
+product (parent or guardian report)). Wave 1: "Parent/guardian of
+sampled youth." (36498-1002-Codebook.pdf p. 16)
+<ul>
+<li>W1 to W2: wording_only [model tag]: Parent/guardian of sampled youth
+was reworded as all parent/guardian respondents of all youth
+respondents, with the same population. New text: "All parent/guardian
+respondents of all youth respondents." (36498-2002-Codebook.pdf p.
+17)</li>
+</ul></li>
+</ul>
+<p>Items whose skip pattern text is the same in every wave asked (after
+normalizing case, spacing and wave prefixes):</p>
+<table>
+<thead>
+<tr>
+<th>survey</th>
+<th>stem</th>
+<th>label</th>
+<th>first wave</th>
+<th>ASK text</th>
+<th>codebook</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>youth</td>
+<td>YB1001BD_NB</td>
+<td>Ever seen or heard of bidis before this study</td>
+<td>7</td>
+<td>New baseline youth respondents.</td>
+<td>36498-7002-Codebook.pdf p. 763</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1002BD_12M</td>
+<td>In past 12 months, smoked a bidi, even one or two puffs</td>
+<td>5</td>
+<td>Continuing youth respondents who are not previous wave
+non-responders, or Continuing youth respondents who are previous wave
+non-responders and have ever smoked bidis as of their last completed
+interview, or New baseline youth respondents who have ever seen or heard
+of bidis and have ever smoked bidis, or Continuing youth respondents who
+are previous wave non-responders and have never smoked bidis as of their
+last completed interview and have ever smoked bidis.</td>
+<td>36498-5002-Codebook.pdf p. 625</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1002BD_30D</td>
+<td>In past 30 days, smoked a bidi, even one or two puffs</td>
+<td>5</td>
+<td>Continuing youth respondents who are not previous wave
+non-responders who have smoked bidis in the past 12 months, or
+Continuing youth respondents who are previous wave non-responders and
+have ever smoked bidis as of their last completed interview and have
+smoked bidis in the past 12 months, or New baseline youth respondents
+who have ever seen or heard of bidis and have ever smoked bidis and have
+smoked bidis in the past 12 months, or Continuing youth respondents who
+are previous wave non-responders and have never smoked bidis as of their
+last completed interview and have ever smoked bidis and have smoked
+bidis in the past 12 months.</td>
+<td>36498-5002-Codebook.pdf p. 626</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1002BD_NB</td>
+<td>Ever smoked a bidi, even one or two puffs</td>
+<td>5</td>
+<td>New baseline youth respondents who have ever seen or heard of bidis,
+or continuing youth respondents who are previous wave non-responders and
+have never smoked bidis as of their last completed interview.</td>
+<td>36498-5002-Codebook.pdf p. 624</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1002KK_12M</td>
+<td>In past 12 months, smoked a kretek, even one or two puffs</td>
+<td>5</td>
+<td>Continuing youth respondents who are not previous wave
+non-responders, or Continuing youth respondents who are previous wave
+non-responders and have ever smoked kreteks as of their last completed
+interview, or New baseline youth respondents who have ever seen or heard
+of kreteks and have ever smoked kreteks, or Continuing youth respondents
+who are previous wave non-responders and have never smoked kreteks as of
+their last completed interview and have ever smoked kreteks.</td>
+<td>36498-5002-Codebook.pdf p. 627</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1002KK_30D</td>
+<td>In past 30 days, smoked a kretek, even one or two puffs</td>
+<td>5</td>
+<td>Continuing youth respondents who are not previous wave
+non-responders who have smoked kreteks in the past 12 months, or
+Continuing youth respondents who are previous wave non-responders and
+have ever smoked kreteks as of their last completed interview and have
+smoked kreteks in the past 12 months, or New baseline youth respondents
+who have ever seen or heard of kreteks and have ever smoked kreteks and
+have smoked kreteks in the past 12 months, or Continuing youth
+respondents who are previous wave non-responders and have never smoked
+kreteks as of their last completed interview and have ever smoked
+kreteks and have smoked kreteks in the past 12 months.</td>
+<td>36498-5002-Codebook.pdf p. 628</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1002KK_NB</td>
+<td>Ever smoked a kretek, even one or two puffs</td>
+<td>5</td>
+<td>New baseline youth respondents who have ever seen or heard of
+kreteks, or continuing youth respondents who are previous wave
+non-responders and have never smoked kreteks as of their last completed
+interview.</td>
+<td>36498-5002-Codebook.pdf p. 627</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1005BD</td>
+<td>Number of bidis smoked in entire life</td>
+<td>1</td>
+<td>Respondents who have ever smoked a bidi (R01_YB9102_01 = 1).</td>
+<td>36498-1002-Codebook.pdf p. 409</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1005KK</td>
+<td>Number of kreteks smoked in entire life</td>
+<td>1</td>
+<td>Respondents who have ever smoked a kretek (R01_YB9102_02 = 1)..</td>
+<td>36498-1002-Codebook.pdf p. 434</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1030BD</td>
+<td>How you usually buy your bidis</td>
+<td>1</td>
+<td>Past 30 day "Not Light" bidi users that bought bidis for themselves
+or someone else bought for them in the past 30 days
+(R01_PAST30DAY_NL_BIDI = 1 AND R01_YB1118BD = 1 OR 2).</td>
+<td>36498-1002-Codebook.pdf p. 417</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1030KK</td>
+<td>How you usually buy your kreteks</td>
+<td>1</td>
+<td>Past 30 day "Not Light" kretek users that bought kreteks for
+themselves or someone else bought for them in the past 30 days
+(R01_PAST30DAY_NL_KRETEK = 1 AND R01_YB1118KK = 1 OR 2).</td>
+<td>36498-1002-Codebook.pdf p. 441</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1032BD</td>
+<td>Geographic area where you usually buy bidis</td>
+<td>1</td>
+<td>Past 30 day "Not Light" bidi users whose bidis they bought
+themselves or someone else bought for them was purchased in person
+(R01_PAST30DAY_NL_BIDI = 1 AND R01_YB1118BD = 1 OR 2 AND R01_YB1030BD =
+1).</td>
+<td>36498-1002-Codebook.pdf p. 418</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1032KK</td>
+<td>Geographic area where you usually buy kreteks</td>
+<td>1</td>
+<td>Past 30 day "Not Light" kretek users whose kreteks they bought
+themselves or someone else bought for them was purchased in person
+(R01_PAST30DAY_NL_KRETEK = 1 AND R01_YB1118KK = 1 OR 2 AND R01_YB1030KK
+= 1).</td>
+<td>36498-1002-Codebook.pdf p. 442</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1033BD</td>
+<td>Retail location where your bidis are purchased most of the time</td>
+<td>1</td>
+<td>Past 30 day "Not Light" bidi users whose bidis they bought
+themselves or someone else bought for them was purchased in person
+(R01_PAST30DAY_NL_BIDI = 1 AND R01_YB1118BD = 1 OR 2 AND R01_YB1030BD =
+1).</td>
+<td>36498-1002-Codebook.pdf p. 418</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1033KK</td>
+<td>Retail location where your kreteks are purchased most of the
+time</td>
+<td>1</td>
+<td>Past 30 day "Not Light" kretek users whose kreteks they bought
+themselves or someone else bought for them was purchased in person
+(R01_PAST30DAY_NL_KRETEK = 1 AND R01_YB1118KK = 1 OR 2 AND R01_YB1030KK
+= 1).</td>
+<td>36498-1002-Codebook.pdf p. 443</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1047BD</td>
+<td>Have a regular brand of bidis you usually smoke</td>
+<td>1</td>
+<td>Past 30 day "Not Light" bidi users (R01_PAST30DAY_NL_BIDI = 1).</td>
+<td>36498-1002-Codebook.pdf p. 419</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1047KK</td>
+<td>Have a regular brand of kreteks you usually smoke</td>
+<td>1</td>
+<td>Past 30 day "Not Light" kretek users (R01_PAST30DAY_NL_KRETEK =
+1).</td>
+<td>36498-1002-Codebook.pdf p. 444</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1048BD_BRAND</td>
+<td>Brand of bidis usually / last smoked</td>
+<td>1</td>
+<td>Past 30 day "Not Light" bidi users (R01_PAST30DAY_NL_BIDI = 1).</td>
+<td>36498-1002-Codebook.pdf p. 420</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1048KK_BRAND</td>
+<td>Brand of kreteks usually / last smoked</td>
+<td>1</td>
+<td>Past 30 day "Not Light" kretek users (R01_PAST30DAY_NL_KRETEK =
+1).</td>
+<td>36498-1002-Codebook.pdf p. 444</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1060BD</td>
+<td>Smoke bidis because: They are affordable</td>
+<td>1</td>
+<td>Past 30 day bidi users (R01_PAST30DAY_BIDI = 1).</td>
+<td>36498-1002-Codebook.pdf p. 425</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1060KK</td>
+<td>Smoke kreteks because: They are affordable</td>
+<td>1</td>
+<td>Past 30 day kretek users (R01_PAST30DAY_KRETEK = 1).</td>
+<td>36498-1002-Codebook.pdf p. 451</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1061BD</td>
+<td>Smoke bidis because: People in the media or other public figures
+smoked them</td>
+<td>1</td>
+<td>Past 30 day bidi users (R01_PAST30DAY_BIDI = 1).</td>
+<td>36498-1002-Codebook.pdf p. 426</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1061KK</td>
+<td>Smoke kreteks because: People in the media or other public figures
+smoked them</td>
+<td>1</td>
+<td>Past 30 day kretek users (R01_PAST30DAY_KRETEK = 1).</td>
+<td>36498-1002-Codebook.pdf p. 451</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1062BD</td>
+<td>Smoke bidis because: They might be less harmful than cigarettes</td>
+<td>1</td>
+<td>Past 30 day bidi users (R01_PAST30DAY_BIDI = 1).</td>
+<td>36498-1002-Codebook.pdf p. 427</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1062KK</td>
+<td>Smoke kreteks because: They might be less harmful than
+cigarettes</td>
+<td>1</td>
+<td>Past 30 day kretek users (R01_PAST30DAY_KRETEK = 1).</td>
+<td>36498-1002-Codebook.pdf p. 453</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1063BD</td>
+<td>Smoke bidis because: They come in flavors I like</td>
+<td>1</td>
+<td>Past 30 day bidi users (R01_PAST30DAY_BIDI = 1).</td>
+<td>36498-1002-Codebook.pdf p. 428</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1063KK</td>
+<td>Smoke kreteks because: They come in flavors I like</td>
+<td>1</td>
+<td>Past 30 day kretek users (R01_PAST30DAY_KRETEK = 1).</td>
+<td>36498-1002-Codebook.pdf p. 453</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1064BD</td>
+<td>Smoke bidis because: They help people to quit smoking
+cigarettes</td>
+<td>1</td>
+<td>Past 30 day users (R01_PAST30DAY_BIDI = 1).</td>
+<td>36498-1002-Codebook.pdf p. 428</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1064KK</td>
+<td>Smoke kreteks because: They help people to quit smoking
+cigarettes</td>
+<td>1</td>
+<td>Past 30 day kretek users (R01_PAST30DAY_KRETEK = 1).</td>
+<td>36498-1002-Codebook.pdf p. 454</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1066BD</td>
+<td>Smoke bidis because: It feels like smoking a cigarette</td>
+<td>1</td>
+<td>: Past 30 day bidi users (R01_PAST30DAY_BIDI = 1).</td>
+<td>36498-1002-Codebook.pdf p. 429</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1066KK</td>
+<td>Smoke kreteks because: It feels like smoking a cigarette</td>
+<td>1</td>
+<td>Past 30 day kretek users (R01_PAST30DAY_KRETEK = 1).</td>
+<td>36498-1002-Codebook.pdf p. 455</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1068BD</td>
+<td>Smoke bidis because: People who are important to me smoke them</td>
+<td>1</td>
+<td>Past 30 day bidi users (R01_PAST30DAY_BIDI = 1).</td>
+<td>36498-1002-Codebook.pdf p. 430</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1068KK</td>
+<td>Smoke kreteks because: People who are important to me smoke
+them</td>
+<td>1</td>
+<td>Past 30 day kretek users (R01_PAST30DAY_KRETEK = 1)</td>
+<td>36498-1002-Codebook.pdf p. 455</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1070KK_PRODUCT</td>
+<td>Sub-brand of kretek usually / last smoked</td>
+<td>1</td>
+<td>Past 30 day "Not Light" kretek users (R01_PAST30DAY_NL_KRETEK = 1)
+who selected a brand image in R01_YB1048KK_BRAND (R01_YB1048KK_BRAND !=
+9995, -8, -7). This question is skipped for respondents who have smoked
+a bidi [BKFILL=bidi].</td>
+<td>36498-1002-Codebook.pdf p. 445</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1072BD</td>
+<td>Smoke bidis because: The advertising appeals to me</td>
+<td>1</td>
+<td>Past 30 day bidi users (R01_PAST30DAY_BIDI = 1).</td>
+<td>36498-1002-Codebook.pdf p. 430</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1072KK</td>
+<td>Smoke kreteks because: The advertising appeals to me</td>
+<td>1</td>
+<td>Past 30 day kretek users (R01_PAST30DAY_KRETEK = 1)</td>
+<td>36498-1002-Codebook.pdf p. 456</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1085BD</td>
+<td>Smoke bidis because: They can be smoked in places where smoking
+cigarettes is not allowed</td>
+<td>1</td>
+<td>Past 30 day bidi users (R01_PAST30DAY_BIDI = 1).</td>
+<td>36498-1002-Codebook.pdf p. 426</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1085KK</td>
+<td>Smoke kreteks because: They can be smoked in places where smoking
+cigarettes is not allowed</td>
+<td>1</td>
+<td>Past 30 day kretek users (R01_PAST30DAY_KRETEK = 1).</td>
+<td>36498-1002-Codebook.pdf p. 452</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1097BD</td>
+<td>Used a coupon when buying bidis in past 30 days</td>
+<td>1</td>
+<td>Past 30 day "Not Light" bidi users who bought bidis themselves in
+the past 30 days (R01_PAST30DAY_NL_BIDI = 1 AND R01_YB1118BD = 1 AND
+R01_YB1123BD != 3).</td>
+<td>36498-1002-Codebook.pdf p. 416</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1097KK</td>
+<td>Used a coupon when buying kreteks in past 30 days</td>
+<td>1</td>
+<td>Past 30 day "Not Light" kretek users who bought kreteks themselves
+in the past 30 days (R01_PAST30DAY_NL_KRETEK = 1 AND R01_YB1118KK = 1
+AND R01_YB1123KK != 3).</td>
+<td>36498-1002-Codebook.pdf p. 440</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1098BD</td>
+<td>Number of times you used a coupon when buying bidis in the past 30
+days</td>
+<td>1</td>
+<td>Past 30 day "Not Light" bidi users who used a coupon when buying
+bidis in the past 30 days (R01_PAST30DAY_NL_BIDI = 1 AND R01_YB1097BD =
+1).</td>
+<td>36498-1002-Codebook.pdf p. 416</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1098KK</td>
+<td>Number of times you used a coupon when buying kreteks in the past 30
+days</td>
+<td>1</td>
+<td>Past 30 day "Not Light" kretek users who used a coupon when buying
+kreteks in the past 30 days (R01_PAST30DAY_NL_KRETEK = 1 AND
+R01_YB1097KK = 1).</td>
+<td>36498-1002-Codebook.pdf p. 441</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1099BD</td>
+<td>Harmfulness of smoking bidis compared to smoking cigarettes</td>
+<td>1</td>
+<td>Respondents who have seen or heard of bidis (R01_YB9101_01 =
+1).</td>
+<td>36498-1002-Codebook.pdf p. 432</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1099KK</td>
+<td>Harmfulness of smoking kreteks compared to smoking cigarettes</td>
+<td>1</td>
+<td>Respondents who have seen or heard of kreteks (R01_YB9101_02 =
+1).</td>
+<td>36498-1002-Codebook.pdf p. 458</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1103</td>
+<td>Ever been curious about smoking a bidi or a kretek</td>
+<td>1</td>
+<td>Respondents who have seen or heard of at least 1 of these products
+but has never smoked either of them ((R01_YB9101_01 = 1 OR R01_YB9101_02
+= 1) AND R01_YB9102_03 = 1, -8 OR -7).</td>
+<td>36498-1002-Codebook.pdf p. 403</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1104</td>
+<td>Think you will try bidis or kreteks soon</td>
+<td>1</td>
+<td>Respondents who have seen or heard of at least 1 of these products
+but has never smoked either of them ((R01_YB9101_01 = 1 OR R01_YB9101_02
+= 1) AND R01_YB9102_03 = 1, -8 OR -7).</td>
+<td>36498-1002-Codebook.pdf p. 405</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1105</td>
+<td>Would smoke a bidi or a kretek if one of your best friends offered
+you one</td>
+<td>1</td>
+<td>Respondents who have seen or heard of at least 1 of these products
+but has never smoked either of them ((R01_YB9101_01 = 1 OR R01_YB9101_02
+= 1) AND R01_YB9102_03 = 1, -8 OR -7).</td>
+<td>36498-1002-Codebook.pdf p. 407</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1108BD</td>
+<td>First bidi smoked flavored to taste like menthol, mint, clove,
+spice, candy, fruit, chocolate, alcohol or other sweets</td>
+<td>1</td>
+<td>Respondents who have ever smoked a bidi (R01_YB9102_01 = 1).</td>
+<td>36498-1002-Codebook.pdf p. 411</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1108KK</td>
+<td>First kretek smoked flavored to taste like menthol, mint, clove,
+spice, candy, fruit, chocolate, alcohol or other sweets</td>
+<td>1</td>
+<td>Respondents who have ever smoked a kretek (R01_YB9102_02 = 1).</td>
+<td>36498-1002-Codebook.pdf p. 435</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1118BD</td>
+<td>How you usually got your own bidis in the past 30 days</td>
+<td>1</td>
+<td>Past 30 day bidi users (R01_PAST30DAY_BIDI = 1).</td>
+<td>36498-1002-Codebook.pdf p. 415</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1118KK</td>
+<td>How you usually got your own kreteks in the past 30 days</td>
+<td>1</td>
+<td>Past 30 day kretek users (R01_PAST30DAY_KRETEK = 1).</td>
+<td>36498-1002-Codebook.pdf p. 439</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1123BD</td>
+<td>In the past 30 days, someone refused to sell you bidis because of
+your age</td>
+<td>1</td>
+<td>Past 30 day bidi users (R01_PAST30DAY_BIDI = 1).</td>
+<td>36498-1002-Codebook.pdf p. 414</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1123KK</td>
+<td>In the past 30 days, someone refused to sell you kreteks because of
+your age</td>
+<td>1</td>
+<td>Past 30 day kretek users (R01_PAST30DAY_KRETEK = 1).</td>
+<td>36498-1002-Codebook.pdf p. 439</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1124BD</td>
+<td>Likeliness of someone becoming addicted to bidis</td>
+<td>1</td>
+<td>Respondents who have seen or heard of bidis (R01_YB9101_01 =
+1).</td>
+<td>36498-1002-Codebook.pdf p. 431</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1124KK</td>
+<td>Likeliness of someone becoming addicted to kreteks</td>
+<td>1</td>
+<td>Respondents who have seen or heard of kreteks (R01_YB9101_02 =
+1).</td>
+<td>36498-1002-Codebook.pdf p. 457</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1125BD</td>
+<td>Thoughts on how much people harm themselves when they smoke
+bidis</td>
+<td>1</td>
+<td>Respondents who have seen or heard of bidis (R01_YB9101_01 =
+1).</td>
+<td>36498-1002-Codebook.pdf p. 432</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1125KK</td>
+<td>Thoughts on how much people harm themselves when they smoke
+kreteks</td>
+<td>1</td>
+<td>Respondents who have seen or heard of kreteks (R01_YB9101_02 =
+1).</td>
+<td>36498-1002-Codebook.pdf p. 458</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1130BD</td>
+<td>In the past 30 days, smoked bidis flavored to taste like menthol,
+mint, clove, spice, candy, fruit, chocolate, alcohol or other
+sweets</td>
+<td>1</td>
+<td>Past 30 day bidi users (R01_PAST30DAY_BIDI = 1).</td>
+<td>36498-1002-Codebook.pdf p. 414</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1130KK</td>
+<td>In the past 30 days, smoked kreteks flavored to taste like menthol,
+mint, clove, spice, candy, fruit, chocolate, alcohol or other
+sweets</td>
+<td>1</td>
+<td>Past 30 day kretek users (R01_PAST30DAY_KRETEK = 1).</td>
+<td>36498-1002-Codebook.pdf p. 438</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1146BD</td>
+<td>Ease of smoking bidis that are flavored compared to unflavored
+bidis</td>
+<td>1</td>
+<td>Respondents who have seen or heard of bidis (R01_YB9101_01 =
+1).</td>
+<td>36498-1002-Codebook.pdf p. 433</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB1146KK</td>
+<td>Ease of smoking kreteks that are flavored compared to unflavored
+kreteks</td>
+<td>1</td>
+<td>Respondents who have seen or heard of kreteks (R01_YB9101_02 =
+1).</td>
+<td>36498-1002-Codebook.pdf p. 459</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB9101_01</td>
+<td>Ever heard of bidis before this study</td>
+<td>1</td>
+<td>All respondents.</td>
+<td>36498-1002-Codebook.pdf p. 399</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB9101_02</td>
+<td>Ever heard of kreteks before this study</td>
+<td>1</td>
+<td>All respondents.</td>
+<td>36498-1002-Codebook.pdf p. 399</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB9101_03</td>
+<td>Never heard of bidis or kreteks</td>
+<td>1</td>
+<td>All respondents.</td>
+<td>36498-1002-Codebook.pdf p. 400</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB9101_NB_01</td>
+<td>Ever heard of bidis before this study</td>
+<td>2</td>
+<td>New baseline youth respondents.</td>
+<td>36498-2002-Codebook.pdf p. 597</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB9101_NB_02</td>
+<td>Ever heard of kreteks before this study</td>
+<td>2</td>
+<td>New baseline youth respondents.</td>
+<td>36498-2002-Codebook.pdf p. 598</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB9101_NB_03</td>
+<td>Never heard of bidis or kreteks</td>
+<td>2</td>
+<td>New baseline youth respondents.</td>
+<td>36498-2002-Codebook.pdf p. 599</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB9102_01</td>
+<td>Ever tried bidis, even one or two times</td>
+<td>1</td>
+<td>Respondents who have seen or heard of at least 1 of the products
+(R01_YB9101_01 = 1 OR R01_YB9101_02 = 1).</td>
+<td>36498-1002-Codebook.pdf p. 401</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB9102_02</td>
+<td>Ever tried kreteks, even one or two times</td>
+<td>1</td>
+<td>Respondents who have seen or heard of at least 1 of the products
+(R01_YB9101_01 = 1 OR R01_YB9101_02 = 1).</td>
+<td>36498-1002-Codebook.pdf p. 402</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB9102_03</td>
+<td>Never tried bidis or kreteks</td>
+<td>1</td>
+<td>Respondents who have seen or heard of at least 1 of the products
+(R01_YB9101_01 = 1 OR R01_YB9101_02 = 1).</td>
+<td>36498-1002-Codebook.pdf p. 403</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB9102_NB_01</td>
+<td>Ever tried bidis, even one or two times</td>
+<td>2</td>
+<td>New baseline youth respondents who have ever seen or heard of bidis
+or kreteks.</td>
+<td>36498-2002-Codebook.pdf p. 600</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB9102_NB_02</td>
+<td>Ever tried kreteks, even one or two times</td>
+<td>2</td>
+<td>New baseline youth respondents who have ever seen or heard of bidis
+or kreteks.</td>
+<td>36498-2002-Codebook.pdf p. 600</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB9102_NB_03</td>
+<td>Never tried bidis or kreteks</td>
+<td>2</td>
+<td>New baseline youth respondents who have ever seen or heard of bidis
+or kreteks.</td>
+<td>36498-2002-Codebook.pdf p. 601</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB9103_01</td>
+<td>Curious about smoking a bidi</td>
+<td>1</td>
+<td>Respondents who have ever been 'very curious' or 'somewhat curious'
+about smoking a bidi or a kretek (R01_YB1103 = 1 OR 2).</td>
+<td>36498-1002-Codebook.pdf p. 404</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB9103_02</td>
+<td>Curious about smoking a kretek</td>
+<td>1</td>
+<td>Respondents who have ever been 'very curious' or 'somewhat curious'
+about smoking a bidi or a kretek (R01_YB1103 = 1 OR 2).</td>
+<td>36498-1002-Codebook.pdf p. 405</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB9104_01</td>
+<td>Think you will try bidis soon</td>
+<td>1</td>
+<td>Respondents who report 'definitely yes' or 'probably yes' to trying
+a bidi or kretek soon (R01_YB1104 = 1 OR 2).</td>
+<td>36498-1002-Codebook.pdf p. 406</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB9104_02</td>
+<td>Think you will try kreteks soon</td>
+<td>1</td>
+<td>Respondents who report 'definitely yes' or 'probably yes' to trying
+a bidi or kretek soon (R01_YB1104 = 1 OR 2).</td>
+<td>36498-1002-Codebook.pdf p. 407</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB9105_01</td>
+<td>Would you smoke a bidi if one of your best friends offered you
+one</td>
+<td>1</td>
+<td>Respondents who report 'definitely yes' or 'probably yes' to trying
+a bidi or kretek if their best friends offered it (R01_YB1105 = 1 OR
+2).</td>
+<td>36498-1002-Codebook.pdf p. 408</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YB9105_02</td>
+<td>Would you smoke a kretek if one of your best friends offered you
+one</td>
+<td>1</td>
+<td>Respondents who report 'definitely yes' or 'probably yes' to trying
+a bidi or kretek if their best friends offered it (R01_YB1105 = 1 OR
+2).</td>
+<td>36498-1002-Codebook.pdf p. 409</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YN0129_12</td>
+<td>In past 12 months, tried to completely stop using: Kreteks</td>
+<td>5</td>
+<td>Youth respondents who are past 30 day tobacco users and are past 30
+day "not-light" traditional cigar smokers or past 30 day "not-light"
+cigarillo smokers or past 30 day "not-light" filtered cigar smokers or
+past 30 day pipe smokers or past 30 day hookah smokers or past 30 day
+"not-light" snus pouch users or past 30 day "not-light" smokeless
+tobacco users or past 30 day dissolvable tobacco users or past 30 day
+bidi smokers or past 30 day kretek smokers and have not tried to
+completely stop using all tobacco products within the past 12 months or
+did not know or refused to report whether they have tried to completely
+stop using all tobacco products within the past 12 months and have tried
+to completely stop using any tobacco product in the past 12 months.</td>
+<td>36498-5002-Codebook.pdf p. 665</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YR0230_NB</td>
+<td>In past 30 days, how often noticed health warnings on packages of
+bidis or kreteks</td>
+<td>3</td>
+<td>New baseline youth respondents who are past 30 day bidi smokers or
+past 30 day kretek smokers.</td>
+<td>36498-3002-Codebook.pdf p. 655</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0300</td>
+<td>Agree/disagree: Considered switching completely from using [other
+tobacco products used in past 30 days] to smoking cigarettes</td>
+<td>3</td>
+<td>Youth respondents who have ever smoked a cigarette and are past 30
+days users of at least one non-cigarette tobacco product.</td>
+<td>36498-3002-Codebook.pdf p. 683</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0307B_14</td>
+<td>Considered switching from bidis to IQOS</td>
+<td>6</td>
+<td>Youth respondents who are past 30 day tobacco users and are not past
+30 day users of every tobacco product.</td>
+<td>36498-6002-Codebook.pdf p. 1006</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0307B_15</td>
+<td>Considered switching from bidis to nicotine pouches</td>
+<td>7</td>
+<td>Youth respondents who are past 30 day tobacco users and are not past
+30 day users of every tobacco product.</td>
+<td>36498-7002-Codebook.pdf p. 1092</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0307B_16</td>
+<td>Considered switching from bidis to other types of oral nicotine
+products</td>
+<td>7</td>
+<td>Youth respondents who are past 30 day tobacco users and are not past
+30 day users of every tobacco product.</td>
+<td>36498-7002-Codebook.pdf p. 1093</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0307K_13</td>
+<td>Considered switching from kreteks to smokeless tobacco</td>
+<td>2</td>
+<td>Youth respondents who are past 30 day [USEPROD(1-12)] users and have
+heard of but never used at least one other product. This question asks
+about switching from each product the respondent uses to any of the
+products they have heard of but never used.</td>
+<td>36498-2002-Codebook.pdf p. 761</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0307K_14</td>
+<td>Considered switching from kreteks to IQOS</td>
+<td>6</td>
+<td>Youth respondents who are past 30 day tobacco users and are not past
+30 day users of every tobacco product.</td>
+<td>36498-6002-Codebook.pdf p. 1019</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0307Q_12</td>
+<td>Considered switching from IQOS to bidis</td>
+<td>7</td>
+<td>Youth respondents who are past 30 day tobacco users and are not past
+30 day users of every tobacco product.</td>
+<td>36498-7002-Codebook.pdf p. 1103</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0307S_13</td>
+<td>Considered switching from smokeless tobacco to kreteks</td>
+<td>3</td>
+<td>Youth respondents who are past 30 day tobacco users and are not past
+30 day users of every tobacco product.</td>
+<td>36498-3002-Codebook.pdf p. 819</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_CUR_BIDI</td>
+<td>DERIVED - Wave 7.5 Youth Current Bidi Smoker</td>
+<td>1</td>
+<td></td>
+<td>36498-1002-Codebook.pdf p. 799</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_CUR_COMBUST</td>
+<td>DERIVED - Wave 1 Youth Combustible Tobacco User</td>
+<td>1</td>
+<td></td>
+<td>36498-1002-Codebook.pdf p. 805</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_CUR_KRETEK</td>
+<td>DERIVED - Wave 6 Youth Current Kretek Smoker</td>
+<td>1</td>
+<td></td>
+<td>36498-1002-Codebook.pdf p. 801</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_CUR_TOB</td>
+<td>DERIVED - Wave 8 Youth Current Tobacco User</td>
+<td>1</td>
+<td></td>
+<td>36498-1002-Codebook.pdf p. 804</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_EVR_BIDI</td>
+<td>DERIVED - Wave 7.5 Youth Ever Bidi Smoker</td>
+<td>1</td>
+<td></td>
+<td>36498-1002-Codebook.pdf p. 798</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_EVR_KRETEK</td>
+<td>DERIVED - Wave 6 Youth Ever Kretek Smoker</td>
+<td>1</td>
+<td></td>
+<td>36498-1002-Codebook.pdf p. 800</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_EVR_TOB</td>
+<td>DERIVED - Wave 8 Youth Ever Tobacco User</td>
+<td>1</td>
+<td></td>
+<td>36498-1002-Codebook.pdf p. 803</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_FMR_BIDI</td>
+<td>DERIVED - Wave 1 Youth Former Bidi User</td>
+<td>1</td>
+<td></td>
+<td>36498-1002-Codebook.pdf p. 799</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_FMR_KRETEK</td>
+<td>DERIVED - Wave 1 Youth Former Kretek User</td>
+<td>1</td>
+<td></td>
+<td>36498-1002-Codebook.pdf p. 802</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_NEW_BIDI</td>
+<td>DERIVED - Wave 7.5 Youth Never to Ever Bidi Smoker</td>
+<td>2</td>
+<td></td>
+<td>36498-2002-Codebook.pdf p. 1055</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_NEW_KRETEK</td>
+<td>DERIVED - Wave 6 Youth Never to Ever Kretek Smoker</td>
+<td>2</td>
+<td></td>
+<td>36498-2002-Codebook.pdf p. 1057</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_NEW_TOB</td>
+<td>DERIVED - Wave 8 Youth New User of Any Tobacco Product</td>
+<td>6</td>
+<td></td>
+<td>36498-6002-Codebook.pdf p. 1385</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_P12M_BIDI</td>
+<td>DERIVED - Wave 7.5 Youth Past 12 Month Bidi Smokers</td>
+<td>4.5</td>
+<td></td>
+<td>37786-1002-Codebook.pdf p. 1082</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_P12M_KRETEK</td>
+<td>DERIVED - Wave 6 Youth Past 12 Month Kretek Smokers</td>
+<td>4.5</td>
+<td></td>
+<td>37786-1002-Codebook.pdf p. 1086</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_P12M_TOB</td>
+<td>DERIVED - Wave 8 Youth Past 12 Month Tobacco User</td>
+<td>4.5</td>
+<td></td>
+<td>37786-1002-Codebook.pdf p. 1090</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_YB1006BD</td>
+<td>DERIVED - Age range when first tried a bidi, even one or two puffs
+(3 levels)</td>
+<td>1</td>
+<td></td>
+<td>36498-1002-Codebook.pdf p. 410</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_YB1006KK</td>
+<td>DERIVED - Age range when first tried a kretek, even one or two puffs
+(3 levels)</td>
+<td>1</td>
+<td></td>
+<td>36498-1002-Codebook.pdf p. 435</td>
+</tr>
+</tbody>
+</table>
+<h2
+id="skip-errors-and-data-errors-noted-in-the-annotated-instruments">Skip
+errors and data errors noted in the annotated instruments</h2>
+<p>A skip error (<code>**</code> after the variable name) means the
+instrument routed some respondents incorrectly, so they have missing
+data for the item; a data error (<code>***</code>) means missing or
+wrong data for some respondents for other reasons. The note text is the
+instrument's; a note belongs to the instrument block, so when a block
+covers several variables it may concern only those it names.</p>
+<ul>
+<li><strong>youth YB9101_NB_01</strong> W3 (data error): ***DATA ERROR:
+Some respondents have missing data (-9) for this variable.
+(36498-3002-Questionnaire.pdf p. 304)</li>
+<li><strong>youth YB9101_NB_02</strong> W3 (data error): ***DATA ERROR:
+Some respondents have missing data (-9) for this variable.
+(36498-3002-Questionnaire.pdf p. 304)</li>
+<li><strong>youth YB9101_NB_03</strong> W3 (data error): ***DATA ERROR:
+Some respondents have missing data (-9) for this variable.
+(36498-3002-Questionnaire.pdf p. 304)</li>
+<li><strong>youth YX0307B_01</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307B_02</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307B_03</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307B_04</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307B_05</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307B_06</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307B_07</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307B_08</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307B_09</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307B_10</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307B_11</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307B_13</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307C_11</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307C_12</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307C_13</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307D_10</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307D_12</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307D_13</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307E_10</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307E_11</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307E_12</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307E_13</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307F_10</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307F_11</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307F_12</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307F_13</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307G_10</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307G_11</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307G_12</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307G_13</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307H_10</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307H_11</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307H_12</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307H_13</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307K_01</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307K_02</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307K_03</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307K_04</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307K_05</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307K_06</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307K_07</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307K_08</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307K_09</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307K_10</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307K_11</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307K_12</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307P_10</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307P_11</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307P_12</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307P_13</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307S_11</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307S_12</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307S_13</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307T_10</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307T_11</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307T_12</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307T_13</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307U_10</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307U_11</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307U_12</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+<li><strong>youth YX0307U_13</strong> W3 (data error): The instrument
+did not ask if respondents considered switching between the same tobacco
+type. As such, for each set of variables in R03_YX0307#_01 through
+R03_YX0307#_13, one variable that corresponds to the category of the
+same tobacco type is omitted from the data file. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable. MEDIA USE
+(36498-3002-Questionnaire.pdf p. 361)</li>
+</ul>
+</body>
+</html>

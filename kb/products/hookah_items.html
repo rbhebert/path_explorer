@@ -1,0 +1,7358 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.10" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>PATH documentation: hookah_items.md</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      white-space: pre-wrap;
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+<style>body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;max-width:60rem;margin:0 auto; padding:1rem 1.5rem 3rem;line-height:1.5;color:#1d2433}table{border-collapse:collapse;font-size:.88rem; display:block;overflow-x:auto}th,td{border:1px solid #d6dbe3;padding:3px 7px;text-align:left;vertical-align:top} th{background:#f1f4f8}code{background:#f1f4f8;padding:0 3px;border-radius:3px} pre{background:#f1f4f8;padding:8px;overflow-x:auto}.kbnav{font-size:.85rem;border-bottom:1px solid #d6dbe3; padding-bottom:6px;margin-bottom:1rem}.kbnav a{margin-right:1rem}</style>
+</head>
+<body>
+<div class="kbnav"><a href="../../index.html">&larr; PATH documentation explorer</a><a href="../README.html">Knowledge base contents</a><a href="hookah_items.md">Markdown source</a></div>
+<h1 id="items-hookah">Items: hookah</h1>
+<p>Items tagged <code>hookah</code> [model tag], by topic domain.
+Overview: products/hookah.md.</p>
+<p>Source: ICPSR 36498 (PATH Study public-use files), version V25, and
+ICPSR 37786 (Special Collection public-use files: Waves 4.5, 5.5, 7.5,
+PATH-ATS), version V10; documentation-only bundles. Built on 2026-12-07;
+see README.md for provenance labels.</p>
+<h2 id="items-by-topic-domain">Items by topic domain</h2>
+<p>One row per item (survey x stem). <code>waves</code> = waves with a
+codebook entry; label, variable, valid N and citation are from the
+latest wave. An item can appear under several domains.
+<code>ASK changes</code> = number of changes in its skip pattern along
+Waves 1-8 (see below).</p>
+<h3 id="use_status-evercurrent-use-frequency-amount-recency">use_status
+(ever/current use, frequency, amount, recency)</h3>
+<table>
+<thead>
+<tr>
+<th>survey</th>
+<th>stem</th>
+<th>label</th>
+<th>waves</th>
+<th>latest variable</th>
+<th>valid N</th>
+<th>ASK changes</th>
+<th>codebook</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>adult</td>
+<td>AH0100</td>
+<td>When last smoked tobacco in a hookah</td>
+<td>1, 2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH0100</td>
+<td>583</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 872</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH0102</td>
+<td>Time period of the day when you last smoked tobacco in a hookah</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH0102</td>
+<td>91</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 873</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH0103</td>
+<td>Number of puffs taken from a hookah today/yesterday/day before
+yesterday</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH0103</td>
+<td>110</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 873</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1002</td>
+<td>Ever smoked tobacco in a hookah, even one or two puffs</td>
+<td>1, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1002</td>
+<td>2243</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 115</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1002_12M</td>
+<td>In past 12 months, smoked tobacco in a hookah, even one or two
+puffs</td>
+<td>2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH1002_12M</td>
+<td>28866</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 116</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1002_RS</td>
+<td>Ever smoked tobacco in a hookah, even one or two puffs</td>
+<td>4</td>
+<td>R04_AH1002_RS</td>
+<td>5145</td>
+<td>0</td>
+<td>36498-4001-Codebook.pdf p. 87</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1003</td>
+<td>Now smoke tobacco in a hookah</td>
+<td>1, 2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH1003</td>
+<td>1275</td>
+<td>6</td>
+<td>36498-8001-Codebook.pdf p. 117</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1004</td>
+<td>In past 30 days, smoked tobacco in a hookah, even one or two
+puffs</td>
+<td>2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH1004</td>
+<td>29454</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 116</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1005</td>
+<td>Number of times smoked tobacco in a hookah in entire life</td>
+<td>1, 2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH1005</td>
+<td>3050</td>
+<td>7</td>
+<td>36498-8001-Codebook.pdf p. 846</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1009_NN</td>
+<td>How long since you last smoked tobacco in a hookah - Number</td>
+<td>1, 2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH1009_NN</td>
+<td>1371</td>
+<td>7</td>
+<td>36498-8001-Codebook.pdf p. 119</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1009_UN</td>
+<td>How long since you last smoked tobacco in a hookah - Unit</td>
+<td>1, 2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH1009_UN</td>
+<td>1371</td>
+<td>7</td>
+<td>36498-8001-Codebook.pdf p. 120</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1022</td>
+<td>Number of days smoked tobacco in a hookah in the past 30 days</td>
+<td>5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH1022</td>
+<td>574</td>
+<td>1</td>
+<td>36498-8001-Codebook.pdf p. 868</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1025</td>
+<td>Smoked hookah around this time 12 months ago</td>
+<td>1</td>
+<td>R01_AH1025</td>
+<td>3420</td>
+<td>0</td>
+<td>36498-1001-Codebook.pdf p. 338</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1025_RS</td>
+<td>Around this time 12 months ago, smoked tobacco in a hookah every
+day, some days, or not at all</td>
+<td>4, 7</td>
+<td>R07_AH1025_RS</td>
+<td>363</td>
+<td>1</td>
+<td>36498-7001-Codebook.pdf p. 845</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1100</td>
+<td>Ever smoked tobacco in a hookah fairly regularly</td>
+<td>1, 2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH1100</td>
+<td>2664</td>
+<td>7</td>
+<td>36498-8001-Codebook.pdf p. 847</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1206</td>
+<td>Think you will smoke tobacco in a hookah in the next year Do you
+think you will smoke tobacco in a hookah in the next year?</td>
+<td>2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1206</td>
+<td>9807</td>
+<td>5</td>
+<td>36498-8001-Codebook.pdf p. 122</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH9001</td>
+<td>Smoked hookah at least once in past 30 days</td>
+<td>1</td>
+<td>R01_AH9001</td>
+<td>44</td>
+<td>0</td>
+<td>36498-1001-Codebook.pdf p. 330</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH9002</td>
+<td>Smoked hookah at least once in past 3 months</td>
+<td>1</td>
+<td>R01_AH9002</td>
+<td>42</td>
+<td>0</td>
+<td>36498-1001-Codebook.pdf p. 331</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH9003</td>
+<td>How often you usually smoke tobacco in a hookah</td>
+<td>1, 2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH9003</td>
+<td>1206</td>
+<td>5</td>
+<td>36498-8001-Codebook.pdf p. 118</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH9004</td>
+<td>Average number of times you smoke a hookah in a month</td>
+<td>1, 2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH9004</td>
+<td>82</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 866</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH9005</td>
+<td>Average number of times you smoke a hookah in a week</td>
+<td>1, 2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH9005</td>
+<td>53</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 867</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH9006</td>
+<td>Average number of times you smoke a hookah in a day</td>
+<td>1, 2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH9006</td>
+<td>29</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 867</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH9010</td>
+<td>Smoked hookah at least once in past 12 months</td>
+<td>1</td>
+<td>R01_AH9010</td>
+<td>40</td>
+<td>0</td>
+<td>36498-1001-Codebook.pdf p. 332</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH9014</td>
+<td>Average length of one hookah session</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH9014</td>
+<td>1692</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 862</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH9015</td>
+<td>Average number of times hookah is refilled with tobacco when
+smoked/shared</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH9015</td>
+<td>1703</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 863</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH9029_NN</td>
+<td>Time since last smoked tobacco in a hookah - Number (Current
+smokers, no past 30 day use)</td>
+<td>5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH9029_NN</td>
+<td>353</td>
+<td>1</td>
+<td>36498-8001-Codebook.pdf p. 869</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH9029_UN</td>
+<td>Time since last smoked tobacco in a hookah - Unit (Current smokers,
+no past 30 day use)</td>
+<td>5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH9029_UN</td>
+<td>397</td>
+<td>1</td>
+<td>36498-8001-Codebook.pdf p. 870</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH9031</td>
+<td>Ever smoked marijuana from a hookah</td>
+<td>2, 3, 4, 5, 5.5</td>
+<td>X05_AH9031</td>
+<td>3627</td>
+<td>3</td>
+<td>37786-2001-Codebook.pdf p. 111</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH9040</td>
+<td>Ever smoked herbal or tobacco-free shisha in a hookah</td>
+<td>3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH9040</td>
+<td>31395</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 125</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AM1916</td>
+<td>In past 30 days, smoked hookah less than, about the same, or more
+than compared to before the coronavirus started</td>
+<td>5.5, ATS, 6</td>
+<td>R06_AM1916</td>
+<td>584</td>
+<td>0</td>
+<td>36498-6001-Codebook.pdf p. 1780</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AM1917</td>
+<td>Statement that best describes the effect the coronavirus has had on
+your hookah smoking</td>
+<td>5.5, ATS, 6</td>
+<td>R06_AM1917</td>
+<td>1248</td>
+<td>0</td>
+<td>36498-6001-Codebook.pdf p. 1780</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0140</td>
+<td>Number of times used tobacco products other than cigarettes on an
+average day during most recent pregnancy</td>
+<td>1, 2</td>
+<td>R02_AX0140</td>
+<td>57</td>
+<td>1</td>
+<td>36498-2001-Codebook.pdf p. 1568</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0305</td>
+<td>Used tobacco products other than cigarettes during most recent
+pregnancy</td>
+<td>1, 2</td>
+<td>R02_AX0305</td>
+<td>854</td>
+<td>1</td>
+<td>36498-2001-Codebook.pdf p. 1567</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0354</td>
+<td>During the 3 months before your pregnancy, how often smoked
+hookah</td>
+<td>3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AX0354</td>
+<td>175</td>
+<td>5</td>
+<td>36498-8001-Codebook.pdf p. 1859</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0355</td>
+<td>During the last 3 months of your pregnancy, how often smoked
+hookah</td>
+<td>3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AX0355</td>
+<td>177</td>
+<td>5</td>
+<td>36498-8001-Codebook.pdf p. 1860</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_CUR_EDSD_HOOK</td>
+<td>DERIVED - Wave 8 Adult Current Every Day/Some Day (Without
+Threshold) Hookah Smoker</td>
+<td>2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_CUR_EDSD_HOOK</td>
+<td>31448</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2303</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_CUR_EDSD_TOB</td>
+<td>DERIVED - Wave 8 Adult Current Every Day or Some Day Tobacco
+User</td>
+<td>5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_CUR_EDSD_TOB</td>
+<td>31211</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2354</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_CUR_ESTD_HOOK</td>
+<td>DERIVED - Wave 8 Adult Current Established Hookah Smoker</td>
+<td>1, 2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_CUR_ESTD_HOOK</td>
+<td>31451</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2302</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_CUR_ESTD_TOB</td>
+<td>DERIVED - Wave 8 Adult Current Established Tobacco User</td>
+<td>5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_CUR_ESTD_TOB</td>
+<td>31214</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2352</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_CUR_EXPR_HOOK</td>
+<td>DERIVED - Wave 8 Adult Current Experimental Hookah Smoker</td>
+<td>1, 2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_CUR_EXPR_HOOK</td>
+<td>31449</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2306</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_CUR_EXPR_TOB</td>
+<td>DERIVED - Wave 8 Adult Current Experimental Tobacco User</td>
+<td>5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_CUR_EXPR_TOB</td>
+<td>31126</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2356</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_DAYSQUIT_HOOK</td>
+<td>DERIVED - Wave 8 Adult Number of Days Since Last Smoked a Hookah
+(Non-Current Smokers)</td>
+<td>1, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_DAYSQUIT_HOOK</td>
+<td>1371</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2309</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_EDY_HOOK</td>
+<td>DERIVED - Wave 8 Adult Current Every Day Hookah Smoker</td>
+<td>1, 2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_EDY_HOOK</td>
+<td>31451</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2303</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_EDY_TOB</td>
+<td>DERIVED - Wave 8 Adult Current Every Day Tobacco User</td>
+<td>5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_EDY_TOB</td>
+<td>31195</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2352</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_EVR_HOOK</td>
+<td>DERIVED - Wave 8 Adult Ever Hookah Smoker</td>
+<td>2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_EVR_HOOK</td>
+<td>31361</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2301</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_EVR_THRSH_HOOK</td>
+<td>DERIVED - Wave 8 Adult Hookah Lifetime Threshold of Use -
+Intermediate Derived Variable</td>
+<td>1, 2, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_EVR_THRSH_HOOK</td>
+<td>26295</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2302</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_EVR_THRSH_TOB</td>
+<td>DERIVED - Wave 8 Adult Any Tobacco Product Lifetime Threshold of
+Use-Intermediate Derived Variable</td>
+<td>7.5, 8</td>
+<td>R08R_A_EVR_THRSH_TOB</td>
+<td>25643</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2351</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_EVR_TOB</td>
+<td>DERIVED - Wave 8 Adult Ever Tobacco User</td>
+<td>1, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_EVR_TOB</td>
+<td>31093</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2350</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_FMR_ESTD_HOOK</td>
+<td>DERIVED - Wave 8 Adult Former Established Hookah Smoker</td>
+<td>1, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_FMR_ESTD_HOOK</td>
+<td>26279</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2307</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_FMR_ESTD_HOOK_REV</td>
+<td>DERIVED - Wave 3 Adult Former Established Hookah Smoker - Revised
+Version</td>
+<td>2, 3</td>
+<td>R03R_A_FMR_ESTD_HOOK_REV</td>
+<td>26091</td>
+<td>0</td>
+<td>36498-3001-Codebook.pdf p. 1746</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_FMR_ESTD_P12M_HOOK</td>
+<td>DERIVED - Wave 1 Adult Former Established Past 12 Months Hookah
+User</td>
+<td>1</td>
+<td>R01R_A_FMR_ESTD_P12M_HOOK</td>
+<td>32269</td>
+<td>0</td>
+<td>36498-1001-Codebook.pdf p. 1163</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_FMR_ESTD_TOB</td>
+<td>DERIVED - Wave 8 Adult Former Established User of Any Tobacco
+Product</td>
+<td>5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_FMR_ESTD_TOB</td>
+<td>23098</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2357</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_FMR_EXPR_HOOK</td>
+<td>DERIVED - Wave 8 Adult Former Experimental Hookah Smoker</td>
+<td>1, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_FMR_EXPR_HOOK</td>
+<td>26277</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2307</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_FMR_EXPR_HOOK_REV</td>
+<td>DERIVED - Wave 3 Adult Former Experimental Hookah Smoker - Revised
+Version</td>
+<td>2, 3</td>
+<td>R03R_A_FMR_EXPR_HOOK_REV</td>
+<td>26091</td>
+<td>0</td>
+<td>36498-3001-Codebook.pdf p. 1747</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_NEW_HOOK</td>
+<td>DERIVED - Wave 8 Adult Never to Ever Hookah Smoker</td>
+<td>2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_NEW_HOOK</td>
+<td>28330</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2306</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_NEW_TOB</td>
+<td>DERIVED - Wave 8 Adult New User of Any Tobacco Product</td>
+<td>6, 7, 7.5, 8</td>
+<td>R08R_A_NEW_TOB</td>
+<td>27157</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2356</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_NUMDAYS_HOOK</td>
+<td>DERIVED - Wave 8 Adult Past 30 Day Hookah Smoking Frequency</td>
+<td>5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_NUMDAYS_HOOK</td>
+<td>157</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2309</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_NVR_HOOK</td>
+<td>DERIVED - Wave 1 Adult Never Hookah User</td>
+<td>1</td>
+<td>R01R_A_NVR_HOOK</td>
+<td>32273</td>
+<td>0</td>
+<td>36498-1001-Codebook.pdf p. 1165</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_NVR_TOB</td>
+<td>DERIVED - Wave 1 Adult Never Any Tobacco User</td>
+<td>1</td>
+<td>R01R_A_NVR_TOB</td>
+<td>32071</td>
+<td>0</td>
+<td>36498-1001-Codebook.pdf p. 1199</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_P12M_HOOK</td>
+<td>DERIVED - Wave 8 Adult Past 12 Month Hookah Smokers</td>
+<td>5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_P12M_HOOK</td>
+<td>31446</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2305</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_P12M_TOB</td>
+<td>DERIVED - Wave 8 Adult Past 12 Month Tobacco User</td>
+<td>5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_P12M_TOB</td>
+<td>31236</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2355</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_P30D_HOOK</td>
+<td>DERIVED - Wave 8 Adult Past 30 Day Hookah Smoker</td>
+<td>1, 2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_P30D_HOOK</td>
+<td>31464</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2305</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_P30D_TOB</td>
+<td>DERIVED - Wave 8 Adult Past 30 Day Tobacco User</td>
+<td>5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_P30D_TOB</td>
+<td>31304</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2354</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_SDY_HOOK</td>
+<td>DERIVED - Wave 8 Adult Current Some Day Hookah Smoker</td>
+<td>1, 2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_SDY_HOOK</td>
+<td>31451</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2304</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_SDY_TOB</td>
+<td>DERIVED - Wave 8 Adult Current Some Day Tobacco User</td>
+<td>5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_SDY_TOB</td>
+<td>31136</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2353</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_THRSHLD_HOOK</td>
+<td>DERIVED - Wave 3 Adult Hookah Lifetime Threshold of Use-
+Intermediate Derived Variable</td>
+<td>3</td>
+<td>R03R_A_THRSHLD_HOOK</td>
+<td>26158</td>
+<td>0</td>
+<td>36498-3001-Codebook.pdf p. 1739</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH0100</td>
+<td>When last smoked tobacco in a hookah</td>
+<td>4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH0100</td>
+<td>4</td>
+<td>1</td>
+<td>36498-8002-Codebook.pdf p. 557</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH0102</td>
+<td>Time period of day when you last smoked tobacco in a hookah</td>
+<td>4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH0102</td>
+<td>3</td>
+<td>1</td>
+<td>36498-8002-Codebook.pdf p. 558</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH0103</td>
+<td>Number of puffs taken from a hookah today/yesterday/day before
+yesterday</td>
+<td>4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH0103</td>
+<td>2</td>
+<td>1</td>
+<td>36498-8002-Codebook.pdf p. 558</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1002</td>
+<td>Ever smoked tobacco in a hookah, even one or two puffs</td>
+<td>1</td>
+<td>R01_YH1002</td>
+<td>8352</td>
+<td>0</td>
+<td>36498-1002-Codebook.pdf p. 257</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1002_12M</td>
+<td>In past 12 months, smoked tobacco in a hookah, even one or two puffs
+In the past 12 months, have you smoked tobacco in a hookah, even one or
+two puffs?</td>
+<td>2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1002_12M</td>
+<td>6688</td>
+<td>1</td>
+<td>36498-8002-Codebook.pdf p. 541</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1002_NB</td>
+<td>Ever smoked tobacco in a hookah, even one or two puffs</td>
+<td>2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1002_NB</td>
+<td>540</td>
+<td>2</td>
+<td>36498-8002-Codebook.pdf p. 541</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1005</td>
+<td>Number of times smoked tobacco in a hookah in entire life</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1005</td>
+<td>48</td>
+<td>3</td>
+<td>36498-8002-Codebook.pdf p. 554</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1022</td>
+<td>In past 30 days, number of days smoked tobacco in a hookah</td>
+<td>5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1022</td>
+<td>8</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 571</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1100</td>
+<td>Ever smoked tobacco in a hookah fairly regularly</td>
+<td>2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1100</td>
+<td>49</td>
+<td>1</td>
+<td>36498-8002-Codebook.pdf p. 555</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1112</td>
+<td>Last time smoked tobacco in a hookah, even one or two puffs</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1112</td>
+<td>50</td>
+<td>1</td>
+<td>36498-8002-Codebook.pdf p. 556</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1206</td>
+<td>Think you will smoke tobacco in a hookah in the next year</td>
+<td>2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1206</td>
+<td>7171</td>
+<td>1</td>
+<td>36498-8002-Codebook.pdf p. 543</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH9003</td>
+<td>How often you usually smoke hookah tobacco in a hookah</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH9003</td>
+<td>30</td>
+<td>3</td>
+<td>36498-8002-Codebook.pdf p. 559</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH9004</td>
+<td>Average number of times you smoke tobacco in a hookah in a
+month</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH9004</td>
+<td>3</td>
+<td>4</td>
+<td>36498-8002-Codebook.pdf p. 561</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH9005</td>
+<td>Average number of times you smoke tobacco in a hookah in a week</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH9005</td>
+<td>0</td>
+<td>4</td>
+<td>36498-8002-Codebook.pdf p. 561</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH9006</td>
+<td>Average number of times you smoke tobacco in a hookah each day</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH9006</td>
+<td>1</td>
+<td>4</td>
+<td>36498-8002-Codebook.pdf p. 560</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH9011_01</td>
+<td>Usually smoke hookah: In your home</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH9011_01</td>
+<td>9</td>
+<td>1</td>
+<td>36498-8002-Codebook.pdf p. 567</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH9011_04</td>
+<td>Usually smoke hookah: In a dance club or lounge</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH9011_04</td>
+<td>9</td>
+<td>1</td>
+<td>36498-8002-Codebook.pdf p. 569</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH9011_05</td>
+<td>Usually smoke hookah: Somewhere else</td>
+<td>4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH9011_05</td>
+<td>9</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 570</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH9014</td>
+<td>Average length of hookah session</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH9014</td>
+<td>9</td>
+<td>1</td>
+<td>36498-8002-Codebook.pdf p. 565</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH9015</td>
+<td>Number of times hookah is refilled with tobacco</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH9015</td>
+<td>9</td>
+<td>1</td>
+<td>36498-8002-Codebook.pdf p. 566</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH9031</td>
+<td>Ever smoked marijuana in a hookah</td>
+<td>2, 3, 4, 4.5, 5, 5.5</td>
+<td>X05_YH9031</td>
+<td>7089</td>
+<td>1</td>
+<td>37786-2002-Codebook.pdf p. 535</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH9040</td>
+<td>Ever smoked herbal or tobacco-free shisha in a hookah</td>
+<td>3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH9040</td>
+<td>7215</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 605</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YM1916</td>
+<td>In past 30 days, smoked hookah less than, about the same, or more
+than compared to before the coronavirus started</td>
+<td>5.5, 6</td>
+<td>R06_YM1916</td>
+<td>0</td>
+<td>0</td>
+<td>36498-6002-Codebook.pdf p. 1291</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YM1917</td>
+<td>Statement that best describes the effect the coronavirus has had on
+your hookah smoking</td>
+<td>5.5, 6</td>
+<td>R06_YM1917</td>
+<td>2</td>
+<td>0</td>
+<td>36498-6002-Codebook.pdf p. 1291</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0080_NB</td>
+<td>At the age you first started using marijuana, did you also smoke
+cigarettes or use any other tobacco or nicotine products</td>
+<td>2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YX0080_NB</td>
+<td>1</td>
+<td>3</td>
+<td>36498-8002-Codebook.pdf p. 1218</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0085_NB</td>
+<td>Ever used marijuana</td>
+<td>2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YX0085_NB</td>
+<td>944</td>
+<td>3</td>
+<td>36498-8002-Codebook.pdf p. 1216</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_CUR_COMBUST</td>
+<td>DERIVED - Wave 1 Youth Combustible Tobacco User</td>
+<td>1</td>
+<td>R01R_Y_CUR_COMBUST</td>
+<td>13129</td>
+<td>0</td>
+<td>36498-1002-Codebook.pdf p. 805</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_CUR_HOOK</td>
+<td>DERIVED - Wave 8 Youth Current Hookah Smoker</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08R_Y_CUR_HOOK</td>
+<td>7983</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1541</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_CUR_TOB</td>
+<td>DERIVED - Wave 8 Youth Current Tobacco User</td>
+<td>1, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08R_Y_CUR_TOB</td>
+<td>7805</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1561</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_EVR_HOOK</td>
+<td>DERIVED - Wave 8 Youth Ever Hookah Smoker</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08R_Y_EVR_HOOK</td>
+<td>7945</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1541</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_EVR_THRSH_HOOK</td>
+<td>DERIVED - Wave 8 Youth Hookah Lifetime Threshold of Use -
+Intermediate Derived Variable</td>
+<td>2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08R_Y_EVR_THRSH_HOOK</td>
+<td>7945</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1543</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_EVR_TOB</td>
+<td>DERIVED - Wave 8 Youth Ever Tobacco User</td>
+<td>1, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08R_Y_EVR_TOB</td>
+<td>7700</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1561</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_FMR_HOOK</td>
+<td>DERIVED - Wave 1 Youth Former Hookah User</td>
+<td>1</td>
+<td>R01R_Y_FMR_HOOK</td>
+<td>13615</td>
+<td>0</td>
+<td>36498-1002-Codebook.pdf p. 790</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_NEW_HOOK</td>
+<td>DERIVED - Wave 8 Youth Never to Ever Hookah Smoker</td>
+<td>2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08R_Y_NEW_HOOK</td>
+<td>6643</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1543</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_NEW_TOB</td>
+<td>DERIVED - Wave 8 Youth New User of Any Tobacco Product</td>
+<td>6, 7, 7.5, 8</td>
+<td>R08R_Y_NEW_TOB</td>
+<td>6366</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1563</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_NUMDAYS_HOOK</td>
+<td>DERIVED - Wave 8 Youth Past 30 Day Hookah Smoking Frequency</td>
+<td>4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08R_Y_NUMDAYS_HOOK</td>
+<td>3</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1544</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_P12M_HOOK</td>
+<td>DERIVED - Wave 8 Youth Past 12 Month Hookah Smoker</td>
+<td>4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08R_Y_P12M_HOOK</td>
+<td>7983</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1542</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_P12M_TOB</td>
+<td>DERIVED - Wave 8 Youth Past 12 Month Tobacco User</td>
+<td>4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08R_Y_P12M_TOB</td>
+<td>7823</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1562</td>
+</tr>
+<tr>
+<td>parent</td>
+<td>PM1916</td>
+<td>In past 30 days, smoked hookah less than, about the same, or more
+than compared to before the coronavirus started</td>
+<td>5.5, 6</td>
+<td>R06_PM1916</td>
+<td>8</td>
+<td>0</td>
+<td>36498-6002-Codebook.pdf p. 86</td>
+</tr>
+<tr>
+<td>parent</td>
+<td>PN0003</td>
+<td>In past 30 days, parent respondent has used e-cigarettes, hookah or
+dissolvable tobacco even one or two times</td>
+<td>1, 2</td>
+<td>R02_PN0003</td>
+<td>9741</td>
+<td>1</td>
+<td>36498-2002-Codebook.pdf p. 55</td>
+</tr>
+<tr>
+<td>parent</td>
+<td>PN0335_06</td>
+<td>In past 30 days, parent respondent used even one or two times:
+Hookah</td>
+<td>3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_PN0335_06</td>
+<td>7837</td>
+<td>2</td>
+<td>36498-8002-Codebook.pdf p. 85</td>
+</tr>
+<tr>
+<td>parent</td>
+<td>PT0021</td>
+<td>Youth has ever used a tobacco product (parent or guardian
+report)</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_PT0021</td>
+<td>7878</td>
+<td>1</td>
+<td>36498-8002-Codebook.pdf p. 16</td>
+</tr>
+<tr>
+<td>parent</td>
+<td>PX0225_01</td>
+<td>Youth's close biological relatives ever used any tobacco or nicotine
+products</td>
+<td>5, 5.5, 6, 7, 7.5</td>
+<td>X07_PX0225_01</td>
+<td>8769</td>
+<td>0</td>
+<td>37786-4002-Codebook.pdf p. 64</td>
+</tr>
+<tr>
+<td>parent</td>
+<td>PX0707</td>
+<td>Youth's close biological relatives have ever used tobacco or
+nicotine products</td>
+<td>3, 4, 4.5, 8</td>
+<td>R08_PX0707</td>
+<td>7827</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 69</td>
+</tr>
+<tr>
+<td>parent</td>
+<td>P_P30D_NEWPROD</td>
+<td>DERIVED - Wave 1 Parent e-cigarette, hookah, or dissolvable past 30
+day user</td>
+<td>1</td>
+<td>R01R_P_P30D_NEWPROD</td>
+<td>4901</td>
+<td>0</td>
+<td>36498-1002-Codebook.pdf p. 53</td>
+</tr>
+<tr>
+<td>ever/never reference</td>
+<td>EVR_HOOK</td>
+<td>MARKER - Ever Hookah User as of Wave 7.5</td>
+<td>3, 4, 4.5, 5, 5.5, 6, 7.5</td>
+<td>X07M_EVR_HOOK</td>
+<td>75355</td>
+<td>0</td>
+<td>37786-4503-Codebook.pdf p. 13</td>
+</tr>
+<tr>
+<td>ever/never reference</td>
+<td>EVR_THRSH_HOOK</td>
+<td>MARKER - Ever Hookah Lifetime Threshold of Use as of Wave 7.5</td>
+<td>3, 4, 4.5, 5, 5.5, 6, 7.5</td>
+<td>X07M_EVR_THRSH_HOOK</td>
+<td>70298</td>
+<td>0</td>
+<td>37786-4503-Codebook.pdf p. 13</td>
+</tr>
+</tbody>
+</table>
+<h3
+id="initiation-first-use-age-or-circumstances-of-first-use">initiation
+(first use, age or circumstances of first use)</h3>
+<table>
+<thead>
+<tr>
+<th>survey</th>
+<th>stem</th>
+<th>label</th>
+<th>waves</th>
+<th>latest variable</th>
+<th>valid N</th>
+<th>ASK changes</th>
+<th>codebook</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>adult</td>
+<td>AH1008</td>
+<td>When first started smoking hookah, smoked shisha or hookah tobacco
+flavored to taste like menthol, mint, ice, fruit, clove, spice,
+chocolate, alcoholic drinks, candy, or other sweets</td>
+<td>1, 2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH1008</td>
+<td>547</td>
+<td>5</td>
+<td>36498-8001-Codebook.pdf p. 849</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1011_01</td>
+<td>Flavor of shisha or hookah tobacco when first started smoking:
+Menthol</td>
+<td>2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH1011_01</td>
+<td>252</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 850</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1011_02</td>
+<td>Flavor of shisha or hookah tobacco when first started smoking:
+Mint</td>
+<td>2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH1011_02</td>
+<td>252</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 851</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1011_03</td>
+<td>Flavor of shisha or hookah tobacco when first started smoking: Clove
+or spice</td>
+<td>2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH1011_03</td>
+<td>252</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 853</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1011_04</td>
+<td>Flavor of shisha or hookah tobacco when first started smoking:
+Fruit</td>
+<td>2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH1011_04</td>
+<td>252</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 852</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1011_05</td>
+<td>Flavor of shisha or hookah tobacco when first started smoking:
+Chocolate</td>
+<td>2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH1011_05</td>
+<td>252</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 853</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1011_06</td>
+<td>Flavor of shisha or hookah tobacco when first started smoking: An
+alcoholic drink</td>
+<td>2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH1011_06</td>
+<td>252</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 854</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1011_07</td>
+<td>Flavor of shisha or hookah tobacco when first started smoking: Candy
+or other sweets</td>
+<td>2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH1011_07</td>
+<td>252</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 855</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1011_08</td>
+<td>Flavor of shisha or hookah tobacco when first started smoking: Some
+other flavor</td>
+<td>ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH1011_08</td>
+<td>252</td>
+<td>2</td>
+<td>36498-8001-Codebook.pdf p. 856</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1011_09</td>
+<td>Flavor of shisha or hookah tobacco when first started smoking:
+Ice</td>
+<td>8</td>
+<td>R08_AH1011_09</td>
+<td>252</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 851</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1104</td>
+<td>Think you will try smoking tobacco in a hookah soon</td>
+<td>2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1104</td>
+<td>23882</td>
+<td>5</td>
+<td>36498-8001-Codebook.pdf p. 123</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1205</td>
+<td>Would try tobacco in a hookah if a best friend offered</td>
+<td>2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1205</td>
+<td>9109</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 124</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH9045</td>
+<td>Location when first tried smoking tobacco in a hookah</td>
+<td>5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH9045</td>
+<td>543</td>
+<td>2</td>
+<td>36498-8001-Codebook.pdf p. 856</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AR0256</td>
+<td>To what extent do health warnings on packages of hookah tobacco make
+you less likely to start using</td>
+<td>5, 5.5, 6</td>
+<td>R06_AR0256</td>
+<td>1753</td>
+<td>0</td>
+<td>36498-6001-Codebook.pdf p. 1261</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_AH1006</td>
+<td>DERIVED - Age group when you first smoked tobacco in a hookah, even
+one or two puffs (6 levels)</td>
+<td>1, 6, 7, 7.5, 8</td>
+<td>R08R_A_AH1006</td>
+<td>529</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 846</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_AH1006_RS</td>
+<td>DERIVED - Age group when first smoked tobacco in a hookah, even one
+or two puffs (6 levels)</td>
+<td>4</td>
+<td>R04R_A_AH1006_RS</td>
+<td>2030</td>
+<td>0</td>
+<td>36498-4001-Codebook.pdf p. 619</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_AH1007</td>
+<td>DERIVED - Age group when you first started smoking hookah fairly
+regularly (6 levels)</td>
+<td>1, 6, 7, 7.5, 8</td>
+<td>R08R_A_AH1007</td>
+<td>90</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 848</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_AH1007_NB</td>
+<td>DERIVED - Age group when you first started smoking hookah fairly
+regularly (6 levels)</td>
+<td>2, 3, 4, 5, 5.5</td>
+<td>X05R_A_AH1007_NB</td>
+<td>5</td>
+<td>0</td>
+<td>37786-2001-Codebook.pdf p. 669</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_AH1020</td>
+<td>DERIVED - Age group when you first started smoking hookah every day
+(6 levels)</td>
+<td>1, 6, 7, 7.5, 8</td>
+<td>R08R_A_AH1020</td>
+<td>17</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 848</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_AH1020_NB</td>
+<td>DERIVED - Age group when you first started smoking hookah every day
+(6 levels)</td>
+<td>2, 3, 4, 5, 5.5</td>
+<td>X05R_A_AH1020_NB</td>
+<td>0</td>
+<td>0</td>
+<td>37786-2001-Codebook.pdf p. 670</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_NEW_HOOK</td>
+<td>DERIVED - Wave 8 Adult Never to Ever Hookah Smoker</td>
+<td>2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_NEW_HOOK</td>
+<td>28330</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2306</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_NEW_TOB</td>
+<td>DERIVED - Wave 8 Adult New User of Any Tobacco Product</td>
+<td>6, 7, 7.5, 8</td>
+<td>R08R_A_NEW_TOB</td>
+<td>27157</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2356</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1011_01</td>
+<td>Flavor of first shisha or hookah tobacco smoked: Menthol</td>
+<td>2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1011_01</td>
+<td>13</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 547</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1011_02</td>
+<td>Flavor of first shisha or hookah tobacco smoked: Mint</td>
+<td>2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1011_02</td>
+<td>13</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 547</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1011_03</td>
+<td>Flavor of first shisha or hookah tobacco smoked: Clove or spice</td>
+<td>2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1011_03</td>
+<td>13</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 550</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1011_04</td>
+<td>Flavor of first shisha or hookah tobacco smoked: Fruit</td>
+<td>2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1011_04</td>
+<td>13</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 549</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1011_05</td>
+<td>Flavor of first shisha or hookah tobacco smoked: Chocolate</td>
+<td>2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1011_05</td>
+<td>13</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 550</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1011_06</td>
+<td>Flavor of first shisha or hookah tobacco smoked: An alcoholic
+drink</td>
+<td>2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1011_06</td>
+<td>13</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 551</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1011_07</td>
+<td>Flavor of first shisha or hookah tobacco smoked: Candy or other
+sweets</td>
+<td>2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1011_07</td>
+<td>13</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 552</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1011_08</td>
+<td>Flavor of first shisha or hookah tobacco smoked: Some other
+flavor</td>
+<td>6, 7, 7.5, 8</td>
+<td>R08_YH1011_08</td>
+<td>13</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 553</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1011_09</td>
+<td>Flavor of first shisha or hookah tobacco smoked: Ice</td>
+<td>8</td>
+<td>R08_YH1011_09</td>
+<td>13</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 548</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1104</td>
+<td>Think you will try smoking tobacco in a hookah soon</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1104</td>
+<td>7164</td>
+<td>2</td>
+<td>36498-8002-Codebook.pdf p. 544</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1105</td>
+<td>Would smoke a hookah with tobacco if one of your best friends
+offered you one</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1105</td>
+<td>7163</td>
+<td>2</td>
+<td>36498-8002-Codebook.pdf p. 544</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1108</td>
+<td>First shisha or hookah tobacco used flavored to taste like menthol,
+mint, ice, fruit, clove, spice, chocolate, alcoholic drinks, candy, or
+other sweets</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1108</td>
+<td>19</td>
+<td>1</td>
+<td>36498-8002-Codebook.pdf p. 546</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH9045</td>
+<td>Where you were when you first tried smoking tobacco in a hookah,
+even one or two puffs</td>
+<td>5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH9045</td>
+<td>19</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 553</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YR0256</td>
+<td>Extent to which the health warnings on packages of shisha or hookah
+tobacco made you less likely to start smoking hookah</td>
+<td>5, 5.5, 6</td>
+<td>R06_YR0256</td>
+<td>585</td>
+<td>0</td>
+<td>36498-6002-Codebook.pdf p. 801</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0080_NB</td>
+<td>At the age you first started using marijuana, did you also smoke
+cigarettes or use any other tobacco or nicotine products</td>
+<td>2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YX0080_NB</td>
+<td>1</td>
+<td>3</td>
+<td>36498-8002-Codebook.pdf p. 1218</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_NEW_HOOK</td>
+<td>DERIVED - Wave 8 Youth Never to Ever Hookah Smoker</td>
+<td>2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08R_Y_NEW_HOOK</td>
+<td>6643</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1543</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_NEW_TOB</td>
+<td>DERIVED - Wave 8 Youth New User of Any Tobacco Product</td>
+<td>6, 7, 7.5, 8</td>
+<td>R08R_Y_NEW_TOB</td>
+<td>6366</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1563</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_YH1006</td>
+<td>DERIVED - Age range when first tried smoking hookah, even one or two
+puffs (3 levels)</td>
+<td>1, 6, 7, 7.5, 8</td>
+<td>R08R_Y_YH1006</td>
+<td>19</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 545</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_YH1006_NB</td>
+<td>DERIVED - Age range when first tried smoking hookah, even one or two
+puffs (3 levels)</td>
+<td>2, 3, 4, 4.5, 5, 5.5</td>
+<td>X05R_Y_YH1006_NB</td>
+<td>0</td>
+<td>0</td>
+<td>37786-2002-Codebook.pdf p. 481</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_YH1007</td>
+<td>DERIVED - Age range when first started smoking a hookah fairly
+regularly (3 levels)</td>
+<td>2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08R_Y_YH1007</td>
+<td>1</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 556</td>
+</tr>
+</tbody>
+</table>
+<h3 id="brand-brand-used-usualregularfavorite-brand-brand-loyalty">brand
+(brand used, usual/regular/favorite brand, brand loyalty)</h3>
+<table>
+<thead>
+<tr>
+<th>survey</th>
+<th>stem</th>
+<th>label</th>
+<th>waves</th>
+<th>latest variable</th>
+<th>valid N</th>
+<th>ASK changes</th>
+<th>codebook</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>adult</td>
+<td>AH0104</td>
+<td>Brand of very last puff of hookah smoked is same as brand
+regularly/last smoked</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH0104</td>
+<td>24</td>
+<td>7</td>
+<td>36498-8001-Codebook.pdf p. 903</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1012_01</td>
+<td>Shisha or hookah tobacco flavor usually/last smoked: Menthol</td>
+<td>2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1012_01</td>
+<td>843</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 892</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1012_02</td>
+<td>Shisha or hookah tobacco flavor usually/last smoked: Mint</td>
+<td>2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1012_02</td>
+<td>843</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 893</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1012_03</td>
+<td>Shisha or hookah tobacco flavor usually/last smoked: Clove or
+spice</td>
+<td>2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1012_03</td>
+<td>843</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 895</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1012_04</td>
+<td>Shisha or hookah tobacco flavor usually/last smoked: Fruit</td>
+<td>2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1012_04</td>
+<td>843</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 894</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1012_05</td>
+<td>Shisha or hookah tobacco flavor usually/last smoked: Chocolate</td>
+<td>2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1012_05</td>
+<td>843</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 896</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1012_06</td>
+<td>Shisha or hookah tobacco flavor usually/last smoked: An alcoholic
+drink</td>
+<td>2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1012_06</td>
+<td>843</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 896</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1012_07</td>
+<td>Shisha or hookah tobacco flavor usually/last smoked: Candy or other
+sweets</td>
+<td>2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1012_07</td>
+<td>843</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 897</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1047</td>
+<td>Have a regular brand of shisha or hookah tobacco you usually
+smoke</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1047</td>
+<td>1704</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 891</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1048_BRAND</td>
+<td>Brand of shisha or hookah tobacco usually/last smoked</td>
+<td>1, 2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH1048_BRAND</td>
+<td>136</td>
+<td>5</td>
+<td>36498-8001-Codebook.pdf p. 899</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1050</td>
+<td>Regular/last brand of shisha or hookah smoked was flavored to taste
+like menthol, mint, ice, fruit, clove, spice, chocolate, alcoholic
+drinks, candy, or other sweets</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1050</td>
+<td>1725</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 892</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1051_NN</td>
+<td>How long smoked regular brand of shisha or hookah tobacco -
+Number</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1051_NN</td>
+<td>134</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 902</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1051_UN</td>
+<td>How long smoked regular brand of shisha or hookah tobacco -
+Unit</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1051_UN</td>
+<td>134</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 903</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1070_PRODUCT</td>
+<td>Sub-brand of shisha or hookah tobacco usually/last smoked</td>
+<td>1, 2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH1070_PRODUCT</td>
+<td>127</td>
+<td>5</td>
+<td>36498-8001-Codebook.pdf p. 900</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1945</td>
+<td>Know the name of brand of shisha or hookah tobacco usually/last
+smoked</td>
+<td>3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1945</td>
+<td>1708</td>
+<td>2</td>
+<td>36498-8001-Codebook.pdf p. 899</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH9108</td>
+<td>Usual/last brand of shisha smoked contains tobacco</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH9108</td>
+<td>135</td>
+<td>5</td>
+<td>36498-8001-Codebook.pdf p. 901</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_DAYSBRAND_HOOK</td>
+<td>DERIVED - Wave 8 Adult Number of Days Smoking Regular Brand of
+Shisha or Hookah Tobacco</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08R_A_DAYSBRAND_HOOK</td>
+<td>134</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2308</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH0104</td>
+<td>Brand of very last puff of hookah smoked is same as brand
+regularly/last smoked</td>
+<td>4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH0104</td>
+<td>1</td>
+<td>3</td>
+<td>36498-8002-Codebook.pdf p. 592</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1047</td>
+<td>Have a regular brand of shisha or hookah tobacco you usually
+smoke</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1047</td>
+<td>10</td>
+<td>1</td>
+<td>36498-8002-Codebook.pdf p. 588</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1048_BRAND</td>
+<td>Brand of shisha or hookah tobacco usually/last smoked</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1048_BRAND</td>
+<td>1</td>
+<td>5</td>
+<td>36498-8002-Codebook.pdf p. 590</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1070_PRODUCT</td>
+<td>Sub-brand of shisha or hookah tobacco product usually/last
+smoked</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1070_PRODUCT</td>
+<td>1</td>
+<td>5</td>
+<td>36498-8002-Codebook.pdf p. 590</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1945</td>
+<td>Know the name of brand of shisha or hookah tobacco you [usually
+smoke/last smoked]</td>
+<td>3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1945</td>
+<td>10</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 589</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH9108</td>
+<td>This brand of shisha contains tobacco</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH9108</td>
+<td>1</td>
+<td>5</td>
+<td>36498-8002-Codebook.pdf p. 591</td>
+</tr>
+</tbody>
+</table>
+<h3 id="flavor-flavors-menthol">flavor (flavors, menthol)</h3>
+<table>
+<thead>
+<tr>
+<th>survey</th>
+<th>stem</th>
+<th>label</th>
+<th>waves</th>
+<th>latest variable</th>
+<th>valid N</th>
+<th>ASK changes</th>
+<th>codebook</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>adult</td>
+<td>AH1008</td>
+<td>When first started smoking hookah, smoked shisha or hookah tobacco
+flavored to taste like menthol, mint, ice, fruit, clove, spice,
+chocolate, alcoholic drinks, candy, or other sweets</td>
+<td>1, 2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH1008</td>
+<td>547</td>
+<td>5</td>
+<td>36498-8001-Codebook.pdf p. 849</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1011_01</td>
+<td>Flavor of shisha or hookah tobacco when first started smoking:
+Menthol</td>
+<td>2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH1011_01</td>
+<td>252</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 850</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1011_02</td>
+<td>Flavor of shisha or hookah tobacco when first started smoking:
+Mint</td>
+<td>2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH1011_02</td>
+<td>252</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 851</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1011_03</td>
+<td>Flavor of shisha or hookah tobacco when first started smoking: Clove
+or spice</td>
+<td>2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH1011_03</td>
+<td>252</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 853</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1011_04</td>
+<td>Flavor of shisha or hookah tobacco when first started smoking:
+Fruit</td>
+<td>2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH1011_04</td>
+<td>252</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 852</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1011_05</td>
+<td>Flavor of shisha or hookah tobacco when first started smoking:
+Chocolate</td>
+<td>2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH1011_05</td>
+<td>252</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 853</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1011_06</td>
+<td>Flavor of shisha or hookah tobacco when first started smoking: An
+alcoholic drink</td>
+<td>2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH1011_06</td>
+<td>252</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 854</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1011_07</td>
+<td>Flavor of shisha or hookah tobacco when first started smoking: Candy
+or other sweets</td>
+<td>2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH1011_07</td>
+<td>252</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 855</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1011_08</td>
+<td>Flavor of shisha or hookah tobacco when first started smoking: Some
+other flavor</td>
+<td>ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH1011_08</td>
+<td>252</td>
+<td>2</td>
+<td>36498-8001-Codebook.pdf p. 856</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1011_09</td>
+<td>Flavor of shisha or hookah tobacco when first started smoking:
+Ice</td>
+<td>8</td>
+<td>R08_AH1011_09</td>
+<td>252</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 851</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1012_01</td>
+<td>Shisha or hookah tobacco flavor usually/last smoked: Menthol</td>
+<td>2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1012_01</td>
+<td>843</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 892</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1012_02</td>
+<td>Shisha or hookah tobacco flavor usually/last smoked: Mint</td>
+<td>2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1012_02</td>
+<td>843</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 893</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1012_03</td>
+<td>Shisha or hookah tobacco flavor usually/last smoked: Clove or
+spice</td>
+<td>2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1012_03</td>
+<td>843</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 895</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1012_04</td>
+<td>Shisha or hookah tobacco flavor usually/last smoked: Fruit</td>
+<td>2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1012_04</td>
+<td>843</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 894</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1012_05</td>
+<td>Shisha or hookah tobacco flavor usually/last smoked: Chocolate</td>
+<td>2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1012_05</td>
+<td>843</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 896</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1012_06</td>
+<td>Shisha or hookah tobacco flavor usually/last smoked: An alcoholic
+drink</td>
+<td>2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1012_06</td>
+<td>843</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 896</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1012_07</td>
+<td>Shisha or hookah tobacco flavor usually/last smoked: Candy or other
+sweets</td>
+<td>2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1012_07</td>
+<td>843</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 897</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1012_08</td>
+<td>Shisha or hookah tobacco flavor usually/last smoked: Some other
+flavor</td>
+<td>6, 7, 7.5, 8</td>
+<td>R08_AH1012_08</td>
+<td>843</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 898</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1012_09</td>
+<td>Shisha or hookah tobacco flavor usually/last smoked: Ice</td>
+<td>8</td>
+<td>R08_AH1012_09</td>
+<td>843</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 894</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1050</td>
+<td>Regular/last brand of shisha or hookah smoked was flavored to taste
+like menthol, mint, ice, fruit, clove, spice, chocolate, alcoholic
+drinks, candy, or other sweets</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1050</td>
+<td>1725</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 892</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1063</td>
+<td>Smoke/smoked tobacco in a hookah because: It comes/came in flavors
+that i like/liked</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1063</td>
+<td>1701</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 912</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1130</td>
+<td>In past 30 days, any of the shisha or hookah tobacco smoked flavored
+to taste like menthol, mint, ice, fruit, clove, spice, chocolate,
+alcoholic drinks, candy, or other sweets</td>
+<td>2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH1130</td>
+<td>610</td>
+<td>1</td>
+<td>36498-8001-Codebook.pdf p. 874</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1131_01</td>
+<td>In past 30 days, shisha or hookah tobacco flavor smoked:
+Menthol</td>
+<td>2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH1131_01</td>
+<td>327</td>
+<td>1</td>
+<td>36498-8001-Codebook.pdf p. 875</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1131_02</td>
+<td>In past 30 days, shisha or hookah tobacco flavor smoked: Mint</td>
+<td>2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH1131_02</td>
+<td>327</td>
+<td>1</td>
+<td>36498-8001-Codebook.pdf p. 875</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1131_03</td>
+<td>In past 30 days, shisha or hookah tobacco flavor smoked: Clove or
+spice</td>
+<td>2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH1131_03</td>
+<td>327</td>
+<td>1</td>
+<td>36498-8001-Codebook.pdf p. 878</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1131_04</td>
+<td>In past 30 days, shisha or hookah tobacco flavor smoked: Fruit</td>
+<td>2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH1131_04</td>
+<td>327</td>
+<td>1</td>
+<td>36498-8001-Codebook.pdf p. 877</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1131_05</td>
+<td>In past 30 days, shisha or hookah tobacco flavor smoked:
+Chocolate</td>
+<td>2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH1131_05</td>
+<td>327</td>
+<td>1</td>
+<td>36498-8001-Codebook.pdf p. 878</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1131_06</td>
+<td>In past 30 days, shisha or hookah tobacco flavor smoked: An
+alcoholic drink</td>
+<td>2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH1131_06</td>
+<td>327</td>
+<td>1</td>
+<td>36498-8001-Codebook.pdf p. 879</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1131_07</td>
+<td>In past 30 days, shisha or hookah tobacco flavor smoked: Candy or
+other sweets</td>
+<td>2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH1131_07</td>
+<td>327</td>
+<td>1</td>
+<td>36498-8001-Codebook.pdf p. 880</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1131_08</td>
+<td>In past 30 days, shisha or hookah tobacco flavor smoked: Some other
+flavor</td>
+<td>ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH1131_08</td>
+<td>327</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 880</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1131_09</td>
+<td>In past 30 days, shisha or hookah tobacco flavor smoked: Ice</td>
+<td>8</td>
+<td>R08_AH1131_09</td>
+<td>327</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 876</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1133</td>
+<td>In past 30 days, flavor of shisha or hookah tobacco smoked most
+often</td>
+<td>5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH1133</td>
+<td>188</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 882</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1147</td>
+<td>How often smoked flavored shisha or hookah tobacco on days smoked in
+past 30 days</td>
+<td>4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH1147</td>
+<td>326</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 881</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1011_01</td>
+<td>Flavor of first shisha or hookah tobacco smoked: Menthol</td>
+<td>2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1011_01</td>
+<td>13</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 547</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1011_02</td>
+<td>Flavor of first shisha or hookah tobacco smoked: Mint</td>
+<td>2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1011_02</td>
+<td>13</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 547</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1011_03</td>
+<td>Flavor of first shisha or hookah tobacco smoked: Clove or spice</td>
+<td>2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1011_03</td>
+<td>13</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 550</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1011_04</td>
+<td>Flavor of first shisha or hookah tobacco smoked: Fruit</td>
+<td>2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1011_04</td>
+<td>13</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 549</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1011_05</td>
+<td>Flavor of first shisha or hookah tobacco smoked: Chocolate</td>
+<td>2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1011_05</td>
+<td>13</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 550</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1011_06</td>
+<td>Flavor of first shisha or hookah tobacco smoked: An alcoholic
+drink</td>
+<td>2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1011_06</td>
+<td>13</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 551</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1011_07</td>
+<td>Flavor of first shisha or hookah tobacco smoked: Candy or other
+sweets</td>
+<td>2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1011_07</td>
+<td>13</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 552</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1011_08</td>
+<td>Flavor of first shisha or hookah tobacco smoked: Some other
+flavor</td>
+<td>6, 7, 7.5, 8</td>
+<td>R08_YH1011_08</td>
+<td>13</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 553</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1011_09</td>
+<td>Flavor of first shisha or hookah tobacco smoked: Ice</td>
+<td>8</td>
+<td>R08_YH1011_09</td>
+<td>13</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 548</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1063</td>
+<td>Smoke tobacco in a hookah because: It comes in flavors I like</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1063</td>
+<td>10</td>
+<td>1</td>
+<td>36498-8002-Codebook.pdf p. 601</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1108</td>
+<td>First shisha or hookah tobacco used flavored to taste like menthol,
+mint, ice, fruit, clove, spice, chocolate, alcoholic drinks, candy, or
+other sweets</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1108</td>
+<td>19</td>
+<td>1</td>
+<td>36498-8002-Codebook.pdf p. 546</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1130</td>
+<td>In past 30 days, used shisha or hookah tobacco flavored to taste
+like menthol, mint, ice, fruit, clove, spice, chocolate, alcoholic
+drinks, candy, or other sweets</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1130</td>
+<td>10</td>
+<td>1</td>
+<td>36498-8002-Codebook.pdf p. 571</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1131_01</td>
+<td>In past 30 days, smoked shisha or hookah tobacco flavored to taste
+like: Menthol</td>
+<td>2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1131_01</td>
+<td>2</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 572</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1131_02</td>
+<td>In past 30 days, smoked shisha or hookah tobacco flavored to taste
+like: Mint</td>
+<td>2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1131_02</td>
+<td>2</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 573</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1131_03</td>
+<td>In past 30 days, smoked shisha or hookah tobacco flavored to taste
+like: Clove or spice</td>
+<td>2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1131_03</td>
+<td>2</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 575</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1131_04</td>
+<td>In past 30 days, smoked shisha or hookah tobacco flavored to taste
+like: Fruit</td>
+<td>2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1131_04</td>
+<td>2</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 574</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1131_05</td>
+<td>In past 30 days, smoked shisha or hookah tobacco flavored to taste
+like: Chocolate</td>
+<td>2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1131_05</td>
+<td>2</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 576</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1131_06</td>
+<td>In past 30 days, smoked shisha or hookah tobacco flavored to taste
+like: An alcoholic drink</td>
+<td>2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1131_06</td>
+<td>2</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 577</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1131_07</td>
+<td>In past 30 days, smoked shisha or hookah tobacco flavored to taste
+like: Candy or other sweets</td>
+<td>2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1131_07</td>
+<td>2</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 577</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1131_08</td>
+<td>In past 30 days, smoked shisha or hookah tobacco flavored to taste
+like: Some other flavor</td>
+<td>6, 7, 7.5, 8</td>
+<td>R08_YH1131_08</td>
+<td>2</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 578</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1131_09</td>
+<td>In past 30 days, smoked shisha or hookah tobacco flavored to taste
+like: Ice</td>
+<td>8</td>
+<td>R08_YH1131_09</td>
+<td>2</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 574</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1133</td>
+<td>In past 30 days, flavor of shisha or hookah tobacco smoked most
+often</td>
+<td>5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1133</td>
+<td>0</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 580</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1146</td>
+<td>General perception: Flavored shisha or hookah tobacco is easier to
+smoke, about the same, or harder to smoke than unflavored shisha or
+hookah tobacco?</td>
+<td>1, 2, 3, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1146</td>
+<td>7353</td>
+<td>2</td>
+<td>36498-8002-Codebook.pdf p. 944</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1147</td>
+<td>How often smoked flavored shisha or hookah tobacco on days smoked in
+past 30 days</td>
+<td>4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1147</td>
+<td>2</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 579</td>
+</tr>
+</tbody>
+</table>
+<h3
+id="device_product_features-device-type-nicotine-strength-packaging-product-characteristics">device_product_features
+(device type, nicotine strength, packaging, product
+characteristics)</h3>
+<table>
+<thead>
+<tr>
+<th>survey</th>
+<th>stem</th>
+<th>label</th>
+<th>waves</th>
+<th>latest variable</th>
+<th>valid N</th>
+<th>ASK changes</th>
+<th>codebook</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>adult</td>
+<td>AH1090</td>
+<td>Own a hookah</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1090</td>
+<td>7543</td>
+<td>2</td>
+<td>36498-8001-Codebook.pdf p. 1586</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH9016</td>
+<td>How often you personally set up the hookah</td>
+<td>2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH9016</td>
+<td>1706</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 864</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH9040</td>
+<td>Ever smoked herbal or tobacco-free shisha in a hookah</td>
+<td>3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH9040</td>
+<td>31395</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 125</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH9042</td>
+<td>Ever used another liquid besides water in the bowl of the
+hookah</td>
+<td>3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH9042</td>
+<td>1701</td>
+<td>2</td>
+<td>36498-8001-Codebook.pdf p. 865</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH9043</td>
+<td>When smoked hookah did shisha usually contain tobacco When you
+[smoke/smoked] hookah, [does/did] your shisha usually contain
+tobacco?</td>
+<td>3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH9043</td>
+<td>1722</td>
+<td>2</td>
+<td>36498-8001-Codebook.pdf p. 864</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH9108</td>
+<td>Usual/last brand of shisha smoked contains tobacco</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH9108</td>
+<td>135</td>
+<td>5</td>
+<td>36498-8001-Codebook.pdf p. 901</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AV9040</td>
+<td>Group that most looks like the electronic nicotine product you
+usually use/last used</td>
+<td>3, 4, 5, 5.5, ATS, 6, 7, 7.5</td>
+<td>X07_AV9040</td>
+<td>2499</td>
+<td>3</td>
+<td>37786-4001-Codebook.pdf p. 277</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1037</td>
+<td>Number of refills included in hookah session when last smoked hookah
+at a bar or café</td>
+<td>5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1037</td>
+<td>0</td>
+<td>2</td>
+<td>36498-8002-Codebook.pdf p. 586</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1090</td>
+<td>Owns a hookah</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1090</td>
+<td>55</td>
+<td>1</td>
+<td>36498-8002-Codebook.pdf p. 562</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH9016</td>
+<td>How often you personally set up the hookah</td>
+<td>2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH9016</td>
+<td>10</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 567</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH9040</td>
+<td>Ever smoked herbal or tobacco-free shisha in a hookah</td>
+<td>3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH9040</td>
+<td>7215</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 605</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH9042</td>
+<td>Ever used another liquid besides water in the bowl of the
+hookah</td>
+<td>3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH9042</td>
+<td>52</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 604</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH9108</td>
+<td>This brand of shisha contains tobacco</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH9108</td>
+<td>1</td>
+<td>5</td>
+<td>36498-8002-Codebook.pdf p. 591</td>
+</tr>
+</tbody>
+</table>
+<h3 id="purchase_source-where-or-how-obtained-or-bought">purchase_source
+(where or how obtained or bought)</h3>
+<table>
+<thead>
+<tr>
+<th>survey</th>
+<th>stem</th>
+<th>label</th>
+<th>waves</th>
+<th>latest variable</th>
+<th>valid N</th>
+<th>ASK changes</th>
+<th>codebook</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>adult</td>
+<td>AH1030</td>
+<td>How you usually buy your shisha or hookah tobacco</td>
+<td>1, 2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH1030</td>
+<td>794</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 884</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1032</td>
+<td>Geographic area where you usually buy your shisha or hookah
+tobacco</td>
+<td>1, 2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH1032</td>
+<td>369</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 886</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1033</td>
+<td>Retail location where your shisha or hookah tobacco is purchased
+most of the time</td>
+<td>1, 2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH1033</td>
+<td>370</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 886</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1036_C</td>
+<td>How much usually pay for a container of shisha or hookah tobacco -
+Cents</td>
+<td>5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1036_C</td>
+<td>115</td>
+<td>2</td>
+<td>36498-8001-Codebook.pdf p. 890</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1036_D</td>
+<td>How much usually pay for a container of shisha or hookah tobacco -
+Dollars</td>
+<td>5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1036_D</td>
+<td>115</td>
+<td>2</td>
+<td>36498-8001-Codebook.pdf p. 890</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1037</td>
+<td>Number of refills included last time smoked hookah at a hookah bar
+or café</td>
+<td>5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1037</td>
+<td>131</td>
+<td>1</td>
+<td>36498-8001-Codebook.pdf p. 889</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1118</td>
+<td>How you usually get your own shisha or hookah tobacco</td>
+<td>6, 7, 7.5, 8</td>
+<td>R08_AH1118</td>
+<td>376</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 885</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1123</td>
+<td>In past 30 days, someone refused to sell you shisha or hookah
+tobacco because of your age</td>
+<td>6, 7, 7.5, 8</td>
+<td>R08_AH1123</td>
+<td>62</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 883</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1142</td>
+<td>Anyone sell you shisha or hookah tobacco in the past 30 days</td>
+<td>7, 7.5, 8</td>
+<td>R08_AH1142</td>
+<td>62</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 883</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0516</td>
+<td>How easy you think it is for people your age to buy other tobacco
+products in a store</td>
+<td>8</td>
+<td>R08_AX0516</td>
+<td>4457</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 1655</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0517</td>
+<td>How easy you think it is for people your age to buy other tobacco
+products online</td>
+<td>8</td>
+<td>R08_AX0517</td>
+<td>4415</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 1656</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0518</td>
+<td>Likeliness you will try to purchase other tobacco products within
+the next 30 days</td>
+<td>8</td>
+<td>R08_AX0518</td>
+<td>4531</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 1657</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1030</td>
+<td>How you usually buy your shisha or hookah tobacco</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1030</td>
+<td>10</td>
+<td>2</td>
+<td>36498-8002-Codebook.pdf p. 582</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1032</td>
+<td>Geographic area where you usually buy shisha or hookah tobacco</td>
+<td>1, 2, 7, 7.5, 8</td>
+<td>R08_YH1032</td>
+<td>2</td>
+<td>2</td>
+<td>36498-8002-Codebook.pdf p. 583</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1033</td>
+<td>Retail location where your shisha or hookah tobacco is purchased
+most of the time</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1033</td>
+<td>2</td>
+<td>4</td>
+<td>36498-8002-Codebook.pdf p. 584</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1037</td>
+<td>Number of refills included in hookah session when last smoked hookah
+at a bar or café</td>
+<td>5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1037</td>
+<td>0</td>
+<td>2</td>
+<td>36498-8002-Codebook.pdf p. 586</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1118</td>
+<td>In past 30 days, how you usually got your own shisha or hookah
+tobacco</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1118</td>
+<td>7</td>
+<td>2</td>
+<td>36498-8002-Codebook.pdf p. 582</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1123</td>
+<td>In the past 30 days, someone refused to sell you shisha or hookah
+tobacco because of your age</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1123</td>
+<td>10</td>
+<td>2</td>
+<td>36498-8002-Codebook.pdf p. 581</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1142</td>
+<td>In past 30 days, anyone sold you shisha or hookah tobacco</td>
+<td>3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1142</td>
+<td>10</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 580</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0481</td>
+<td>In past 30 days, obtained a free sample of a tobacco product</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YX0481</td>
+<td>7949</td>
+<td>1</td>
+<td>36498-8002-Codebook.pdf p. 1384</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0516</td>
+<td>How easy you think it is for people your age to buy other tobacco
+products in a store</td>
+<td>8</td>
+<td>R08_YX0516</td>
+<td>7552</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1192</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0517</td>
+<td>How easy you think it is for people your age to buy other tobacco
+products online</td>
+<td>8</td>
+<td>R08_YX0517</td>
+<td>7541</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1193</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0518</td>
+<td>Likeliness you will try to purchase other tobacco products within
+the next 30 days</td>
+<td>8</td>
+<td>R08_YX0518</td>
+<td>7806</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1193</td>
+</tr>
+</tbody>
+</table>
+<h3 id="price-price-paid-coupons-discounts-cost">price (price paid,
+coupons, discounts, cost)</h3>
+<table>
+<thead>
+<tr>
+<th>survey</th>
+<th>stem</th>
+<th>label</th>
+<th>waves</th>
+<th>latest variable</th>
+<th>valid N</th>
+<th>ASK changes</th>
+<th>codebook</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>adult</td>
+<td>AH1034_C</td>
+<td>Amount usually paid for shisha or hookah tobacco - Cents</td>
+<td>2, 3</td>
+<td>R03_AH1034_C</td>
+<td>840</td>
+<td>1</td>
+<td>36498-3001-Codebook.pdf p. 762</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1034_D</td>
+<td>Amount usually paid for shisha or hookah tobacco - Dollars</td>
+<td>2, 3</td>
+<td>R03_AH1034_D</td>
+<td>840</td>
+<td>1</td>
+<td>36498-3001-Codebook.pdf p. 762</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1035_C</td>
+<td>Cost of single session last time smoked hookah at a hookah bar or
+café- Cents</td>
+<td>5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1035_C</td>
+<td>133</td>
+<td>2</td>
+<td>36498-8001-Codebook.pdf p. 888</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1035_D</td>
+<td>Cost of single session last time smoked hookah at a hookah bar or
+café -Dollars</td>
+<td>5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1035_D</td>
+<td>133</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 887</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1036_C</td>
+<td>How much usually pay for a container of shisha or hookah tobacco -
+Cents</td>
+<td>5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1036_C</td>
+<td>115</td>
+<td>2</td>
+<td>36498-8001-Codebook.pdf p. 890</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1036_D</td>
+<td>How much usually pay for a container of shisha or hookah tobacco -
+Dollars</td>
+<td>5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1036_D</td>
+<td>115</td>
+<td>2</td>
+<td>36498-8001-Codebook.pdf p. 890</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1037</td>
+<td>Number of refills included last time smoked hookah at a hookah bar
+or café</td>
+<td>5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1037</td>
+<td>131</td>
+<td>1</td>
+<td>36498-8001-Codebook.pdf p. 889</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1060</td>
+<td>Smoke/smoked tobacco in a hookah because: It is/was affordable</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1060</td>
+<td>1699</td>
+<td>5</td>
+<td>36498-8001-Codebook.pdf p. 909</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1097</td>
+<td>Used a coupon when buying hookah tobacco in past 30 days</td>
+<td>1</td>
+<td>R01_AH1097</td>
+<td>1860</td>
+<td>0</td>
+<td>36498-1001-Codebook.pdf p. 345</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1098</td>
+<td>In past 30 days, how often used a coupon when buying shisha or
+hookah tobacco</td>
+<td>1, 2</td>
+<td>R02_AH1098</td>
+<td>1865</td>
+<td>1</td>
+<td>36498-2001-Codebook.pdf p. 702</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0708_04</td>
+<td>In the past 12 months, received discounts or coupons for: Shisha or
+hookah tobacco In the past 12 months, have you received discounts or
+coupons for any of the following products? Choose all that apply.</td>
+<td>3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AX0708_04</td>
+<td>31289</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2036</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1034_C</td>
+<td>Amount paid when last time bought shisha or hookah tobacco -
+Cents</td>
+<td>2, 3</td>
+<td>R03_YH1034_C</td>
+<td>21</td>
+<td>1</td>
+<td>36498-3002-Codebook.pdf p. 476</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1034_D</td>
+<td>Amount paid when last time bought shisha or hookah tobacco -
+Dollars</td>
+<td>2, 3</td>
+<td>R03_YH1034_D</td>
+<td>21</td>
+<td>0</td>
+<td>36498-3002-Codebook.pdf p. 475</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1035_C</td>
+<td>Cost of single session of hookah when last smoked hookah at a bar or
+café - Cents</td>
+<td>5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1035_C</td>
+<td>0</td>
+<td>3</td>
+<td>36498-8002-Codebook.pdf p. 586</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1035_D</td>
+<td>Cost of single session of hookah when last smoked hookah at a bar or
+café - Dollars</td>
+<td>5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1035_D</td>
+<td>0</td>
+<td>3</td>
+<td>36498-8002-Codebook.pdf p. 585</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1036_C</td>
+<td>Amount paid for a container of shisha or hookah tobacco last time
+you bought or gave someone else money to buy - Cents</td>
+<td>5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1036_C</td>
+<td>2</td>
+<td>1</td>
+<td>36498-8002-Codebook.pdf p. 588</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1036_D</td>
+<td>Amount paid for a container of shisha or hookah tobacco last time
+you bought or gave someone else money to buy - Dollars</td>
+<td>5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1036_D</td>
+<td>2</td>
+<td>1</td>
+<td>36498-8002-Codebook.pdf p. 587</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1037</td>
+<td>Number of refills included in hookah session when last smoked hookah
+at a bar or café</td>
+<td>5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1037</td>
+<td>0</td>
+<td>2</td>
+<td>36498-8002-Codebook.pdf p. 586</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1060</td>
+<td>Smoke tobacco in a hookah because: It is affordable</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1060</td>
+<td>9</td>
+<td>1</td>
+<td>36498-8002-Codebook.pdf p. 598</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1097</td>
+<td>Used a coupon when buying shisha or hookah tobacco in past 30
+days</td>
+<td>1</td>
+<td>R01_YH1097</td>
+<td>18</td>
+<td>0</td>
+<td>36498-1002-Codebook.pdf p. 274</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1098</td>
+<td>In past 30 days, how often used a coupon when buying shisha or
+hookah tobacco</td>
+<td>1, 2</td>
+<td>R02_YH1098</td>
+<td>12</td>
+<td>1</td>
+<td>36498-2002-Codebook.pdf p. 465</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0708_04</td>
+<td>In past 12 months received discounts or coupons for: Shisha or
+hookah tobacco</td>
+<td>3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YX0708_04</td>
+<td>7886</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1377</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0708_08</td>
+<td>In past 12 months received discounts or coupons for: Some other type
+of tobacco or nicotine product</td>
+<td>3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YX0708_08</td>
+<td>7886</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1381</td>
+</tr>
+</tbody>
+</table>
+<h3
+id="harm_perception-perceived-harm-risk-relative-risk-beliefs">harm_perception
+(perceived harm, risk, relative risk, beliefs)</h3>
+<table>
+<thead>
+<tr>
+<th>survey</th>
+<th>stem</th>
+<th>label</th>
+<th>waves</th>
+<th>latest variable</th>
+<th>valid N</th>
+<th>ASK changes</th>
+<th>codebook</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>adult</td>
+<td>AH1062</td>
+<td>Smoke/smoked tobacco in a hookah because: It might be less harmful
+than smoking cigarettes</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1062</td>
+<td>1703</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 911</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1064</td>
+<td>Smoke/smoked tobacco in a hookah because: Smoking hookah helps
+people quit smoking cigarettes</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1064</td>
+<td>717</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 913</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1075</td>
+<td>Smoke/smoked tobacco in a hookah because: It might be less harmful
+to people around me than smoking cigarettes</td>
+<td>3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1075</td>
+<td>1695</td>
+<td>2</td>
+<td>36498-8001-Codebook.pdf p. 911</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1099</td>
+<td>General perception: Harmfulness of smoking tobacco in a hookah
+compared to smoking cigarettes</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1099</td>
+<td>30935</td>
+<td>1</td>
+<td>36498-8001-Codebook.pdf p. 1547</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1103</td>
+<td>Ever been curious about smoking tobacco in a hookah</td>
+<td>2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1103</td>
+<td>9112</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 122</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1144</td>
+<td>Self-perception of harmfulness of smoking tobacco in a hookah to own
+health</td>
+<td>6, 7, 7.5, 8</td>
+<td>R08_AH1144</td>
+<td>790</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 918</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1170</td>
+<td>General perception: How much people harm themselves when they smoke
+hookah on some days but not every day</td>
+<td>3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1170</td>
+<td>31079</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 1546</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH9044</td>
+<td>General perception: How harmful to be around people who are smoking
+shisha or hookah tobacco</td>
+<td>3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH9044</td>
+<td>31010</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 1546</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH9050</td>
+<td>General perception: Harmfulness of shisha or hookah tobacco to
+health</td>
+<td>3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH9050</td>
+<td>31021</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 1545</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AR0254</td>
+<td>Extent to which health warnings on packages of shisha or hookah
+tobacco make you think about the health risks of smoking</td>
+<td>4, 5, 5.5, 6</td>
+<td>R06_AR0254</td>
+<td>289</td>
+<td>1</td>
+<td>36498-6001-Codebook.pdf p. 1259</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1062</td>
+<td>Smoke tobacco in a hookah because: It might be less harmful to me
+than smoking cigarettes</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1062</td>
+<td>10</td>
+<td>1</td>
+<td>36498-8002-Codebook.pdf p. 600</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1075</td>
+<td>Smoke tobacco in a hookah because: It might be less harmful to
+people around me than smoking cigarettes</td>
+<td>3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1075</td>
+<td>10</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 600</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1099</td>
+<td>Harmfulness of smoking a hookah compared to smoking cigarettes</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1099</td>
+<td>7558</td>
+<td>2</td>
+<td>36498-8002-Codebook.pdf p. 944</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1103</td>
+<td>Ever been curious about smoking tobacco in a hookah</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1103</td>
+<td>7170</td>
+<td>2</td>
+<td>36498-8002-Codebook.pdf p. 542</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1124</td>
+<td>Likeliness of someone becoming addicted to shisha or hookah
+tobacco</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1124</td>
+<td>7613</td>
+<td>2</td>
+<td>36498-8002-Codebook.pdf p. 945</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1125</td>
+<td>Thoughts on how much people harm themselves when they smoke
+hookah</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6</td>
+<td>R06_YH1125</td>
+<td>5628</td>
+<td>2</td>
+<td>36498-6002-Codebook.pdf p. 848</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1144</td>
+<td>Self-perception of harmfulness of smoking hookah to own health</td>
+<td>6, 7, 7.5, 8</td>
+<td>R08_YH1144</td>
+<td>10</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 603</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1146</td>
+<td>General perception: Flavored shisha or hookah tobacco is easier to
+smoke, about the same, or harder to smoke than unflavored shisha or
+hookah tobacco?</td>
+<td>1, 2, 3, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1146</td>
+<td>7353</td>
+<td>2</td>
+<td>36498-8002-Codebook.pdf p. 944</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1180</td>
+<td>How long you think someone has to smoke shisha or hookah tobacco
+before it harms their health</td>
+<td>4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1180</td>
+<td>7668</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 943</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH9044</td>
+<td>Harmfulness of being around people who are smoking shisha or hookah
+tobacco</td>
+<td>3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH9044</td>
+<td>7631</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 942</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH9050</td>
+<td>General perception of harmfulness of shisha or hookah tobacco to
+health</td>
+<td>5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH9050</td>
+<td>7715</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 941</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH9110</td>
+<td>Harmfulness of shisha that does not contain tobacco compared to
+shisha that does contain tobacco</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH9110</td>
+<td>7553</td>
+<td>2</td>
+<td>36498-8002-Codebook.pdf p. 942</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YR0253</td>
+<td>Believability of health warnings on packages of shisha or hookah
+tobacco</td>
+<td>5, 5.5, 6</td>
+<td>R06_YR0253</td>
+<td>14</td>
+<td>0</td>
+<td>36498-6002-Codebook.pdf p. 799</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YR0254</td>
+<td>Extent to which health warnings on packages of shisha or hookah
+tobacco make you think about the health risks of smoking</td>
+<td>4, 4.5, 5, 5.5, 6</td>
+<td>R06_YR0254</td>
+<td>14</td>
+<td>1</td>
+<td>36498-6002-Codebook.pdf p. 799</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0620</td>
+<td>How long you think someone has to use other kinds of smoked tobacco
+(cigars, pipes, hookah, bidis, kreteks) before it harms their
+health</td>
+<td>1, 2</td>
+<td>R02_YX0620</td>
+<td>11829</td>
+<td>1</td>
+<td>36498-2002-Codebook.pdf p. 623</td>
+</tr>
+<tr>
+<td>parent</td>
+<td>PT0060</td>
+<td>Parent respondent's general perception: How much people harm
+themselves when they smoke tobacco products that are burned</td>
+<td>3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_PT0060</td>
+<td>7836</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 21</td>
+</tr>
+</tbody>
+</table>
+<h3
+id="dependence-addiction-dependence-symptoms-craving-time-to-first-use">dependence
+(addiction, dependence symptoms, craving, time to first use)</h3>
+<table>
+<thead>
+<tr>
+<th>survey</th>
+<th>stem</th>
+<th>label</th>
+<th>waves</th>
+<th>latest variable</th>
+<th>valid N</th>
+<th>ASK changes</th>
+<th>codebook</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>adult</td>
+<td>AH1024</td>
+<td>Time of the day to first puff of tobacco from a hookah on days
+smoked</td>
+<td>3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH1024</td>
+<td>774</td>
+<td>1</td>
+<td>36498-8001-Codebook.pdf p. 870</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1024_NN</td>
+<td>Time to first puff from hookah after waking on days smoked -
+Number</td>
+<td>1, 2</td>
+<td>R02_AH1024_NN</td>
+<td>2575</td>
+<td>1</td>
+<td>36498-2001-Codebook.pdf p. 684</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1024_UN</td>
+<td>Time to first puff from hookah after waking on days smoked -
+Unit</td>
+<td>1, 2</td>
+<td>R02_AH1024_UN</td>
+<td>2610</td>
+<td>1</td>
+<td>36498-2001-Codebook.pdf p. 685</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1077</td>
+<td>Smoke/smoked tobacco in a hookah because: Smoking hookah satisfies/
+satisfied my cravings for cigarettes</td>
+<td>5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1077</td>
+<td>719</td>
+<td>1</td>
+<td>36498-8001-Codebook.pdf p. 914</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1092</td>
+<td>Take first puff of tobacco from a hookah of the day 30 minutes after
+waking</td>
+<td>1, 2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH1092</td>
+<td>19</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 871</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1139</td>
+<td>Level of agreement: It is/was easier to talk and get along with
+other people when smoking hookah</td>
+<td>3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1139</td>
+<td>1719</td>
+<td>2</td>
+<td>36498-8001-Codebook.pdf p. 916</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1140</td>
+<td>Level of agreement: Feel/felt more confident with other people while
+smoking hookah</td>
+<td>3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1140</td>
+<td>1720</td>
+<td>2</td>
+<td>36498-8001-Codebook.pdf p. 917</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1141</td>
+<td>Level of agreement: Smoke/smoked hookah much more when with other
+people</td>
+<td>3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1141</td>
+<td>1711</td>
+<td>2</td>
+<td>36498-8001-Codebook.pdf p. 917</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AN0035</td>
+<td>Level of agreement: Tobacco or nicotine product(s) control me</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AN0035</td>
+<td>9771</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 1368</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_MINFIRST_HOOK</td>
+<td>DERIVED - Wave 2 Adult number of minutes from waking up to smoking
+first hookah</td>
+<td>1, 2</td>
+<td>R02R_A_MINFIRST_HOOK</td>
+<td>2575</td>
+<td>0</td>
+<td>36498-2001-Codebook.pdf p. 1765</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1077</td>
+<td>Smoke tobacco in a hookah because: Smoking hookah satisfies my
+cravings for cigarettes</td>
+<td>5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1077</td>
+<td>5</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 603</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1124</td>
+<td>Likeliness of someone becoming addicted to shisha or hookah
+tobacco</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1124</td>
+<td>7613</td>
+<td>2</td>
+<td>36498-8002-Codebook.pdf p. 945</td>
+</tr>
+</tbody>
+</table>
+<h3
+id="cessation-quitting-quit-attempts-intentions-cessation-methods">cessation
+(quitting, quit attempts, intentions, cessation methods)</h3>
+<table>
+<thead>
+<tr>
+<th>survey</th>
+<th>stem</th>
+<th>label</th>
+<th>waves</th>
+<th>latest variable</th>
+<th>valid N</th>
+<th>ASK changes</th>
+<th>codebook</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>adult</td>
+<td>AH1010</td>
+<td>Completely quit smoking tobacco in a hookah</td>
+<td>1, 2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AH1010</td>
+<td>2235</td>
+<td>7</td>
+<td>36498-8001-Codebook.pdf p. 121</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1064</td>
+<td>Smoke/smoked tobacco in a hookah because: Smoking hookah helps
+people quit smoking cigarettes</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1064</td>
+<td>717</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 913</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1080</td>
+<td>Smoke/smoked tobacco in a hookah as a way of cutting down on
+cigarette smoking</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1080</td>
+<td>725</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 915</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1081</td>
+<td>Smoke/smoked hookah as an alternative to quitting tobacco
+altogether</td>
+<td>1, 2, 3</td>
+<td>R03_AH1081</td>
+<td>2422</td>
+<td>2</td>
+<td>36498-3001-Codebook.pdf p. 787</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1082</td>
+<td>Smoke/smoked tobacco in a hookah as a way to quit smoking
+cigarettes</td>
+<td>5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1082</td>
+<td>723</td>
+<td>1</td>
+<td>36498-8001-Codebook.pdf p. 915</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1132</td>
+<td>Reason no answer for completely quit smoking hookah</td>
+<td>2</td>
+<td>R02_AH1132</td>
+<td>199</td>
+<td>0</td>
+<td>36498-2001-Codebook.pdf p. 135</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1134</td>
+<td>Completely quit smoking hookah</td>
+<td>2</td>
+<td>R02_AH1134</td>
+<td>26</td>
+<td>0</td>
+<td>36498-2001-Codebook.pdf p. 135</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AN0225E_08</td>
+<td>Used a different product to help quit using electronic nicotine
+products during last quit attempt in past 12 months: Hookah</td>
+<td>1, 2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AN0225E_08</td>
+<td>2498</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 1311</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AN0225_08</td>
+<td>Used a different product to help quit smoking/using tobacco or
+nicotine product(s) during last quit attempt in past 12 months:
+Hookah</td>
+<td>1, 2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AN0225_08</td>
+<td>4087</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 1403</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AR0255</td>
+<td>To what extent do health warnings on packages of hookah tobacco make
+you more likely to quit/not start using</td>
+<td>5, 5.5, 6</td>
+<td>R06_AR0255</td>
+<td>935</td>
+<td>1</td>
+<td>36498-6001-Codebook.pdf p. 1260</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_DAYSQUIT_HOOK</td>
+<td>DERIVED - Wave 8 Adult Number of Days Since Last Smoked a Hookah
+(Non-Current Smokers)</td>
+<td>1, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_DAYSQUIT_HOOK</td>
+<td>1371</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2309</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_FMR_ESTD_HOOK</td>
+<td>DERIVED - Wave 8 Adult Former Established Hookah Smoker</td>
+<td>1, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_FMR_ESTD_HOOK</td>
+<td>26279</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2307</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_FMR_ESTD_HOOK_REV</td>
+<td>DERIVED - Wave 3 Adult Former Established Hookah Smoker - Revised
+Version</td>
+<td>2, 3</td>
+<td>R03R_A_FMR_ESTD_HOOK_REV</td>
+<td>26091</td>
+<td>0</td>
+<td>36498-3001-Codebook.pdf p. 1746</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_FMR_ESTD_P12M_HOOK</td>
+<td>DERIVED - Wave 1 Adult Former Established Past 12 Months Hookah
+User</td>
+<td>1</td>
+<td>R01R_A_FMR_ESTD_P12M_HOOK</td>
+<td>32269</td>
+<td>0</td>
+<td>36498-1001-Codebook.pdf p. 1163</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_FMR_EXPR_HOOK</td>
+<td>DERIVED - Wave 8 Adult Former Experimental Hookah Smoker</td>
+<td>1, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_FMR_EXPR_HOOK</td>
+<td>26277</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2307</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1064</td>
+<td>Smoke tobacco in a hookah because: It helps people to quit smoking
+cigarettes</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1064</td>
+<td>3</td>
+<td>1</td>
+<td>36498-8002-Codebook.pdf p. 601</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YN0129_07</td>
+<td>In past 12 months, tried to completely stop using: Shisha or hookah
+tobacco</td>
+<td>5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YN0129_07</td>
+<td>8</td>
+<td>2</td>
+<td>36498-8002-Codebook.pdf p. 841</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YR0255</td>
+<td>Extent to which the health warnings on packages of shisha or hookah
+tobacco make you never want to smoke again</td>
+<td>5, 5.5, 6</td>
+<td>R06_YR0255</td>
+<td>14</td>
+<td>0</td>
+<td>36498-6002-Codebook.pdf p. 800</td>
+</tr>
+</tbody>
+</table>
+<h3
+id="product_switching-switching-between-products-considering-other-products-using-several-products-dual-or-poly-use">product_switching
+(switching between products, considering other products, using several
+products (dual or poly use))</h3>
+<table>
+<thead>
+<tr>
+<th>survey</th>
+<th>stem</th>
+<th>label</th>
+<th>waves</th>
+<th>latest variable</th>
+<th>valid N</th>
+<th>ASK changes</th>
+<th>codebook</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>adult</td>
+<td>AH1064</td>
+<td>Smoke/smoked tobacco in a hookah because: Smoking hookah helps
+people quit smoking cigarettes</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1064</td>
+<td>717</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 913</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1077</td>
+<td>Smoke/smoked tobacco in a hookah because: Smoking hookah satisfies/
+satisfied my cravings for cigarettes</td>
+<td>5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1077</td>
+<td>719</td>
+<td>1</td>
+<td>36498-8001-Codebook.pdf p. 914</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1080</td>
+<td>Smoke/smoked tobacco in a hookah as a way of cutting down on
+cigarette smoking</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1080</td>
+<td>725</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 915</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1081</td>
+<td>Smoke/smoked hookah as an alternative to quitting tobacco
+altogether</td>
+<td>1, 2, 3</td>
+<td>R03_AH1081</td>
+<td>2422</td>
+<td>2</td>
+<td>36498-3001-Codebook.pdf p. 787</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1082</td>
+<td>Smoke/smoked tobacco in a hookah as a way to quit smoking
+cigarettes</td>
+<td>5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1082</td>
+<td>723</td>
+<td>1</td>
+<td>36498-8001-Codebook.pdf p. 915</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1085</td>
+<td>Smoke/smoked tobacco in a hookah because: Can/could smoke it in
+places where smoking cigarettes is/was not allowed</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1085</td>
+<td>1706</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 910</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AN0225E_08</td>
+<td>Used a different product to help quit using electronic nicotine
+products during last quit attempt in past 12 months: Hookah</td>
+<td>1, 2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AN0225E_08</td>
+<td>2498</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 1311</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AN0225_08</td>
+<td>Used a different product to help quit smoking/using tobacco or
+nicotine product(s) during last quit attempt in past 12 months:
+Hookah</td>
+<td>1, 2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08_AN0225_08</td>
+<td>4087</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 1403</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0306C_07</td>
+<td>Considered using pipes in addition to cigarettes</td>
+<td>1, 2</td>
+<td>R02_AX0306C_07</td>
+<td>9535</td>
+<td>1</td>
+<td>36498-2001-Codebook.pdf p. 950</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0306C_08</td>
+<td>Considered using hookahs in addition to cigarettes</td>
+<td>1, 2</td>
+<td>R02_AX0306C_08</td>
+<td>9535</td>
+<td>1</td>
+<td>36498-2001-Codebook.pdf p. 951</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0306D_07</td>
+<td>Considered using pipes in addition to dissolvable tobacco</td>
+<td>1, 2</td>
+<td>R02_AX0306D_07</td>
+<td>8</td>
+<td>1</td>
+<td>36498-2001-Codebook.pdf p. 1119</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0306D_08</td>
+<td>Considered using hookahs in addition to dissolvable tobacco</td>
+<td>1, 2</td>
+<td>R02_AX0306D_08</td>
+<td>8</td>
+<td>1</td>
+<td>36498-2001-Codebook.pdf p. 1120</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0306E_07</td>
+<td>Considered using pipes in addition to e-cigarettes</td>
+<td>1, 2</td>
+<td>R02_AX0306E_07</td>
+<td>1712</td>
+<td>1</td>
+<td>36498-2001-Codebook.pdf p. 969</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0306E_08</td>
+<td>Considered using hookahs in addition to e-cigarettes</td>
+<td>1, 2</td>
+<td>R02_AX0306E_08</td>
+<td>1712</td>
+<td>1</td>
+<td>36498-2001-Codebook.pdf p. 970</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0306F_07</td>
+<td>Considered using pipes in addition to filtered cigars</td>
+<td>1, 2</td>
+<td>R02_AX0306F_07</td>
+<td>458</td>
+<td>1</td>
+<td>36498-2001-Codebook.pdf p. 1025</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0306F_08</td>
+<td>Considered using hookahs in addition to filtered cigars</td>
+<td>1, 2</td>
+<td>R02_AX0306F_08</td>
+<td>458</td>
+<td>1</td>
+<td>36498-2001-Codebook.pdf p. 1026</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0306G_07</td>
+<td>Considered using pipes in addition to cigarillos</td>
+<td>1, 2</td>
+<td>R02_AX0306G_07</td>
+<td>753</td>
+<td>1</td>
+<td>36498-2001-Codebook.pdf p. 1006</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0306G_08</td>
+<td>Considered using hookahs in addition to cigarillos</td>
+<td>1, 2</td>
+<td>R02_AX0306G_08</td>
+<td>753</td>
+<td>1</td>
+<td>36498-2001-Codebook.pdf p. 1007</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0306H_01</td>
+<td>Have not considered using any products in addition to hookahs</td>
+<td>1, 2</td>
+<td>R02_AX0306H_01</td>
+<td>767</td>
+<td>1</td>
+<td>36498-2001-Codebook.pdf p. 1058</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0306H_02</td>
+<td>Considered using cigarettes in addition to hookahs</td>
+<td>1, 2</td>
+<td>R02_AX0306H_02</td>
+<td>767</td>
+<td>1</td>
+<td>36498-2001-Codebook.pdf p. 1059</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0306H_03</td>
+<td>Considered using e-cigarettes in addition to hookahs</td>
+<td>1, 2</td>
+<td>R02_AX0306H_03</td>
+<td>767</td>
+<td>1</td>
+<td>36498-2001-Codebook.pdf p. 1060</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0306H_04</td>
+<td>Considered using traditional cigars in addition to hookahs</td>
+<td>1, 2</td>
+<td>R02_AX0306H_04</td>
+<td>767</td>
+<td>1</td>
+<td>36498-2001-Codebook.pdf p. 1061</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0306H_05</td>
+<td>Considered using cigarillos in addition to hookahs</td>
+<td>1, 2</td>
+<td>R02_AX0306H_05</td>
+<td>765</td>
+<td>1</td>
+<td>36498-2001-Codebook.pdf p. 1062</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0306H_06</td>
+<td>Considered using filtered cigars in addition to hookahs</td>
+<td>1, 2</td>
+<td>R02_AX0306H_06</td>
+<td>767</td>
+<td>1</td>
+<td>36498-2001-Codebook.pdf p. 1062</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0306H_07</td>
+<td>Considered using pipes in addition to hookahs</td>
+<td>2</td>
+<td>R02_AX0306H_07</td>
+<td>767</td>
+<td>0</td>
+<td>36498-2001-Codebook.pdf p. 1063</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0306H_08</td>
+<td>Considered using snus pouches in addition to hookahs</td>
+<td>1</td>
+<td>R01_AX0306H_08</td>
+<td>937</td>
+<td>0</td>
+<td>36498-1001-Codebook.pdf p. 590</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0306H_09</td>
+<td>Considered using snus pouches in addition to hookahs</td>
+<td>1, 2</td>
+<td>R02_AX0306H_09</td>
+<td>767</td>
+<td>1</td>
+<td>36498-2001-Codebook.pdf p. 1064</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0306H_10</td>
+<td>Considered using dissolvable tobacco in addition to hookahs</td>
+<td>1, 2</td>
+<td>R02_AX0306H_10</td>
+<td>767</td>
+<td>1</td>
+<td>36498-2001-Codebook.pdf p. 1065</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0306H_11</td>
+<td>Considered using smokeless tobacco in addition to hookahs</td>
+<td>2</td>
+<td>R02_AX0306H_11</td>
+<td>767</td>
+<td>0</td>
+<td>36498-2001-Codebook.pdf p. 1066</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0306P_07</td>
+<td>Considered using hookahs in addition to pipes</td>
+<td>1</td>
+<td>R01_AX0306P_07</td>
+<td>258</td>
+<td>0</td>
+<td>36498-1001-Codebook.pdf p. 574</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0306P_08</td>
+<td>Considered using hookahs in addition to pipes</td>
+<td>1, 2</td>
+<td>R02_AX0306P_08</td>
+<td>209</td>
+<td>1</td>
+<td>36498-2001-Codebook.pdf p. 1045</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0306S_07</td>
+<td>Considered using pipes in addition to smokeless tobacco</td>
+<td>1, 2</td>
+<td>R02_AX0306S_07</td>
+<td>1238</td>
+<td>1</td>
+<td>36498-2001-Codebook.pdf p. 1101</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0306S_08</td>
+<td>Considered using hookahs in addition to smokeless tobacco</td>
+<td>1, 2</td>
+<td>R02_AX0306S_08</td>
+<td>1238</td>
+<td>1</td>
+<td>36498-2001-Codebook.pdf p. 1102</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0306T_07</td>
+<td>Considered using pipes in addition to traditional cigars</td>
+<td>1, 2</td>
+<td>R02_AX0306T_07</td>
+<td>567</td>
+<td>1</td>
+<td>36498-2001-Codebook.pdf p. 988</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0306T_08</td>
+<td>Considered using hookahs in addition to traditional cigars</td>
+<td>1, 2</td>
+<td>R02_AX0306T_08</td>
+<td>567</td>
+<td>1</td>
+<td>36498-2001-Codebook.pdf p. 989</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0306U_07</td>
+<td>Considered using pipes in addition to snus pouches</td>
+<td>1, 2</td>
+<td>R02_AX0306U_07</td>
+<td>188</td>
+<td>1</td>
+<td>36498-2001-Codebook.pdf p. 1082</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0306U_08</td>
+<td>Considered using hookahs in addition to snus pouches</td>
+<td>2</td>
+<td>R02_AX0306U_08</td>
+<td>188</td>
+<td>0</td>
+<td>36498-2001-Codebook.pdf p. 1083</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0306_08</td>
+<td>Considered using product in addition to currently used product(s):
+Hookahs Have you considered using any of the following products in
+addition to [USEPROD(1-11)]? Choose all that apply.</td>
+<td>3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AX0306_08</td>
+<td>11073</td>
+<td>1</td>
+<td>36498-8001-Codebook.pdf p. 1145</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0307C_07</td>
+<td>Considered switching from cigarettes to pipes</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AX0307C_07</td>
+<td>5914</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 1155</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0307C_08</td>
+<td>Considered switching from cigarettes to hookahs</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AX0307C_08</td>
+<td>5914</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 1156</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0307D_07</td>
+<td>Considered switching from dissolvable tobacco to pipes</td>
+<td>1, 2</td>
+<td>R02_AX0307D_07</td>
+<td>8</td>
+<td>1</td>
+<td>36498-2001-Codebook.pdf p. 1110</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0307D_08</td>
+<td>Considered switching from dissolvable tobacco to hookahs</td>
+<td>1, 2</td>
+<td>R02_AX0307D_08</td>
+<td>8</td>
+<td>1</td>
+<td>36498-2001-Codebook.pdf p. 1111</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0307E_07</td>
+<td>Considered switching from electronic nicotine products to pipes</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AX0307E_07</td>
+<td>5462</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 1165</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0307E_08</td>
+<td>Considered switching from electronic nicotine products to
+hookahs</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AX0307E_08</td>
+<td>5462</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 1166</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0307F_07</td>
+<td>Considered switching from filtered cigars to pipes</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AX0307F_07</td>
+<td>545</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 1205</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0307F_08</td>
+<td>Considered switching from filtered cigars to hookahs</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AX0307F_08</td>
+<td>545</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 1206</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0307G_07</td>
+<td>Considered switching from cigarillos to pipes</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AX0307G_07</td>
+<td>1206</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 1195</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0307G_08</td>
+<td>Considered switching from cigarillos to hookahs</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AX0307G_08</td>
+<td>1206</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 1196</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0307H_01</td>
+<td>Have not considered switching from hookahs to another product</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AX0307H_01</td>
+<td>785</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 1230</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0307H_02</td>
+<td>Considered switching from hookahs to cigarettes</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AX0307H_02</td>
+<td>785</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 1221</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0307H_03</td>
+<td>Considered switching from hookahs to e-cigarettes or other
+electronic nicotine products</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AX0307H_03</td>
+<td>785</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 1222</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0307H_04</td>
+<td>Considered switching from hookahs to traditional cigars</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AX0307H_04</td>
+<td>785</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 1224</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0307H_05</td>
+<td>Considered switching from hookahs to cigarillos</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AX0307H_05</td>
+<td>785</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 1224</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0307H_06</td>
+<td>Considered switching from hookahs to filtered cigars</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AX0307H_06</td>
+<td>785</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 1225</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0307H_07</td>
+<td>Considered switching from hookahs to pipes</td>
+<td>2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AX0307H_07</td>
+<td>785</td>
+<td>2</td>
+<td>36498-8001-Codebook.pdf p. 1226</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0307H_08</td>
+<td>Considered switching from hookahs to snus pouches</td>
+<td>1</td>
+<td>R01_AX0307H_08</td>
+<td>933</td>
+<td>0</td>
+<td>36498-1001-Codebook.pdf p. 582</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0307H_09</td>
+<td>Considered switching from hookahs to snus</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AX0307H_09</td>
+<td>785</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 1227</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0307H_10</td>
+<td>Considered switching from hookahs to smokeless tobacco</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AX0307H_10</td>
+<td>785</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 1228</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0307H_11</td>
+<td>Considered switching from hookahs to IQOS</td>
+<td>2, 6, 7, 7.5, 8</td>
+<td>R08_AX0307H_11</td>
+<td>785</td>
+<td>1</td>
+<td>36498-8001-Codebook.pdf p. 1223</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0307H_12</td>
+<td>Considered switching from hookahs to nicotine pouches</td>
+<td>7, 7.5, 8</td>
+<td>R08_AX0307H_12</td>
+<td>785</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 1229</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0307H_13</td>
+<td>Considered switching from hookahs to oral nicotine products</td>
+<td>7, 7.5, 8</td>
+<td>R08_AX0307H_13</td>
+<td>785</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 1229</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0307N_08</td>
+<td>Considered switching from nicotine pouches to hookahs</td>
+<td>8</td>
+<td>R08_AX0307N_08</td>
+<td>1104</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 1257</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0307P_07</td>
+<td>Considered switching from pipes to hookahs</td>
+<td>1</td>
+<td>R01_AX0307P_07</td>
+<td>257</td>
+<td>0</td>
+<td>36498-1001-Codebook.pdf p. 566</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0307P_08</td>
+<td>Considered switching from pipes to hookahs</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AX0307P_08</td>
+<td>281</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 1216</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0307Q_08</td>
+<td>Considered switching from IQOS to hookahs</td>
+<td>7, 7.5, 8</td>
+<td>R08_AX0307Q_08</td>
+<td>56</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 1176</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0307S_07</td>
+<td>Considered switching from smokeless tobacco to pipes</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AX0307S_07</td>
+<td>646</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 1246</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0307S_08</td>
+<td>Considered switching from smokeless tobacco to hookahs</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AX0307S_08</td>
+<td>646</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 1247</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0307T_07</td>
+<td>Considered switching from traditional cigars to pipes</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AX0307T_07</td>
+<td>1472</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 1185</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0307T_08</td>
+<td>Considered switching from traditional cigars to hookahs</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AX0307T_08</td>
+<td>1472</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 1186</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0307U_07</td>
+<td>Considered switching from snus to pipes</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AX0307U_07</td>
+<td>262</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 1236</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0307U_08</td>
+<td>Considered switching from snus to hookahs</td>
+<td>2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AX0307U_08</td>
+<td>262</td>
+<td>2</td>
+<td>36498-8001-Codebook.pdf p. 1237</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1064</td>
+<td>Smoke tobacco in a hookah because: It helps people to quit smoking
+cigarettes</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1064</td>
+<td>3</td>
+<td>1</td>
+<td>36498-8002-Codebook.pdf p. 601</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1077</td>
+<td>Smoke tobacco in a hookah because: Smoking hookah satisfies my
+cravings for cigarettes</td>
+<td>5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1077</td>
+<td>5</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 603</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1085</td>
+<td>Smoke tobacco in a hookah because: It can be smoked at times when or
+in places where smoking cigarettes is not allowed</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1085</td>
+<td>10</td>
+<td>1</td>
+<td>36498-8002-Codebook.pdf p. 599</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0300</td>
+<td>Agree/disagree: Considered switching completely from using [other
+tobacco products used in past 30 days] to smoking cigarettes</td>
+<td>3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YX0300</td>
+<td>219</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 967</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0300HC</td>
+<td>Considered switching completely from using hookahs to smoking
+cigarettes</td>
+<td>1, 2</td>
+<td>R02_YX0300HC</td>
+<td>99</td>
+<td>1</td>
+<td>36498-2002-Codebook.pdf p. 629</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0301</td>
+<td>Agree/disagree: Considered switching completely from using [other
+tobacco products used in past 30 days] to using e-cigarettes or other
+electronic nicotine products</td>
+<td>3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YX0301</td>
+<td>138</td>
+<td>2</td>
+<td>36498-8002-Codebook.pdf p. 967</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0307B_07</td>
+<td>Considered switching from bidis to pipes</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5</td>
+<td>X07_YX0307B_07</td>
+<td>3</td>
+<td>2</td>
+<td>37786-4002-Codebook.pdf p. 1050</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0307B_08</td>
+<td>Considered switching from bidis to hookahs</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5</td>
+<td>X07_YX0307B_08</td>
+<td>3</td>
+<td>2</td>
+<td>37786-4002-Codebook.pdf p. 1051</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0307C_08</td>
+<td>Considered switching from cigarettes to hookahs</td>
+<td>2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YX0307C_08</td>
+<td>93</td>
+<td>1</td>
+<td>36498-8002-Codebook.pdf p. 974</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0307D_07</td>
+<td>Considered switching from dissolvable tobacco to pipes</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6</td>
+<td>R06_YX0307D_07</td>
+<td>2</td>
+<td>2</td>
+<td>36498-6002-Codebook.pdf p. 987</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0307D_08</td>
+<td>Considered switching from dissolvable tobacco to hookahs</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6</td>
+<td>R06_YX0307D_08</td>
+<td>2</td>
+<td>2</td>
+<td>36498-6002-Codebook.pdf p. 988</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0307E_07</td>
+<td>Considered switching from electronic nicotine products to pipes</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YX0307E_07</td>
+<td>412</td>
+<td>2</td>
+<td>36498-8002-Codebook.pdf p. 983</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0307E_08</td>
+<td>Considered switching from electronic nicotine products to
+hookahs</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YX0307E_08</td>
+<td>412</td>
+<td>2</td>
+<td>36498-8002-Codebook.pdf p. 984</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0307F_07</td>
+<td>Considered switching from filtered cigars to pipes</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YX0307F_07</td>
+<td>2</td>
+<td>2</td>
+<td>36498-8002-Codebook.pdf p. 1026</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0307F_08</td>
+<td>Considered switching from filtered cigars to hookahs</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YX0307F_08</td>
+<td>2</td>
+<td>2</td>
+<td>36498-8002-Codebook.pdf p. 1027</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0307G_07</td>
+<td>Considered switching from cigarillos to pipes</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YX0307G_07</td>
+<td>16</td>
+<td>2</td>
+<td>36498-8002-Codebook.pdf p. 1015</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0307G_08</td>
+<td>Considered switching from cigarillos to hookahs</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YX0307G_08</td>
+<td>16</td>
+<td>2</td>
+<td>36498-8002-Codebook.pdf p. 1016</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0307H_01</td>
+<td>Have not considered switching from hookahs to another product</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YX0307H_01</td>
+<td>8</td>
+<td>2</td>
+<td>36498-8002-Codebook.pdf p. 1053</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0307H_02</td>
+<td>Considered switching from hookahs to cigarettes</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YX0307H_02</td>
+<td>8</td>
+<td>2</td>
+<td>36498-8002-Codebook.pdf p. 1043</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0307H_03</td>
+<td>Considered switching from hookahs to e-cigarettes or other
+electronic nicotine products</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YX0307H_03</td>
+<td>8</td>
+<td>2</td>
+<td>36498-8002-Codebook.pdf p. 1044</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0307H_04</td>
+<td>Considered switching from hookahs to traditional cigars</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YX0307H_04</td>
+<td>8</td>
+<td>2</td>
+<td>36498-8002-Codebook.pdf p. 1046</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0307H_05</td>
+<td>Considered switching from hookahs to cigarillos</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YX0307H_05</td>
+<td>8</td>
+<td>2</td>
+<td>36498-8002-Codebook.pdf p. 1047</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0307H_06</td>
+<td>Considered switching from hookahs to filtered cigars</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YX0307H_06</td>
+<td>8</td>
+<td>2</td>
+<td>36498-8002-Codebook.pdf p. 1047</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0307H_07</td>
+<td>Considered switching from hookahs to pipes</td>
+<td>2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YX0307H_07</td>
+<td>8</td>
+<td>1</td>
+<td>36498-8002-Codebook.pdf p. 1048</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0307H_08</td>
+<td>Considered switching from hookahs to snus</td>
+<td>1</td>
+<td>R01_YX0307H_08</td>
+<td>218</td>
+<td>0</td>
+<td>36498-1002-Codebook.pdf p. 526</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0307H_09</td>
+<td>Considered switching from hookahs to snus</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YX0307H_09</td>
+<td>8</td>
+<td>2</td>
+<td>36498-8002-Codebook.pdf p. 1049</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0307H_10</td>
+<td>Considered switching from hookahs to smokeless tobacco such as
+snuff, dip, spit, or chew</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YX0307H_10</td>
+<td>8</td>
+<td>2</td>
+<td>36498-8002-Codebook.pdf p. 1050</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0307H_11</td>
+<td>Considered switching from hookahs to dissolvable tobacco</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6</td>
+<td>R06_YX0307H_11</td>
+<td>4</td>
+<td>2</td>
+<td>36498-6002-Codebook.pdf p. 951</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0307H_12</td>
+<td>Considered switching from hookahs to bidis</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5</td>
+<td>X07_YX0307H_12</td>
+<td>2</td>
+<td>2</td>
+<td>37786-4002-Codebook.pdf p. 1013</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0307H_13</td>
+<td>Considered switching from hookahs to kreteks</td>
+<td>2, 3, 4, 4.5, 5, 5.5, 6</td>
+<td>R06_YX0307H_13</td>
+<td>4</td>
+<td>1</td>
+<td>36498-6002-Codebook.pdf p. 953</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0307H_14</td>
+<td>Considered switching from hookahs to IQOS</td>
+<td>6, 7, 7.5, 8</td>
+<td>R08_YX0307H_14</td>
+<td>8</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1045</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0307H_15</td>
+<td>Considered switching from hookahs to nicotine pouches</td>
+<td>7, 7.5, 8</td>
+<td>R08_YX0307H_15</td>
+<td>8</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1051</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0307H_16</td>
+<td>Considered switching from hookahs to oral nicotine products</td>
+<td>7, 7.5, 8</td>
+<td>R08_YX0307H_16</td>
+<td>8</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1052</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0307K_07</td>
+<td>Considered switching from kreteks to pipes</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6</td>
+<td>R06_YX0307K_07</td>
+<td>0</td>
+<td>2</td>
+<td>36498-6002-Codebook.pdf p. 1013</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0307K_08</td>
+<td>Considered switching from kreteks to hookahs</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6</td>
+<td>R06_YX0307K_08</td>
+<td>0</td>
+<td>2</td>
+<td>36498-6002-Codebook.pdf p. 1014</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0307N_08</td>
+<td>Considered switching from nicotine pouches to hookahs</td>
+<td>8</td>
+<td>R08_YX0307N_08</td>
+<td>55</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1081</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0307P_07</td>
+<td>Considered switching from pipes to hookahs</td>
+<td>1</td>
+<td>R01_YX0307P_07</td>
+<td>39</td>
+<td>0</td>
+<td>36498-1002-Codebook.pdf p. 517</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0307P_08</td>
+<td>Considered switching from pipes to hookahs</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YX0307P_08</td>
+<td>9</td>
+<td>2</td>
+<td>36498-8002-Codebook.pdf p. 1038</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0307Q_08</td>
+<td>Considered switching from IQOS to hookahs</td>
+<td>7, 7.5, 8</td>
+<td>R08_YX0307Q_08</td>
+<td>2</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 995</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0307S_07</td>
+<td>Considered switching from smokeless tobacco to pipes</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YX0307S_07</td>
+<td>11</td>
+<td>2</td>
+<td>36498-8002-Codebook.pdf p. 1070</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0307S_08</td>
+<td>Considered switching from smokeless tobacco to hookahs</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YX0307S_08</td>
+<td>11</td>
+<td>2</td>
+<td>36498-8002-Codebook.pdf p. 1071</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0307T_07</td>
+<td>Considered switching from traditional cigars to pipes</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YX0307T_07</td>
+<td>13</td>
+<td>2</td>
+<td>36498-8002-Codebook.pdf p. 1005</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0307T_08</td>
+<td>Considered switching from traditional cigars to hookahs</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YX0307T_08</td>
+<td>13</td>
+<td>2</td>
+<td>36498-8002-Codebook.pdf p. 1006</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0307U_07</td>
+<td>Considered switching from snus to pipes</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YX0307U_07</td>
+<td>15</td>
+<td>2</td>
+<td>36498-8002-Codebook.pdf p. 1059</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0307U_08</td>
+<td>Considered switching from snus to hookahs</td>
+<td>2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YX0307U_08</td>
+<td>15</td>
+<td>1</td>
+<td>36498-8002-Codebook.pdf p. 1060</td>
+</tr>
+</tbody>
+</table>
+<h3
+id="marketing-advertising-promotions-packaging-and-marketing-exposure">marketing
+(advertising, promotions, packaging and marketing exposure)</h3>
+<table>
+<thead>
+<tr>
+<th>survey</th>
+<th>stem</th>
+<th>label</th>
+<th>waves</th>
+<th>latest variable</th>
+<th>valid N</th>
+<th>ASK changes</th>
+<th>codebook</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>adult</td>
+<td>AH1061</td>
+<td>Smoke/smoked hookah because: People in the media or other public
+figures smoke/smoked it</td>
+<td>1, 2</td>
+<td>R02_AH1061</td>
+<td>3296</td>
+<td>1</td>
+<td>36498-2001-Codebook.pdf p. 728</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1072</td>
+<td>Smoke/smoked hookah because: The advertising for it appeals/appealed
+to me</td>
+<td>1, 2</td>
+<td>R02_AH1072</td>
+<td>3294</td>
+<td>1</td>
+<td>36498-2001-Codebook.pdf p. 733</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0244_08</td>
+<td>In past 30 days, noticed product being advertised: Shisha or hookah
+tobacco</td>
+<td>8</td>
+<td>R08_AX0244_08</td>
+<td>31183</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2051</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0245H_02</td>
+<td>In past 30 days, noticed shisha or hookah tobacco being advertised:
+At convenience stores, drug stores, supermarkets, gas stations,
+kiosks/storefronts, or shopping centers</td>
+<td>8</td>
+<td>R08_AX0245H_02</td>
+<td>213</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2139</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0245H_03</td>
+<td>In past 30 days, noticed shisha or hookah tobacco being advertised:
+On billboards</td>
+<td>8</td>
+<td>R08_AX0245H_03</td>
+<td>213</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2140</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0245H_04</td>
+<td>In past 30 days, noticed shisha or hookah tobacco being advertised:
+In newspapers or magazines</td>
+<td>8</td>
+<td>R08_AX0245H_04</td>
+<td>213</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2141</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0245H_05</td>
+<td>In past 30 days, noticed shisha or hookah tobacco being advertised:
+On radio</td>
+<td>8</td>
+<td>R08_AX0245H_05</td>
+<td>213</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2142</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0245H_06</td>
+<td>In past 30 days, noticed shisha or hookah tobacco being advertised:
+On television</td>
+<td>8</td>
+<td>R08_AX0245H_06</td>
+<td>213</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2143</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0245H_07</td>
+<td>In past 30 days, noticed shisha or hookah tobacco being advertised:
+At events like fairs, festivals, or sporting events</td>
+<td>8</td>
+<td>R08_AX0245H_07</td>
+<td>213</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2144</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0245H_08</td>
+<td>In past 30 days, noticed shisha or hookah tobacco being advertised:
+At nightclubs, bars, or music concerts</td>
+<td>8</td>
+<td>R08_AX0245H_08</td>
+<td>213</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2145</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0245H_09</td>
+<td>In past 30 days, noticed shisha or hookah tobacco being advertised:
+In email messages</td>
+<td>8</td>
+<td>R08_AX0245H_09</td>
+<td>213</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2146</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0245H_10</td>
+<td>In past 30 days, noticed shisha or hookah tobacco being advertised:
+On social media</td>
+<td>8</td>
+<td>R08_AX0245H_10</td>
+<td>213</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2147</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0245H_11</td>
+<td>In past 30 days, noticed shisha or hookah tobacco being advertised:
+On other websites online</td>
+<td>8</td>
+<td>R08_AX0245H_11</td>
+<td>213</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2148</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0245H_12</td>
+<td>In past 30 days, noticed shisha or hookah tobacco being advertised:
+Somewhere else</td>
+<td>8</td>
+<td>R08_AX0245H_12</td>
+<td>213</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2149</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0245H_13</td>
+<td>In past 30 days, noticed shisha or hookah tobacco being advertised:
+At smoke shops, vape shops, tobacco specialty stores, or tobacco outlet
+stores</td>
+<td>8</td>
+<td>R08_AX0245H_13</td>
+<td>213</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2138</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0378_07</td>
+<td>In past 30 days, product seen on social media: Shisha or hookah
+tobacco</td>
+<td>6</td>
+<td>R06_AX0378_07</td>
+<td>7814</td>
+<td>0</td>
+<td>36498-6001-Codebook.pdf p. 1705</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0427_07</td>
+<td>In past 2 weeks, saw any content posted on any social media related
+to: Shisha or hookah tobacco</td>
+<td>7, 7.5, 8</td>
+<td>R08_AX0427_07</td>
+<td>24732</td>
+<td>1</td>
+<td>36498-8001-Codebook.pdf p. 2025</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0708_04</td>
+<td>In the past 12 months, received discounts or coupons for: Shisha or
+hookah tobacco In the past 12 months, have you received discounts or
+coupons for any of the following products? Choose all that apply.</td>
+<td>3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AX0708_04</td>
+<td>31289</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2036</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1061</td>
+<td>Smoke hookah because: People in the media or other public figures
+smoke it</td>
+<td>1, 2</td>
+<td>R02_YH1061</td>
+<td>149</td>
+<td>1</td>
+<td>36498-2002-Codebook.pdf p. 479</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1072</td>
+<td>Smoke hookah because: The advertising appeals to me</td>
+<td>1, 2</td>
+<td>R02_YH1072</td>
+<td>153</td>
+<td>1</td>
+<td>36498-2002-Codebook.pdf p. 484</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0244_08</td>
+<td>In past 30 days, noticed product being advertised: Shisha or hookah
+tobacco</td>
+<td>8</td>
+<td>R08_YX0244_08</td>
+<td>7845</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1389</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0245H_02</td>
+<td>In past 30 days, noticed shisha or hookah tobacco being advertised:
+At convenience stores, drug stores, supermarkets, gas stations,
+kiosks/storefronts, or shopping centers</td>
+<td>8</td>
+<td>R08_YX0245H_02</td>
+<td>59</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1458</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0245H_03</td>
+<td>In past 30 days, noticed shisha or hookah tobacco being advertised:
+On billboards</td>
+<td>8</td>
+<td>R08_YX0245H_03</td>
+<td>59</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1459</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0245H_04</td>
+<td>In past 30 days, noticed shisha or hookah tobacco being advertised:
+In newspapers or magazines</td>
+<td>8</td>
+<td>R08_YX0245H_04</td>
+<td>59</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1460</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0245H_05</td>
+<td>In past 30 days, noticed shisha or hookah tobacco being advertised:
+On radio</td>
+<td>8</td>
+<td>R08_YX0245H_05</td>
+<td>59</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1461</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0245H_06</td>
+<td>In past 30 days, noticed shisha or hookah tobacco being advertised:
+On television</td>
+<td>8</td>
+<td>R08_YX0245H_06</td>
+<td>59</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1461</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0245H_07</td>
+<td>In past 30 days, noticed shisha or hookah tobacco being advertised:
+At events like fairs, festivals, or sporting events</td>
+<td>8</td>
+<td>R08_YX0245H_07</td>
+<td>59</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1462</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0245H_08</td>
+<td>In past 30 days, noticed shisha or hookah tobacco being advertised:
+At nightclubs, bars, or music concerts</td>
+<td>8</td>
+<td>R08_YX0245H_08</td>
+<td>59</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1463</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0245H_09</td>
+<td>In past 30 days, noticed shisha or hookah tobacco being advertised:
+In email messages</td>
+<td>8</td>
+<td>R08_YX0245H_09</td>
+<td>59</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1464</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0245H_10</td>
+<td>In past 30 days, noticed shisha or hookah tobacco being advertised:
+On social media</td>
+<td>8</td>
+<td>R08_YX0245H_10</td>
+<td>59</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1464</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0245H_11</td>
+<td>In past 30 days, noticed shisha or hookah tobacco being advertised:
+On other websites online</td>
+<td>8</td>
+<td>R08_YX0245H_11</td>
+<td>59</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1465</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0245H_12</td>
+<td>In past 30 days, noticed shisha or hookah tobacco being advertised:
+Somewhere else</td>
+<td>8</td>
+<td>R08_YX0245H_12</td>
+<td>59</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1466</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0245H_13</td>
+<td>In past 30 days, noticed shisha or hookah tobacco being advertised:
+At smoke shops, vape shops, tobacco specialty stores, or tobacco outlet
+stores</td>
+<td>8</td>
+<td>R08_YX0245H_13</td>
+<td>59</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1458</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0378_07</td>
+<td>In past 30 days, product seen on social media: Shisha or hookah
+tobacco</td>
+<td>6</td>
+<td>R06_YX0378_07</td>
+<td>3007</td>
+<td>0</td>
+<td>36498-6002-Codebook.pdf p. 1086</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0427_07</td>
+<td>In past 2 weeks, saw any content posted on any social media related
+to: Shisha or hookah tobacco</td>
+<td>7, 7.5, 8</td>
+<td>R08_YX0427_07</td>
+<td>6560</td>
+<td>1</td>
+<td>36498-8002-Codebook.pdf p. 1361</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0481</td>
+<td>In past 30 days, obtained a free sample of a tobacco product</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YX0481</td>
+<td>7949</td>
+<td>1</td>
+<td>36498-8002-Codebook.pdf p. 1384</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0708_04</td>
+<td>In past 12 months received discounts or coupons for: Shisha or
+hookah tobacco</td>
+<td>3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YX0708_04</td>
+<td>7886</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1377</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0708_08</td>
+<td>In past 12 months received discounts or coupons for: Some other type
+of tobacco or nicotine product</td>
+<td>3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YX0708_08</td>
+<td>7886</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1381</td>
+</tr>
+</tbody>
+</table>
+<h3
+id="health_communication-warning-labels-health-messages-campaigns">health_communication
+(warning labels, health messages, campaigns)</h3>
+<table>
+<thead>
+<tr>
+<th>survey</th>
+<th>stem</th>
+<th>label</th>
+<th>waves</th>
+<th>latest variable</th>
+<th>valid N</th>
+<th>ASK changes</th>
+<th>codebook</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>adult</td>
+<td>AR0135</td>
+<td>In past 30 days, how often noticed health warnings on packages of
+shisha or hookah tobacco</td>
+<td>1, 2, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AR0135</td>
+<td>31242</td>
+<td>2</td>
+<td>36498-8001-Codebook.pdf p. 1501</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AR0250</td>
+<td>In past 30 days, how often you read or looked closely at the health
+warnings on packages of shisha or hookah tobacco</td>
+<td>4, 5, 5.5, 6</td>
+<td>R06_AR0250</td>
+<td>289</td>
+<td>1</td>
+<td>36498-6001-Codebook.pdf p. 1256</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AR0251</td>
+<td>In past 30 days, how often have health warnings stopped you from
+smoking hookah</td>
+<td>5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AR0251</td>
+<td>266</td>
+<td>1</td>
+<td>36498-8001-Codebook.pdf p. 1501</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AR0252</td>
+<td>In past 30 days, have you tried to avoid looking at or thinking
+about health warnings on packages of hookah tobacco</td>
+<td>5, 5.5, 6</td>
+<td>R06_AR0252</td>
+<td>291</td>
+<td>1</td>
+<td>36498-6001-Codebook.pdf p. 1258</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AR0253</td>
+<td>How believable do you consider health warnings on packages of hookah
+tobacco</td>
+<td>5, 5.5, 6</td>
+<td>R06_AR0253</td>
+<td>291</td>
+<td>1</td>
+<td>36498-6001-Codebook.pdf p. 1258</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AR0254</td>
+<td>Extent to which health warnings on packages of shisha or hookah
+tobacco make you think about the health risks of smoking</td>
+<td>4, 5, 5.5, 6</td>
+<td>R06_AR0254</td>
+<td>289</td>
+<td>1</td>
+<td>36498-6001-Codebook.pdf p. 1259</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AR0255</td>
+<td>To what extent do health warnings on packages of hookah tobacco make
+you more likely to quit/not start using</td>
+<td>5, 5.5, 6</td>
+<td>R06_AR0255</td>
+<td>935</td>
+<td>1</td>
+<td>36498-6001-Codebook.pdf p. 1260</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AR0256</td>
+<td>To what extent do health warnings on packages of hookah tobacco make
+you less likely to start using</td>
+<td>5, 5.5, 6</td>
+<td>R06_AR0256</td>
+<td>1753</td>
+<td>0</td>
+<td>36498-6001-Codebook.pdf p. 1261</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YR0135</td>
+<td>In past 30 days, how often noticed health warnings on packages of
+shisha or hookah tobacco</td>
+<td>1, 2, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YR0135</td>
+<td>7766</td>
+<td>2</td>
+<td>36498-8002-Codebook.pdf p. 888</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YR0135_NB</td>
+<td>In past 30 days, how often noticed health warnings on packages of
+shisha or hookah tobacco</td>
+<td>3</td>
+<td>R03_YR0135_NB</td>
+<td>1</td>
+<td>0</td>
+<td>36498-3002-Codebook.pdf p. 654</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YR0250</td>
+<td>In past 30 days, how often you read or looked closely at the health
+warnings on packages of shisha or hookah tobacco</td>
+<td>4, 4.5, 5, 5.5, 6</td>
+<td>R06_YR0250</td>
+<td>14</td>
+<td>1</td>
+<td>36498-6002-Codebook.pdf p. 796</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YR0251</td>
+<td>In past 30 days, how often health warnings stopped you from smoking
+hookah when you were about to</td>
+<td>5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YR0251</td>
+<td>13</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 888</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YR0252</td>
+<td>In past 30 days, tried to avoid looking at or thinking about the
+health warnings on packages of shisha or hookah tobacco</td>
+<td>5, 5.5, 6</td>
+<td>R06_YR0252</td>
+<td>14</td>
+<td>0</td>
+<td>36498-6002-Codebook.pdf p. 798</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YR0253</td>
+<td>Believability of health warnings on packages of shisha or hookah
+tobacco</td>
+<td>5, 5.5, 6</td>
+<td>R06_YR0253</td>
+<td>14</td>
+<td>0</td>
+<td>36498-6002-Codebook.pdf p. 799</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YR0254</td>
+<td>Extent to which health warnings on packages of shisha or hookah
+tobacco make you think about the health risks of smoking</td>
+<td>4, 4.5, 5, 5.5, 6</td>
+<td>R06_YR0254</td>
+<td>14</td>
+<td>1</td>
+<td>36498-6002-Codebook.pdf p. 799</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YR0255</td>
+<td>Extent to which the health warnings on packages of shisha or hookah
+tobacco make you never want to smoke again</td>
+<td>5, 5.5, 6</td>
+<td>R06_YR0255</td>
+<td>14</td>
+<td>0</td>
+<td>36498-6002-Codebook.pdf p. 800</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YR0256</td>
+<td>Extent to which the health warnings on packages of shisha or hookah
+tobacco made you less likely to start smoking hookah</td>
+<td>5, 5.5, 6</td>
+<td>R06_YR0256</td>
+<td>585</td>
+<td>0</td>
+<td>36498-6002-Codebook.pdf p. 801</td>
+</tr>
+</tbody>
+</table>
+<h3
+id="policy_rules-policies-rules-laws-homeworkplace-restrictions">policy_rules
+(policies, rules, laws, home/workplace restrictions)</h3>
+<table>
+<thead>
+<tr>
+<th>survey</th>
+<th>stem</th>
+<th>label</th>
+<th>waves</th>
+<th>latest variable</th>
+<th>valid N</th>
+<th>ASK changes</th>
+<th>codebook</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>adult</td>
+<td>AH1085</td>
+<td>Smoke/smoked tobacco in a hookah because: Can/could smoke it in
+places where smoking cigarettes is/was not allowed</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1085</td>
+<td>1706</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 910</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1123</td>
+<td>In past 30 days, someone refused to sell you shisha or hookah
+tobacco because of your age</td>
+<td>6, 7, 7.5, 8</td>
+<td>R08_AH1123</td>
+<td>62</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 883</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AR1045</td>
+<td>Statement that best describes rules about smoking a combustible
+tobacco product inside your home</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AR1045</td>
+<td>31277</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 1587</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0516</td>
+<td>How easy you think it is for people your age to buy other tobacco
+products in a store</td>
+<td>8</td>
+<td>R08_AX0516</td>
+<td>4457</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 1655</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0517</td>
+<td>How easy you think it is for people your age to buy other tobacco
+products online</td>
+<td>8</td>
+<td>R08_AX0517</td>
+<td>4415</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 1656</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1085</td>
+<td>Smoke tobacco in a hookah because: It can be smoked at times when or
+in places where smoking cigarettes is not allowed</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1085</td>
+<td>10</td>
+<td>1</td>
+<td>36498-8002-Codebook.pdf p. 599</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1123</td>
+<td>In the past 30 days, someone refused to sell you shisha or hookah
+tobacco because of your age</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1123</td>
+<td>10</td>
+<td>2</td>
+<td>36498-8002-Codebook.pdf p. 581</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH9011_01</td>
+<td>Usually smoke hookah: In your home</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH9011_01</td>
+<td>9</td>
+<td>1</td>
+<td>36498-8002-Codebook.pdf p. 567</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YR1045</td>
+<td>Statement that best describes the rules about using combustible
+tobacco products inside your home</td>
+<td>1, 2, 3</td>
+<td>R03_YR1045</td>
+<td>11632</td>
+<td>1</td>
+<td>36498-3002-Codebook.pdf p. 896</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0516</td>
+<td>How easy you think it is for people your age to buy other tobacco
+products in a store</td>
+<td>8</td>
+<td>R08_YX0516</td>
+<td>7552</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1192</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0517</td>
+<td>How easy you think it is for people your age to buy other tobacco
+products online</td>
+<td>8</td>
+<td>R08_YX0517</td>
+<td>7541</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1193</td>
+</tr>
+<tr>
+<td>parent</td>
+<td>PR1045</td>
+<td>Rules about using tobacco products that are burned inside home These
+next few questions ask about the rules of using tobacco inside your
+home. Please think about everyone who might be in your home including
+children, adults, visitors, guests, or workers.</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_PR1045</td>
+<td>7841</td>
+<td>3</td>
+<td>36498-8002-Codebook.pdf p. 16</td>
+</tr>
+</tbody>
+</table>
+<h3
+id="social_environment-household-peers-family-use-social-norms">social_environment
+(household, peers, family use, social norms)</h3>
+<table>
+<thead>
+<tr>
+<th>survey</th>
+<th>stem</th>
+<th>label</th>
+<th>waves</th>
+<th>latest variable</th>
+<th>valid N</th>
+<th>ASK changes</th>
+<th>codebook</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>adult</td>
+<td>AH1061</td>
+<td>Smoke/smoked hookah because: People in the media or other public
+figures smoke/smoked it</td>
+<td>1, 2</td>
+<td>R02_AH1061</td>
+<td>3296</td>
+<td>1</td>
+<td>36498-2001-Codebook.pdf p. 728</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1068</td>
+<td>Smoke/smoked hookah because: People who are important to me
+smoke/smoked it</td>
+<td>1, 2</td>
+<td>R02_AH1068</td>
+<td>3291</td>
+<td>1</td>
+<td>36498-2001-Codebook.pdf p. 732</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1069</td>
+<td>Smoke/smoked hookah because: Like/liked socializing while smoking
+it</td>
+<td>1, 2</td>
+<td>R02_AH1069</td>
+<td>3299</td>
+<td>1</td>
+<td>36498-2001-Codebook.pdf p. 732</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1073</td>
+<td>Smoke/smoked tobacco in a hookah because: Smoking hookah is part of
+my cultural tradition I [smoke/smoked] tobacco in a hookah
+because...</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1073</td>
+<td>1705</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 913</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1139</td>
+<td>Level of agreement: It is/was easier to talk and get along with
+other people when smoking hookah</td>
+<td>3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1139</td>
+<td>1719</td>
+<td>2</td>
+<td>36498-8001-Codebook.pdf p. 916</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1141</td>
+<td>Level of agreement: Smoke/smoked hookah much more when with other
+people</td>
+<td>3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1141</td>
+<td>1711</td>
+<td>2</td>
+<td>36498-8001-Codebook.pdf p. 917</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1143</td>
+<td>People who are important to you: Their views on smoking shisha or
+hookah tobacco</td>
+<td>3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1143</td>
+<td>10184</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 1622</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1205</td>
+<td>Would try tobacco in a hookah if a best friend offered</td>
+<td>2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1205</td>
+<td>9109</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 124</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH9011_01</td>
+<td>Place where usually smoke/smoked hookah: In your home</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH9011_01</td>
+<td>1693</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 857</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH9011_02</td>
+<td>Place where usually smoke/smoked hookah: In someone else's home</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH9011_02</td>
+<td>1693</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 858</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH9011_03</td>
+<td>Place where usually smoke/smoked hookah: In a hookah bar or
+café</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH9011_03</td>
+<td>1693</td>
+<td>5</td>
+<td>36498-8001-Codebook.pdf p. 858</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH9011_04</td>
+<td>Place where usually smoke/smoked hookah: In a dance club or
+lounge</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH9011_04</td>
+<td>1693</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 859</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH9012</td>
+<td>Usually share/shared the same hookah with others</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH9012</td>
+<td>1723</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 861</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH9013</td>
+<td>Number of people you usually shared hookah with</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH9013</td>
+<td>1428</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 862</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH9041</td>
+<td>Anyone else in home own a hookah</td>
+<td>2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH9041</td>
+<td>979</td>
+<td>2</td>
+<td>36498-8001-Codebook.pdf p. 1587</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AR0144</td>
+<td>Lived with a regular smoker who smoked inside your home during
+childhood</td>
+<td>1, 2, 3</td>
+<td>R03_AR0144</td>
+<td>28091</td>
+<td>1</td>
+<td>36498-3001-Codebook.pdf p. 1321</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AR0144_NB</td>
+<td>During childhood, lived with a regular smoker who smoked inside your
+home</td>
+<td>4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AR0144_NB</td>
+<td>1449</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 1584</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AR1045</td>
+<td>Statement that best describes rules about smoking a combustible
+tobacco product inside your home</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AR1045</td>
+<td>31277</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 1587</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0065</td>
+<td>How recently someone smoked around you while at work</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AX0065</td>
+<td>21520</td>
+<td>1</td>
+<td>36498-8001-Codebook.pdf p. 1583</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0066_06</td>
+<td>Anyone who lives with you now: Smokes hookah</td>
+<td>3</td>
+<td>R03_AX0066_06</td>
+<td>23977</td>
+<td>0</td>
+<td>36498-3001-Codebook.pdf p. 1327</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0707</td>
+<td>Close biological or blood relatives have used any tobacco or
+nicotine products</td>
+<td>3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AX0707</td>
+<td>31149</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 1890</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0741_07</td>
+<td>People who are important to you use the following products: Shisha
+or hookah tobacco</td>
+<td>3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AX0741_07</td>
+<td>31264</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 1631</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_AX0066</td>
+<td>DERIVED - Recoded anyone who lives with you now who uses tobacco (4
+levels)</td>
+<td>4, 5, 5.5</td>
+<td>X05R_A_AX0066</td>
+<td>3464</td>
+<td>0</td>
+<td>37786-2001-Codebook.pdf p. 1265</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_AX0066_V2</td>
+<td>DERIVED - Recoded anyone who lives with you now who uses tobacco (4
+levels)</td>
+<td>6</td>
+<td>R06R_A_AX0066_V2</td>
+<td>25959</td>
+<td>0</td>
+<td>36498-6001-Codebook.pdf p. 1334</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_AX0066_V3</td>
+<td>DERIVED - Recoded anyone who lives with you now who uses tobacco (4
+levels)</td>
+<td>7, 7.5, 8</td>
+<td>R08R_A_AX0066_V3</td>
+<td>26501</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 1585</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1061</td>
+<td>Smoke hookah because: People in the media or other public figures
+smoke it</td>
+<td>1, 2</td>
+<td>R02_YH1061</td>
+<td>149</td>
+<td>1</td>
+<td>36498-2002-Codebook.pdf p. 479</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1068</td>
+<td>Smoke hookah because: People who are important to me smoke them</td>
+<td>1, 2</td>
+<td>R02_YH1068</td>
+<td>153</td>
+<td>1</td>
+<td>36498-2002-Codebook.pdf p. 483</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1069</td>
+<td>Smoke tobacco in a hookah because: I like socializing while smoking
+it</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1069</td>
+<td>10</td>
+<td>1</td>
+<td>36498-8002-Codebook.pdf p. 602</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1073</td>
+<td>Smoke a hookah because: It is part of my cultural tradition</td>
+<td>1</td>
+<td>R01_YH1073</td>
+<td>226</td>
+<td>0</td>
+<td>36498-1002-Codebook.pdf p. 293</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1105</td>
+<td>Would smoke a hookah with tobacco if one of your best friends
+offered you one</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1105</td>
+<td>7163</td>
+<td>2</td>
+<td>36498-8002-Codebook.pdf p. 544</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1143</td>
+<td>People who are important to you: Their views on smoking shisha or
+hookah tobacco</td>
+<td>3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1143</td>
+<td>7706</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1152</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1191</td>
+<td>Any parent or guardian owns a hookah</td>
+<td>1</td>
+<td>R01_YH1191</td>
+<td>1005</td>
+<td>0</td>
+<td>36498-1002-Codebook.pdf p. 265</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH9011_01</td>
+<td>Usually smoke hookah: In your home</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH9011_01</td>
+<td>9</td>
+<td>1</td>
+<td>36498-8002-Codebook.pdf p. 567</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH9011_02</td>
+<td>Usually smoke hookah: In someone else's home</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH9011_02</td>
+<td>9</td>
+<td>1</td>
+<td>36498-8002-Codebook.pdf p. 568</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH9011_03</td>
+<td>Usually smoke hookah: In a hookah bar or café</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH9011_03</td>
+<td>9</td>
+<td>1</td>
+<td>36498-8002-Codebook.pdf p. 569</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH9011_04</td>
+<td>Usually smoke hookah: In a dance club or lounge</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH9011_04</td>
+<td>9</td>
+<td>1</td>
+<td>36498-8002-Codebook.pdf p. 569</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH9012</td>
+<td>Usually share the same hookah with others</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH9012</td>
+<td>10</td>
+<td>1</td>
+<td>36498-8002-Codebook.pdf p. 564</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH9013</td>
+<td>Number of people hookah is usually shared with</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH9013</td>
+<td>4</td>
+<td>2</td>
+<td>36498-8002-Codebook.pdf p. 565</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH9041</td>
+<td>Someone else in home owns a hookah</td>
+<td>2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH9041</td>
+<td>7202</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 563</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0741_07</td>
+<td>People who are important to you use: Shisha or hookah tobacco</td>
+<td>3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YX0741_07</td>
+<td>7837</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1160</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX9686</td>
+<td>How many of your best friends smoke hookah</td>
+<td>5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YX9686</td>
+<td>7888</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1167</td>
+</tr>
+<tr>
+<td>parent</td>
+<td>PN0003</td>
+<td>In past 30 days, parent respondent has used e-cigarettes, hookah or
+dissolvable tobacco even one or two times</td>
+<td>1, 2</td>
+<td>R02_PN0003</td>
+<td>9741</td>
+<td>1</td>
+<td>36498-2002-Codebook.pdf p. 55</td>
+</tr>
+<tr>
+<td>parent</td>
+<td>PX0225_01</td>
+<td>Youth's close biological relatives ever used any tobacco or nicotine
+products</td>
+<td>5, 5.5, 6, 7, 7.5</td>
+<td>X07_PX0225_01</td>
+<td>8769</td>
+<td>0</td>
+<td>37786-4002-Codebook.pdf p. 64</td>
+</tr>
+<tr>
+<td>parent</td>
+<td>PX0707</td>
+<td>Youth's close biological relatives have ever used tobacco or
+nicotine products</td>
+<td>3, 4, 4.5, 8</td>
+<td>R08_PX0707</td>
+<td>7827</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 69</td>
+</tr>
+<tr>
+<td>parent</td>
+<td>P_P30D_NEWPROD</td>
+<td>DERIVED - Wave 1 Parent e-cigarette, hookah, or dissolvable past 30
+day user</td>
+<td>1</td>
+<td>R01R_P_P30D_NEWPROD</td>
+<td>4901</td>
+<td>0</td>
+<td>36498-1002-Codebook.pdf p. 53</td>
+</tr>
+</tbody>
+</table>
+<h3
+id="health_conditions-physical-health-conditions-symptoms-biomarker-related-items">health_conditions
+(physical health conditions, symptoms, biomarker-related items)</h3>
+<table>
+<thead>
+<tr>
+<th>survey</th>
+<th>stem</th>
+<th>label</th>
+<th>waves</th>
+<th>latest variable</th>
+<th>valid N</th>
+<th>ASK changes</th>
+<th>codebook</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>adult</td>
+<td>AH9048</td>
+<td>How often experience/experienced unpleasant sensations when
+smoke/smoked tobacco in a hookah</td>
+<td>5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH9048</td>
+<td>1719</td>
+<td>1</td>
+<td>36498-8001-Codebook.pdf p. 860</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH9049</td>
+<td>Ever fainted, passed out, or become unconscious while smoking a
+hookah or after smoking a hookah</td>
+<td>6</td>
+<td>R06_AH9049</td>
+<td>1795</td>
+<td>0</td>
+<td>36498-6001-Codebook.pdf p. 727</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0140</td>
+<td>Number of times used tobacco products other than cigarettes on an
+average day during most recent pregnancy</td>
+<td>1, 2</td>
+<td>R02_AX0140</td>
+<td>57</td>
+<td>1</td>
+<td>36498-2001-Codebook.pdf p. 1568</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0305</td>
+<td>Used tobacco products other than cigarettes during most recent
+pregnancy</td>
+<td>1, 2</td>
+<td>R02_AX0305</td>
+<td>854</td>
+<td>1</td>
+<td>36498-2001-Codebook.pdf p. 1567</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0354</td>
+<td>During the 3 months before your pregnancy, how often smoked
+hookah</td>
+<td>3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AX0354</td>
+<td>175</td>
+<td>5</td>
+<td>36498-8001-Codebook.pdf p. 1859</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0355</td>
+<td>During the last 3 months of your pregnancy, how often smoked
+hookah</td>
+<td>3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AX0355</td>
+<td>177</td>
+<td>5</td>
+<td>36498-8001-Codebook.pdf p. 1860</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH9048</td>
+<td>How often you experience unpleasant sensations such as headache,
+dizziness, nausea or difficulty breathing when you smoke tobacco in a
+hookah</td>
+<td>5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH9048</td>
+<td>10</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 563</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH9049</td>
+<td>Ever fainted, passed out, or become unconscious while smoking a
+hookah or after smoking a hookah</td>
+<td>6</td>
+<td>R06_YH9049</td>
+<td>4</td>
+<td>0</td>
+<td>36498-6002-Codebook.pdf p. 537</td>
+</tr>
+</tbody>
+</table>
+<h3
+id="mental_health_substance-mental-health-substance-use-problems">mental_health_substance
+(mental health, substance-use problems)</h3>
+<table>
+<thead>
+<tr>
+<th>survey</th>
+<th>stem</th>
+<th>label</th>
+<th>waves</th>
+<th>latest variable</th>
+<th>valid N</th>
+<th>ASK changes</th>
+<th>codebook</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>youth</td>
+<td>YX0080_NB</td>
+<td>At the age you first started using marijuana, did you also smoke
+cigarettes or use any other tobacco or nicotine products</td>
+<td>2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YX0080_NB</td>
+<td>1</td>
+<td>3</td>
+<td>36498-8002-Codebook.pdf p. 1218</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0085_NB</td>
+<td>Ever used marijuana</td>
+<td>2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YX0085_NB</td>
+<td>944</td>
+<td>3</td>
+<td>36498-8002-Codebook.pdf p. 1216</td>
+</tr>
+</tbody>
+</table>
+<h3
+id="administrative-interview-administration-ids-weights-flags-derived-bookkeeping">administrative
+(interview administration, IDs, weights, flags, derived
+bookkeeping)</h3>
+<table>
+<thead>
+<tr>
+<th>survey</th>
+<th>stem</th>
+<th>label</th>
+<th>waves</th>
+<th>latest variable</th>
+<th>valid N</th>
+<th>ASK changes</th>
+<th>codebook</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>adult</td>
+<td>AH1132</td>
+<td>Reason no answer for completely quit smoking hookah</td>
+<td>2</td>
+<td>R02_AH1132</td>
+<td>199</td>
+<td>0</td>
+<td>36498-2001-Codebook.pdf p. 135</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1143</td>
+<td>People who are important to you: Their views on smoking shisha or
+hookah tobacco</td>
+<td>3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH1143</td>
+<td>10184</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 1622</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_CUR_EDSD_HOOK</td>
+<td>DERIVED - Wave 8 Adult Current Every Day/Some Day (Without
+Threshold) Hookah Smoker</td>
+<td>2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_CUR_EDSD_HOOK</td>
+<td>31448</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2303</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_CUR_EDSD_TOB</td>
+<td>DERIVED - Wave 8 Adult Current Every Day or Some Day Tobacco
+User</td>
+<td>5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_CUR_EDSD_TOB</td>
+<td>31211</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2354</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_CUR_ESTD_HOOK</td>
+<td>DERIVED - Wave 8 Adult Current Established Hookah Smoker</td>
+<td>1, 2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_CUR_ESTD_HOOK</td>
+<td>31451</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2302</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_CUR_ESTD_TOB</td>
+<td>DERIVED - Wave 8 Adult Current Established Tobacco User</td>
+<td>5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_CUR_ESTD_TOB</td>
+<td>31214</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2352</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_CUR_EXPR_HOOK</td>
+<td>DERIVED - Wave 8 Adult Current Experimental Hookah Smoker</td>
+<td>1, 2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_CUR_EXPR_HOOK</td>
+<td>31449</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2306</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_CUR_EXPR_TOB</td>
+<td>DERIVED - Wave 8 Adult Current Experimental Tobacco User</td>
+<td>5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_CUR_EXPR_TOB</td>
+<td>31126</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2356</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_DAYSBRAND_HOOK</td>
+<td>DERIVED - Wave 8 Adult Number of Days Smoking Regular Brand of
+Shisha or Hookah Tobacco</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08R_A_DAYSBRAND_HOOK</td>
+<td>134</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2308</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_DAYSQUIT_HOOK</td>
+<td>DERIVED - Wave 8 Adult Number of Days Since Last Smoked a Hookah
+(Non-Current Smokers)</td>
+<td>1, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_DAYSQUIT_HOOK</td>
+<td>1371</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2309</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_EDY_HOOK</td>
+<td>DERIVED - Wave 8 Adult Current Every Day Hookah Smoker</td>
+<td>1, 2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_EDY_HOOK</td>
+<td>31451</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2303</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_EDY_TOB</td>
+<td>DERIVED - Wave 8 Adult Current Every Day Tobacco User</td>
+<td>5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_EDY_TOB</td>
+<td>31195</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2352</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_EVR_HOOK</td>
+<td>DERIVED - Wave 8 Adult Ever Hookah Smoker</td>
+<td>2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_EVR_HOOK</td>
+<td>31361</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2301</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_EVR_THRSH_HOOK</td>
+<td>DERIVED - Wave 8 Adult Hookah Lifetime Threshold of Use -
+Intermediate Derived Variable</td>
+<td>1, 2, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_EVR_THRSH_HOOK</td>
+<td>26295</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2302</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_EVR_TOB</td>
+<td>DERIVED - Wave 8 Adult Ever Tobacco User</td>
+<td>1, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_EVR_TOB</td>
+<td>31093</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2350</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_FMR_ESTD_HOOK</td>
+<td>DERIVED - Wave 8 Adult Former Established Hookah Smoker</td>
+<td>1, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_FMR_ESTD_HOOK</td>
+<td>26279</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2307</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_FMR_ESTD_HOOK_REV</td>
+<td>DERIVED - Wave 3 Adult Former Established Hookah Smoker - Revised
+Version</td>
+<td>2, 3</td>
+<td>R03R_A_FMR_ESTD_HOOK_REV</td>
+<td>26091</td>
+<td>0</td>
+<td>36498-3001-Codebook.pdf p. 1746</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_FMR_ESTD_TOB</td>
+<td>DERIVED - Wave 8 Adult Former Established User of Any Tobacco
+Product</td>
+<td>5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_FMR_ESTD_TOB</td>
+<td>23098</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2357</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_FMR_EXPR_HOOK</td>
+<td>DERIVED - Wave 8 Adult Former Experimental Hookah Smoker</td>
+<td>1, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_FMR_EXPR_HOOK</td>
+<td>26277</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2307</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_FMR_EXPR_HOOK_REV</td>
+<td>DERIVED - Wave 3 Adult Former Experimental Hookah Smoker - Revised
+Version</td>
+<td>2, 3</td>
+<td>R03R_A_FMR_EXPR_HOOK_REV</td>
+<td>26091</td>
+<td>0</td>
+<td>36498-3001-Codebook.pdf p. 1747</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_NEW_HOOK</td>
+<td>DERIVED - Wave 8 Adult Never to Ever Hookah Smoker</td>
+<td>2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_NEW_HOOK</td>
+<td>28330</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2306</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_NEW_TOB</td>
+<td>DERIVED - Wave 8 Adult New User of Any Tobacco Product</td>
+<td>6, 7, 7.5, 8</td>
+<td>R08R_A_NEW_TOB</td>
+<td>27157</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2356</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_NUMDAYS_HOOK</td>
+<td>DERIVED - Wave 8 Adult Past 30 Day Hookah Smoking Frequency</td>
+<td>5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_NUMDAYS_HOOK</td>
+<td>157</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2309</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_P12M_HOOK</td>
+<td>DERIVED - Wave 8 Adult Past 12 Month Hookah Smokers</td>
+<td>5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_P12M_HOOK</td>
+<td>31446</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2305</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_P12M_TOB</td>
+<td>DERIVED - Wave 8 Adult Past 12 Month Tobacco User</td>
+<td>5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_P12M_TOB</td>
+<td>31236</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2355</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_P30D_HOOK</td>
+<td>DERIVED - Wave 8 Adult Past 30 Day Hookah Smoker</td>
+<td>1, 2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_P30D_HOOK</td>
+<td>31464</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2305</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_P30D_TOB</td>
+<td>DERIVED - Wave 8 Adult Past 30 Day Tobacco User</td>
+<td>5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_P30D_TOB</td>
+<td>31304</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2354</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_SDY_HOOK</td>
+<td>DERIVED - Wave 8 Adult Current Some Day Hookah Smoker</td>
+<td>1, 2, 3, 4, 5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_SDY_HOOK</td>
+<td>31451</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2304</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_SDY_TOB</td>
+<td>DERIVED - Wave 8 Adult Current Some Day Tobacco User</td>
+<td>5, 5.5, ATS, 6, 7, 7.5, 8</td>
+<td>R08R_A_SDY_TOB</td>
+<td>31136</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2353</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_THRSHLD_HOOK</td>
+<td>DERIVED - Wave 3 Adult Hookah Lifetime Threshold of Use-
+Intermediate Derived Variable</td>
+<td>3</td>
+<td>R03R_A_THRSHLD_HOOK</td>
+<td>26158</td>
+<td>0</td>
+<td>36498-3001-Codebook.pdf p. 1739</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH9003</td>
+<td>How often you usually smoke hookah tobacco in a hookah</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH9003</td>
+<td>30</td>
+<td>3</td>
+<td>36498-8002-Codebook.pdf p. 559</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0080_NB</td>
+<td>At the age you first started using marijuana, did you also smoke
+cigarettes or use any other tobacco or nicotine products</td>
+<td>2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YX0080_NB</td>
+<td>1</td>
+<td>3</td>
+<td>36498-8002-Codebook.pdf p. 1218</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0085_NB</td>
+<td>Ever used marijuana</td>
+<td>2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YX0085_NB</td>
+<td>944</td>
+<td>3</td>
+<td>36498-8002-Codebook.pdf p. 1216</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_CUR_COMBUST</td>
+<td>DERIVED - Wave 1 Youth Combustible Tobacco User</td>
+<td>1</td>
+<td>R01R_Y_CUR_COMBUST</td>
+<td>13129</td>
+<td>0</td>
+<td>36498-1002-Codebook.pdf p. 805</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_CUR_HOOK</td>
+<td>DERIVED - Wave 8 Youth Current Hookah Smoker</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08R_Y_CUR_HOOK</td>
+<td>7983</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1541</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_CUR_TOB</td>
+<td>DERIVED - Wave 8 Youth Current Tobacco User</td>
+<td>1, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08R_Y_CUR_TOB</td>
+<td>7805</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1561</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_EVR_HOOK</td>
+<td>DERIVED - Wave 8 Youth Ever Hookah Smoker</td>
+<td>1, 2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08R_Y_EVR_HOOK</td>
+<td>7945</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1541</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_EVR_THRSH_HOOK</td>
+<td>DERIVED - Wave 8 Youth Hookah Lifetime Threshold of Use -
+Intermediate Derived Variable</td>
+<td>2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08R_Y_EVR_THRSH_HOOK</td>
+<td>7945</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1543</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_EVR_TOB</td>
+<td>DERIVED - Wave 8 Youth Ever Tobacco User</td>
+<td>1, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08R_Y_EVR_TOB</td>
+<td>7700</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1561</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_NEW_HOOK</td>
+<td>DERIVED - Wave 8 Youth Never to Ever Hookah Smoker</td>
+<td>2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08R_Y_NEW_HOOK</td>
+<td>6643</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1543</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_NEW_TOB</td>
+<td>DERIVED - Wave 8 Youth New User of Any Tobacco Product</td>
+<td>6, 7, 7.5, 8</td>
+<td>R08R_Y_NEW_TOB</td>
+<td>6366</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1563</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_NUMDAYS_HOOK</td>
+<td>DERIVED - Wave 8 Youth Past 30 Day Hookah Smoking Frequency</td>
+<td>4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08R_Y_NUMDAYS_HOOK</td>
+<td>3</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1544</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_P12M_HOOK</td>
+<td>DERIVED - Wave 8 Youth Past 12 Month Hookah Smoker</td>
+<td>4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08R_Y_P12M_HOOK</td>
+<td>7983</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1542</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_P12M_TOB</td>
+<td>DERIVED - Wave 8 Youth Past 12 Month Tobacco User</td>
+<td>4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08R_Y_P12M_TOB</td>
+<td>7823</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 1562</td>
+</tr>
+<tr>
+<td>parent</td>
+<td>P_P30D_NEWPROD</td>
+<td>DERIVED - Wave 1 Parent e-cigarette, hookah, or dissolvable past 30
+day user</td>
+<td>1</td>
+<td>R01R_P_P30D_NEWPROD</td>
+<td>4901</td>
+<td>0</td>
+<td>36498-1002-Codebook.pdf p. 53</td>
+</tr>
+<tr>
+<td>ever/never reference</td>
+<td>EVR_HOOK</td>
+<td>MARKER - Ever Hookah User as of Wave 7.5</td>
+<td>3, 4, 4.5, 5, 5.5, 6, 7.5</td>
+<td>X07M_EVR_HOOK</td>
+<td>75355</td>
+<td>0</td>
+<td>37786-4503-Codebook.pdf p. 13</td>
+</tr>
+<tr>
+<td>ever/never reference</td>
+<td>EVR_THRSH_HOOK</td>
+<td>MARKER - Ever Hookah Lifetime Threshold of Use as of Wave 7.5</td>
+<td>3, 4, 4.5, 5, 5.5, 6, 7.5</td>
+<td>X07M_EVR_THRSH_HOOK</td>
+<td>70298</td>
+<td>0</td>
+<td>37786-4503-Codebook.pdf p. 13</td>
+</tr>
+</tbody>
+</table>
+<h3 id="other-none-of-the-above">other (none of the above)</h3>
+<table>
+<thead>
+<tr>
+<th>survey</th>
+<th>stem</th>
+<th>label</th>
+<th>waves</th>
+<th>latest variable</th>
+<th>valid N</th>
+<th>ASK changes</th>
+<th>codebook</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>adult</td>
+<td>AH1001</td>
+<td>Ever seen or heard of a hookah before this study</td>
+<td>1</td>
+<td>R01_AH1001</td>
+<td>32282</td>
+<td>0</td>
+<td>36498-1001-Codebook.pdf p. 42</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH1001_RS</td>
+<td>Ever seen or heard of a hookah before this study</td>
+<td>4, 7</td>
+<td>R07_AH1001_RS</td>
+<td>1799</td>
+<td>0</td>
+<td>36498-7001-Codebook.pdf p. 133</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH9011_01</td>
+<td>Place where usually smoke/smoked hookah: In your home</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH9011_01</td>
+<td>1693</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 857</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH9011_02</td>
+<td>Place where usually smoke/smoked hookah: In someone else's home</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH9011_02</td>
+<td>1693</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 858</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH9011_03</td>
+<td>Place where usually smoke/smoked hookah: In a hookah bar or
+café</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH9011_03</td>
+<td>1693</td>
+<td>5</td>
+<td>36498-8001-Codebook.pdf p. 858</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH9011_04</td>
+<td>Place where usually smoke/smoked hookah: In a dance club or
+lounge</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH9011_04</td>
+<td>1693</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 859</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AH9011_05</td>
+<td>Place where usually smoke/smoked hookah: Somewhere else</td>
+<td>4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AH9011_05</td>
+<td>1693</td>
+<td>1</td>
+<td>36498-8001-Codebook.pdf p. 860</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1001</td>
+<td>Ever seen or heard of a hookah before this study</td>
+<td>1</td>
+<td>R01_YH1001</td>
+<td>13631</td>
+<td>0</td>
+<td>36498-1002-Codebook.pdf p. 257</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1001_NB</td>
+<td>Ever seen or heard of a hookah before this study</td>
+<td>2, 3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YH1001_NB</td>
+<td>953</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 540</td>
+</tr>
+</tbody>
+</table>
+</body>
+</html>

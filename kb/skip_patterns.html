@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.10" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>PATH documentation: skip_patterns.md</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      white-space: pre-wrap;
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+<style>body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;max-width:60rem;margin:0 auto; padding:1rem 1.5rem 3rem;line-height:1.5;color:#1d2433}table{border-collapse:collapse;font-size:.88rem; display:block;overflow-x:auto}th,td{border:1px solid #d6dbe3;padding:3px 7px;text-align:left;vertical-align:top} th{background:#f1f4f8}code{background:#f1f4f8;padding:0 3px;border-radius:3px} pre{background:#f1f4f8;padding:8px;overflow-x:auto}.kbnav{font-size:.85rem;border-bottom:1px solid #d6dbe3; padding-bottom:6px;margin-bottom:1rem}.kbnav a{margin-right:1rem}</style>
+</head>
+<body>
+<div class="kbnav"><a href="../index.html">&larr; PATH documentation explorer</a><a href="README.html">Knowledge base contents</a><a href="skip_patterns.md">Markdown source</a></div>
+<h1 id="skip-patterns-and-their-changes">Skip patterns and their
+changes</h1>
+<p>How the item universes ('ASK:' text in the codebooks) were compared
+across waves, and how many changed. Per-item texts and changes are in
+products/<code>_skip_patterns.md.</p>
+<p>Source: ICPSR 36498 (PATH Study public-use files), version V25, and
+ICPSR 37786 (Special Collection public-use files: Waves 4.5, 5.5, 7.5,
+PATH-ATS), version V10; documentation-only bundles. Built on 2026-12-07;
+see README.md for provenance labels.</p>
+<h2 id="method">Method</h2>
+<ul>
+<li>An item is a survey (adult or youth/parent file) x stem. Its ASK
+text in each wave comes from the codebook; texts are compared after
+removing wave prefixes and normalizing case, spacing and a final period.
+Consecutive waves in which the item appears are compared, along Waves
+1-8. Each special collection is compared separately with the primary
+waves before and after it (4.5 with 4 and 5; 5.5 and ATS with 5 and 6;
+7.5 with 7 and 8); those changes are in their own table.</li>
+<li>Each distinct pair of texts was classified by a Claude model [model
+tag]: wording_only (same people asked), longitudinal_routing
+(panel-design wording only), narrowed, broadened, redefined (neither
+clearly narrower nor broader) or mixed (opposite directions), with a
+one-line description.</li>
+<li>A change between waves with no ASK text in one of them is not
+counted (the item has no universe in that wave).</li>
+<li>Where the codebook has no ASK text, the
+products/<code>_skip_patterns.md files give the routing from the
+annotated instrument. Changes between two waves where either lacks
+codebook ASK text compare the instrument texts of both waves and are
+classified the same way; they are counted separately below, not in the
+tables above.</li>
+</ul>
+<h2 id="changes-in-the-instrument-routing-by-type-model-tag">Changes in
+the instrument routing, by type [model tag]</h2>
+<table>
+<thead>
+<tr>
+<th>change_type</th>
+<th>adult</th>
+<th>youth</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>broadened</td>
+<td>2</td>
+<td>1</td>
+</tr>
+<tr>
+<td>mixed</td>
+<td>3</td>
+<td>0</td>
+</tr>
+<tr>
+<td>narrowed</td>
+<td>16</td>
+<td>9</td>
+</tr>
+<tr>
+<td>redefined</td>
+<td>20</td>
+<td>0</td>
+</tr>
+<tr>
+<td>wording_only</td>
+<td>1</td>
+<td>0</td>
+</tr>
+</tbody>
+</table>
+<h2
+id="skip-errors-and-data-errors-noted-in-the-annotated-instruments">Skip
+errors and data errors noted in the annotated instruments</h2>
+<p>Variables (not items) with a note, by wave and file. Per-item notes
+are in products/<code>_skip_patterns.md.</p>
+<table>
+<thead>
+<tr>
+<th>wave</th>
+<th>audience</th>
+<th>variables matched</th>
+<th>skip error</th>
+<th>data error</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>adult</td>
+<td>1398</td>
+<td>404</td>
+<td>261</td>
+</tr>
+<tr>
+<td>2</td>
+<td>adult</td>
+<td>1889</td>
+<td>264</td>
+<td>852</td>
+</tr>
+<tr>
+<td>3</td>
+<td>adult</td>
+<td>1870</td>
+<td>418</td>
+<td>218</td>
+</tr>
+<tr>
+<td>4</td>
+<td>adult</td>
+<td>1888</td>
+<td>143</td>
+<td>121</td>
+</tr>
+<tr>
+<td>5</td>
+<td>adult</td>
+<td>2018</td>
+<td>32</td>
+<td>192</td>
+</tr>
+<tr>
+<td>6</td>
+<td>adult</td>
+<td>2272</td>
+<td>102</td>
+<td>353</td>
+</tr>
+<tr>
+<td>7</td>
+<td>adult</td>
+<td>2473</td>
+<td>54</td>
+<td>130</td>
+</tr>
+<tr>
+<td>8</td>
+<td>adult</td>
+<td>2723</td>
+<td>432</td>
+<td>127</td>
+</tr>
+<tr>
+<td>1</td>
+<td>youth_parent</td>
+<td>1005</td>
+<td>11</td>
+<td>14</td>
+</tr>
+<tr>
+<td>2</td>
+<td>youth_parent</td>
+<td>1200</td>
+<td>48</td>
+<td>98</td>
+</tr>
+<tr>
+<td>3</td>
+<td>youth_parent</td>
+<td>1212</td>
+<td>60</td>
+<td>263</td>
+</tr>
+<tr>
+<td>4</td>
+<td>youth_parent</td>
+<td>1271</td>
+<td>5</td>
+<td>35</td>
+</tr>
+<tr>
+<td>5</td>
+<td>youth_parent</td>
+<td>1398</td>
+<td>0</td>
+<td>66</td>
+</tr>
+<tr>
+<td>6</td>
+<td>youth_parent</td>
+<td>1681</td>
+<td>25</td>
+<td>20</td>
+</tr>
+<tr>
+<td>7</td>
+<td>youth_parent</td>
+<td>1732</td>
+<td>1</td>
+<td>50</td>
+</tr>
+<tr>
+<td>8</td>
+<td>youth_parent</td>
+<td>1950</td>
+<td>23</td>
+<td>44</td>
+</tr>
+</tbody>
+</table>
+<h2 id="changes-by-type-and-survey-model-tag">Changes by type and survey
+[model tag]</h2>
+<table>
+<thead>
+<tr>
+<th>change_type</th>
+<th>adult</th>
+<th>youth</th>
+<th>parent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>broadened</td>
+<td>1021</td>
+<td>530</td>
+<td>12</td>
+</tr>
+<tr>
+<td>longitudinal_routing</td>
+<td>739</td>
+<td>43</td>
+<td>0</td>
+</tr>
+<tr>
+<td>mixed</td>
+<td>812</td>
+<td>277</td>
+<td>2</td>
+</tr>
+<tr>
+<td>narrowed</td>
+<td>1324</td>
+<td>564</td>
+<td>23</td>
+</tr>
+<tr>
+<td>redefined</td>
+<td>862</td>
+<td>394</td>
+<td>21</td>
+</tr>
+<tr>
+<td>wording_only</td>
+<td>1064</td>
+<td>609</td>
+<td>49</td>
+</tr>
+</tbody>
+</table>
+<h2 id="changes-by-type-and-wave-pair-model-tag">Changes by type and
+wave pair [model tag]</h2>
+<table>
+<thead>
+<tr>
+<th>change_type</th>
+<th>W1 to W2</th>
+<th>W1 to W3</th>
+<th>W1 to W5</th>
+<th>W1 to W6</th>
+<th>W1 to W8</th>
+<th>W2 to W3</th>
+<th>W2 to W4</th>
+<th>W2 to W6</th>
+<th>W2 to W7</th>
+<th>W3 to W4</th>
+<th>W3 to W5</th>
+<th>W4 to W5</th>
+<th>W4 to W6</th>
+<th>W4 to W7</th>
+<th>W5 to W6</th>
+<th>W6 to W7</th>
+<th>W7 to W8</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>broadened</td>
+<td>278</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>301</td>
+<td>14</td>
+<td>0</td>
+<td>0</td>
+<td>177</td>
+<td>3</td>
+<td>120</td>
+<td>1</td>
+<td>0</td>
+<td>312</td>
+<td>307</td>
+<td>50</td>
+</tr>
+<tr>
+<td>longitudinal_routing</td>
+<td>70</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>8</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>104</td>
+<td>0</td>
+<td>95</td>
+<td>0</td>
+<td>0</td>
+<td>38</td>
+<td>239</td>
+<td>228</td>
+</tr>
+<tr>
+<td>mixed</td>
+<td>336</td>
+<td>4</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>201</td>
+<td>0</td>
+<td>8</td>
+<td>3</td>
+<td>206</td>
+<td>3</td>
+<td>52</td>
+<td>0</td>
+<td>3</td>
+<td>167</td>
+<td>60</td>
+<td>47</td>
+</tr>
+<tr>
+<td>narrowed</td>
+<td>338</td>
+<td>7</td>
+<td>1</td>
+<td>9</td>
+<td>1</td>
+<td>250</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>234</td>
+<td>17</td>
+<td>694</td>
+<td>0</td>
+<td>10</td>
+<td>142</td>
+<td>75</td>
+<td>131</td>
+</tr>
+<tr>
+<td>redefined</td>
+<td>221</td>
+<td>5</td>
+<td>8</td>
+<td>0</td>
+<td>0</td>
+<td>233</td>
+<td>0</td>
+<td>0</td>
+<td>2</td>
+<td>263</td>
+<td>0</td>
+<td>54</td>
+<td>0</td>
+<td>0</td>
+<td>199</td>
+<td>96</td>
+<td>196</td>
+</tr>
+<tr>
+<td>wording_only</td>
+<td>287</td>
+<td>14</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>168</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>325</td>
+<td>7</td>
+<td>369</td>
+<td>1</td>
+<td>1</td>
+<td>336</td>
+<td>94</td>
+<td>120</td>
+</tr>
+</tbody>
+</table>
+<h2
+id="special-collections-changes-against-the-primary-waves-around-them-model-tag">Special
+collections: changes against the primary waves around them [model
+tag]</h2>
+<table>
+<thead>
+<tr>
+<th>change_type</th>
+<th>W4 to W4.5</th>
+<th>W4.5 to W5</th>
+<th>W5 to W5.5</th>
+<th>W5 to ATS</th>
+<th>W5.5 to W6</th>
+<th>ATS to W6</th>
+<th>W7 to W7.5</th>
+<th>W7.5 to W8</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>broadened</td>
+<td>21</td>
+<td>21</td>
+<td>209</td>
+<td>40</td>
+<td>335</td>
+<td>90</td>
+<td>17</td>
+<td>1763</td>
+</tr>
+<tr>
+<td>longitudinal_routing</td>
+<td>0</td>
+<td>8</td>
+<td>887</td>
+<td>69</td>
+<td>480</td>
+<td>57</td>
+<td>125</td>
+<td>4</td>
+</tr>
+<tr>
+<td>mixed</td>
+<td>0</td>
+<td>11</td>
+<td>17</td>
+<td>3</td>
+<td>115</td>
+<td>95</td>
+<td>340</td>
+<td>431</td>
+</tr>
+<tr>
+<td>narrowed</td>
+<td>1</td>
+<td>291</td>
+<td>315</td>
+<td>76</td>
+<td>185</td>
+<td>104</td>
+<td>1802</td>
+<td>46</td>
+</tr>
+<tr>
+<td>redefined</td>
+<td>0</td>
+<td>17</td>
+<td>352</td>
+<td>30</td>
+<td>338</td>
+<td>102</td>
+<td>168</td>
+<td>57</td>
+</tr>
+<tr>
+<td>wording_only</td>
+<td>13</td>
+<td>182</td>
+<td>57</td>
+<td>27</td>
+<td>436</td>
+<td>25</td>
+<td>68</td>
+<td>48</td>
+</tr>
+</tbody>
+</table>
+<p>Items with a skip pattern: 8750; items whose skip pattern changes at
+least once along Waves 1-8: 3610; changes along Waves 1-8: 8346;
+special-collection comparisons with a change: 9878; texts flagged as
+possibly cut off: 50.</p>
+</body>
+</html>

@@ -1,0 +1,2305 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.10" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>PATH documentation: alcohol_skip_patterns.md</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      white-space: pre-wrap;
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+<style>body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;max-width:60rem;margin:0 auto; padding:1rem 1.5rem 3rem;line-height:1.5;color:#1d2433}table{border-collapse:collapse;font-size:.88rem; display:block;overflow-x:auto}th,td{border:1px solid #d6dbe3;padding:3px 7px;text-align:left;vertical-align:top} th{background:#f1f4f8}code{background:#f1f4f8;padding:0 3px;border-radius:3px} pre{background:#f1f4f8;padding:8px;overflow-x:auto}.kbnav{font-size:.85rem;border-bottom:1px solid #d6dbe3; padding-bottom:6px;margin-bottom:1rem}.kbnav a{margin-right:1rem}</style>
+</head>
+<body>
+<div class="kbnav"><a href="../../index.html">&larr; PATH documentation explorer</a><a href="../README.html">Knowledge base contents</a><a href="alcohol_skip_patterns.md">Markdown source</a></div>
+<h1 id="skip-patterns-alcohol">Skip patterns: alcohol</h1>
+<p>Who was asked the items tagged <code>alcohol</code> [model tag], and
+how that changed between waves. Overview: products/alcohol.md.</p>
+<p>Source: ICPSR 36498 (PATH Study public-use files), version V25, and
+ICPSR 37786 (Special Collection public-use files: Waves 4.5, 5.5, 7.5,
+PATH-ATS), version V10; documentation-only bundles. Built on 2026-12-07;
+see README.md for provenance labels.</p>
+<h2 id="skip-patterns-who-was-asked-and-how-they-changed">Skip patterns
+(who was asked) and how they changed</h2>
+<p>51 items have a skip pattern (ASK text) in at least one wave; 33 of
+them change between waves (99 changes). For each changing item: the
+first-wave text from the codebook, then each change with its type and
+one-line description [model tag] and the new text.</p>
+<p>Change types [model tag]: broadened 17; longitudinal_routing 21;
+mixed 8; narrowed 23; redefined 8; wording_only 22</p>
+<ul>
+<li><strong>adult AX0075</strong> (In past 30 days, number of days drank
+one or more drinks of an alcoholic beverage). Wave 1: "Respondents who
+have ever used alcohol (VALID AGE IN AX0074 OR AX0270&gt;0) and have
+used alcohol in the past 30 days (AX0073 = 1)." (36498-1001-Codebook.pdf
+p. 973)
+<ul>
+<li>W1 to W2: narrowed [model tag]: Ever alcohol use changed to
+past-12-month alcohol use, in addition to past-30-day use. New text:
+"Adult respondents who have used alcohol in the past 12 months and have
+used alcohol in the past 30 days." (36498-2001-Codebook.pdf p.
+1529)</li>
+<li>W3 to W4: longitudinal_routing [model tag]: Past 12-month and 30-day
+alcohol users are split into continuing/aged-up and new cohort branches,
+with no substantive change. New text: "Continuing and aged-up adult
+respondents who have used alcohol in the past 12 months and have used
+alcohol in the past 30 days, or new cohort adult respondents who have
+ever used alcohol and have used alcohol in the past 12 months and have
+used alcohol in the past 30 days." (36498-4001-Codebook.pdf p.
+1394)</li>
+<li>W4 to W5: longitudinal_routing [model tag]: The continuing/aged-up
+versus new-cohort (ever use) branches were removed, leaving adults with
+past-12-month and past-30-day alcohol use. New text: "Adult respondents
+who have used alcohol in the past 12 months and have used alcohol in the
+past 30 days." (36498-5001-Codebook.pdf p. 1533)</li>
+<li>W5 to W5.5 (special collection): narrowed [model tag]: Added
+restriction to adult teen respondents on top of past 12 month and past
+30 day alcohol use. New text: "Adult teen respondents who have used
+alcohol in the past 12 months and have used alcohol in the past 30
+days." (37786-2001-Codebook.pdf p. 1493)</li>
+<li>W5.5 to W6 (special collection): wording_only [model tag]: Only the
+respondent label changed from 'Adult teen' to 'Adult'; the alcohol
+conditions are the same. New text: "Adult respondents who have used
+alcohol in the past 12 months and have used alcohol in the past 30
+days." (36498-6001-Codebook.pdf p. 1609)</li>
+<li>W7 to W7.5 (special collection): narrowed [model tag]: Added
+restriction to 18-22 year olds on top of past 12 month and past 30 day
+alcohol use. New text: "Adult 18-22 year old respondents who have used
+alcohol in the past 12 months and have used alcohol in the past 30
+days." (37786-4001-Codebook.pdf p. 1783)</li>
+<li>W7.5 to W8 (special collection): broadened [model tag]: The 18-22
+year old age restriction was removed; the past 12 month and past 30 day
+alcohol use conditions are unchanged. New text: "Adult respondents who
+have used alcohol in the past 12 months and have used alcohol in the
+past 30 days." (36498-8001-Codebook.pdf p. 1894)</li>
+</ul></li>
+<li><strong>adult AX0076</strong> (In past 30 days, number of alcoholic
+drinks usually consumed each day on days drank). Wave 1: "Respondents
+who have ever used alcohol (R01_AX0084 = 1 AND (VALID AGE IN R01_AX0074
+OR R01_AX0270&gt;0)) and have used alcohol in the past 30 days
+(R01_AX0073=1), who drank alcohol one or more days (R01_AX0075 != 0)."
+(36498-1001-Codebook.pdf p. 974)
+<ul>
+<li>W1 to W2: mixed [model tag]: Ever alcohol use became past-12-month
+use (narrower), while those who did not know or refused number of
+drinking days were added (broader). New text: "Adult respondents who
+have used alcohol in the past 12 months and have used alcohol in the
+past 30 days and had an alcoholic drink on one or more of the past 30
+days or did not know or refused to report on how many of the last 30
+days they had one or more alcoholic drinks." (36498-2001-Codebook.pdf p.
+1530)</li>
+<li>W2 to W3: narrowed [model tag]: The later text adds variable logic
+requiring AX0076 to be 30 or less and not missing, further limiting
+those who answered the days-drinking question. New text: "Adult
+respondents who have used alcohol in the past 12 months and have used
+alcohol in the past 30 days and had an alcoholic drink on one or more of
+the past 30 days or did not know or refused to report on how many of the
+last 30 days they had one or more alcoholic drinks. IF (R03_AX0084_12M =
+1 AND R03_AX0673 = 1 AND (R03_AX0075 &gt; 0 OR R03_AX0075 = -8, -7) AND
+R03_AX0076 != -8, -7) AND R03_AX0076 &gt; 30." (36498-3001-Codebook.pdf
+p. 1547)</li>
+<li>W3 to W4: broadened [model tag]: Added a new-cohort route requiring
+only ever alcohol use plus past 12-month and 30-day use alongside the
+continuing/aged-up route, adding respondents who qualify through the
+new-cohort path. New text: "Continuing and aged-up adult respondents who
+have used alcohol in the past 12 months and have used alcohol in the
+past 30 days and had an alcoholic drink on one or more of the past 30
+days or did not know or refused to report on how many of the last 30
+days they had one or more alcoholic drinks, or new cohort adult
+respondents who have ever used alcohol and have used alcohol in the past
+12 months and have used alcohol in the past 30 days and had an alcoholic
+drink on one or more of the past 30 days or did not know or refused to
+report on how many of the last 30 days they had one or more alcoholic
+drinks." (36498-4001-Codebook.pdf p. 1395)</li>
+<li>W4 to W5: longitudinal_routing [model tag]: The continuing/aged-up
+versus new-cohort branches were collapsed into a single adult universe
+with the same past-12-month and past-30-day alcohol and drinking-day
+conditions. New text: "Adult respondents who have used alcohol in the
+past 12 months and have used alcohol in the past 30 days and had an
+alcoholic drink on one or more of the past 30 days or did not know or
+refused to report on how many of the last 30 days they had one or more
+alcoholic drinks." (36498-5001-Codebook.pdf p. 1534)</li>
+<li>W5 to W5.5 (special collection): narrowed [model tag]: Added
+restriction to adult teen respondents while the alcohol use and
+drinking-day conditions stayed the same. New text: "Adult teen
+respondents who have used alcohol in the past 12 months and have used
+alcohol in the past 30 days and had an alcoholic drink on one or more of
+the past 30 days or did not know or refused to report on how many of the
+last 30 days they had one or more alcoholic drinks."
+(37786-2001-Codebook.pdf p. 1494)</li>
+<li>W5.5 to W6 (special collection): wording_only [model tag]: Only the
+respondent label changed from 'Adult teen' to 'Adult'; the alcohol use
+conditions are the same. New text: "Adult respondents who have used
+alcohol in the past 12 months and have used alcohol in the past 30 days
+and had an alcoholic drink on one or more of the past 30 days or did not
+know or refused to report on how many of the last 30 days they had one
+or more alcoholic drinks." (36498-6001-Codebook.pdf p. 1610)</li>
+<li>W7 to W7.5 (special collection): narrowed [model tag]: Added
+restriction to 18-22 year olds while the alcohol use and drinking-day
+conditions stayed the same. New text: "Adult 18-22 year old respondents
+who have used alcohol in the past 12 months and have used alcohol in the
+past 30 days and had an alcoholic drink on one or more of the past 30
+days or did not know or refused to report on how many of the last 30
+days they had one or more alcoholic drinks." (37786-4001-Codebook.pdf p.
+1784)</li>
+<li>W7.5 to W8 (special collection): broadened [model tag]: The 18-22
+year old age restriction was removed; the alcohol use and drinking-days
+conditions are unchanged. New text: "Adult respondents who have used
+alcohol in the past 12 months and have used alcohol in the past 30 days
+and had an alcoholic drink on one or more of the past 30 days or did not
+know or refused to report on how many of the last 30 days they had one
+or more alcoholic drinks." (36498-8001-Codebook.pdf p. 1895)</li>
+</ul></li>
+<li><strong>adult AX0084_12M</strong> (In past 12 months, used alcohol,
+including small tastes or sips The next questions ask about your use of
+alcohol and other drugs. Remember all information you give to the PATH
+Study will be kept private.). Wave 2: "All adult respondents."
+(36498-2001-Codebook.pdf p. 1527)
+<ul>
+<li>W3 to W4: narrowed [model tag]: New cohort respondents now must have
+ever used alcohol, rather than all adults. New text: "Continuing and
+aged-up adult respondents, or new cohort adult respondents who have ever
+used alcohol." (36498-4001-Codebook.pdf p. 1392)</li>
+<li>W4 to W5: broadened [model tag]: The alcohol-use condition for new
+cohort adults was dropped, so all adult respondents are now asked. New
+text: "All adult respondents." (36498-5001-Codebook.pdf p. 1531)</li>
+<li>W5 to W5.5 (special collection): redefined [model tag]: All adult
+respondents became adult teen respondents, a different age-defined group
+rather than a clear subset. New text: "All adult teen respondents."
+(37786-2001-Codebook.pdf p. 1492)</li>
+<li>W5.5 to W6 (special collection): redefined [model tag]: Adult teen
+respondents became all adult respondents, a different age-defined group.
+New text: "All adult respondents." (36498-6001-Codebook.pdf p.
+1606)</li>
+<li>W7 to W7.5 (special collection): narrowed [model tag]: All adults
+became only adults aged 18-22. New text: "All adult 18-22 year old
+respondents." (37786-4001-Codebook.pdf p. 1780)</li>
+<li>W7.5 to W8 (special collection): broadened [model tag]: The 18-22
+age restriction was removed so all adult respondents are eligible. New
+text: "All adult respondents." (36498-8001-Codebook.pdf p. 1891)</li>
+</ul></li>
+<li><strong>adult AX0084_RS</strong> (Ever used alcohol). Wave 4: "New
+cohort adult respondents." (36498-4001-Codebook.pdf p. 1389)
+<ul>
+<li>W4 to W7: narrowed [model tag]: New cohort adults are now restricted
+to those who have not used alcohol in the past 12 months or did not know
+or refused to report it. New text: "New cohort adult respondents who
+have not used alcohol in the past 12 months or did not know or refused
+to report whether they used alcohol in the past 12 months."
+(36498-7001-Codebook.pdf p. 1911)</li>
+</ul></li>
+<li><strong>adult AX0138</strong> (Number of alcoholic drinks consumed
+in an average week during most recent pregnancy). Wave 1: "Female
+respondents who have ever been pregnant (R01_AX0134=1) and consumed
+alcoholic drinks during their most recent pregnancy (R01_AX0303 = 1)."
+(36498-1001-Codebook.pdf p. 1014)
+<ul>
+<li>W1 to W2: mixed [model tag]: Earlier: ever pregnant females who
+drank in most recent pregnancy; later adds age under 50,
+currently/past-12-month pregnancy (narrower) and past-12-month alcohol
+use, while dropping the ever-pregnant window. New text: "Adult
+respondents who are female and less than 50 years old and are currently
+pregnant or were pregnant in the past 12 months, and have used alcohol
+in the past 12 months and used any alcohol during their most recent
+pregnancy." (36498-2001-Codebook.pdf p. 1564)</li>
+</ul></li>
+<li><strong>adult AX0170</strong> (Last time that you used alcohol or
+other drugs weekly or more often). Wave 1: "Respondents who report ever
+using alcohol or ever using drugs ((VALID AGE REPORTED IN R01_AX0074 OR
+R01_AX0270&gt;0) OR R01_AX0085=1 OR R01_AG9105=1 OR R01_AX0089_01=1 OR
+R01_AX0089_02=1 OR R01_AX0220_01=1 OR R01_AX0220_02=1 OR
+R01_AX0220_03=1))." (36498-1001-Codebook.pdf p. 993)
+<ul>
+<li>W1 to W2: wording_only [model tag]: Same ever used alcohol or drugs
+condition; variable codes replaced by plain wording and adult label. New
+text: "Adult respondents who report ever using alcohol or ever using
+drugs." (36498-2001-Codebook.pdf p. 1539)</li>
+<li>W5 to W5.5 (special collection): narrowed [model tag]: Respondents
+who ever used alcohol or drugs were restricted from all adults to adult
+teen respondents. New text: "Adult teen respondents who report ever
+using alcohol or ever using drugs." (37786-2001-Codebook.pdf p.
+1511)</li>
+<li>W5 to W6: redefined [model tag]: Condition changed from ever using
+alcohol or drugs to using alcohol or drugs in the past 12 months
+(including as of last interview). New text: "Adult respondents who have
+used alcohol or drugs in the past 12 months or had used alcohol or drugs
+in the past 12 months as of their last completed interview."
+(36498-6001-Codebook.pdf p. 1655)</li>
+<li>W5.5 to W6 (special collection): redefined [model tag]: Condition
+changed from ever using alcohol or drugs to use in the past 12 months
+(including as of last interview), a different time window that is
+neither clearly narrower nor broader. New text: "Adult respondents who
+have used alcohol or drugs in the past 12 months or had used alcohol or
+drugs in the past 12 months as of their last completed interview."
+(36498-6001-Codebook.pdf p. 1655)</li>
+<li>W6 to W7: broadened [model tag]: Added new cohort adults who ever
+used alcohol or drugs (SUBSTANCE_COUNT &gt;= 1) as an additional
+eligible group, with the ASK specification spelled out. New text:
+"Continuing and aged-up adult respondents who have used alcohol or drugs
+in the past 12 months or had used alcohol or drugs in the past 12 months
+as of their last completed interview, or new cohort adult respondents
+who report ever using alcohol or ever using drugs. ASK Specification: IF
+(R07_ADULTTYPE = 1, 2 AND R07_PASTUSE_COUNT &gt;= 1) OR (R07_ADULTTYPE =
+3 AND R07_SUBSTANCE_COUNT &gt;= 1)." (36498-7001-Codebook.pdf p.
+1965)</li>
+<li>W7 to W7.5 (special collection): narrowed [model tag]: The universe
+was cut to adults aged 18-22 with past-12-month alcohol or drug use,
+dropping the new cohort ever-use route and the ADULTTYPE specification.
+New text: "Adult 18-22 year old respondents who have used alcohol or
+drugs in the past 12 months or had used alcohol or drugs in the past 12
+months as of their last completed interview." (37786-4001-Codebook.pdf
+p. 1831)</li>
+<li>W7 to W8: narrowed [model tag]: The new-cohort branch (ever used
+alcohol or drugs) and the ASK specification were dropped, leaving only
+adults with past-12-month use (current or as of last interview). New
+text: "Adult respondents who have used alcohol or drugs in the past 12
+months or had used alcohol or drugs in the past 12 months as of their
+last completed interview." (36498-8001-Codebook.pdf p. 1942)</li>
+<li>W7.5 to W8 (special collection): broadened [model tag]: The 18-22
+year old age restriction was removed; the alcohol or drug use conditions
+are unchanged. New text: "Adult respondents who have used alcohol or
+drugs in the past 12 months or had used alcohol or drugs in the past 12
+months as of their last completed interview." (36498-8001-Codebook.pdf
+p. 1942)</li>
+</ul></li>
+<li><strong>adult AX0171</strong> (Last time that you spent a lot of
+time getting alcohol or other drugs). Wave 1: "Respondents who report
+ever using alcohol or ever using drugs ((VALID AGE REPORTED IN
+R01_AX0074_NB OR R01_AX0270_NB&gt;0) OR R01_AX0085=1 OR R01_AG9105=1 OR
+R01_AX0089_01=1 OR R01_AX0089_02=1 OR R01_AX0220_01=1 OR R01_AX0220_02=1
+OR R01_AX0220_03=1))." (36498-1001-Codebook.pdf p. 998)
+<ul>
+<li>W1 to W2: wording_only [model tag]: Same ever used alcohol or drugs
+condition; variable codes replaced by plain wording and adult label. New
+text: "Adult respondents who report ever using alcohol or ever using
+drugs." (36498-2001-Codebook.pdf p. 1546)</li>
+<li>W5 to W5.5 (special collection): narrowed [model tag]: Respondents
+who ever used alcohol or drugs were restricted from all adults to adult
+teen respondents. New text: "Adult teen respondents who report ever
+using alcohol or ever using drugs." (37786-2001-Codebook.pdf p.
+1521)</li>
+<li>W5 to W6: redefined [model tag]: Condition changed from ever using
+alcohol or drugs to using alcohol or drugs in the past 12 months
+(including as of last interview). New text: "Adult respondents who have
+used alcohol or drugs in the past 12 months or had used alcohol or drugs
+in the past 12 months as of their last completed interview."
+(36498-6001-Codebook.pdf p. 1665)</li>
+<li>W5.5 to W6 (special collection): redefined [model tag]: Condition
+changed from ever using alcohol or drugs to use in the past 12 months
+(including as of last interview), a different time window that is
+neither clearly narrower nor broader. New text: "Adult respondents who
+have used alcohol or drugs in the past 12 months or had used alcohol or
+drugs in the past 12 months as of their last completed interview."
+(36498-6001-Codebook.pdf p. 1665)</li>
+<li>W6 to W7: broadened [model tag]: Added new cohort adults who report
+ever using alcohol or ever using drugs, beyond past-12-month use. New
+text: "Continuing and aged-up adult respondents who have used alcohol or
+drugs in the past 12 months or had used alcohol or drugs in the past 12
+months as of their last completed interview, or new cohort adult
+respondents who report ever using alcohol or ever using drugs."
+(36498-7001-Codebook.pdf p. 1978)</li>
+<li>W7 to W7.5 (special collection): narrowed [model tag]: The new
+cohort branch (ever using alcohol or drugs) was removed, leaving adults
+aged 18-22 with past-12-month alcohol or drug use. New text: "Adult
+18-22 year old respondents who have used alcohol or drugs in the past 12
+months or had used alcohol or drugs in the past 12 months as of their
+last completed interview." (37786-4001-Codebook.pdf p. 1841)</li>
+<li>W7 to W8: narrowed [model tag]: The new-cohort branch (ever used
+alcohol or drugs) was dropped, so only adults with past-12-month use
+(current or as of last interview) remain. New text: "Adult respondents
+who have used alcohol or drugs in the past 12 months or had used alcohol
+or drugs in the past 12 months as of their last completed interview."
+(36498-8001-Codebook.pdf p. 1952)</li>
+<li>W7.5 to W8 (special collection): broadened [model tag]: The 18-22
+year old age restriction was removed; the alcohol or drug use conditions
+are unchanged. New text: "Adult respondents who have used alcohol or
+drugs in the past 12 months or had used alcohol or drugs in the past 12
+months as of their last completed interview." (36498-8001-Codebook.pdf
+p. 1952)</li>
+</ul></li>
+<li><strong>adult AX0172</strong> (Last time that you kept using alcohol
+or other drugs even though it was causing social problems, leading to
+fights, or getting you into trouble with other people When was the last
+time that...). Wave 1: "Respondents who report ever using alcohol or
+ever using drugs ((VALID AGE REPORTED IN R01_AX0074 OR R01_AX0270&gt;0)
+OR R01_AX0085=1 OR R01_AG9105=1 OR R01_AX0089_01=1 OR R01_AX0089_02=1 OR
+R01_AX0220_01=1 OR R01_AX0220_02=1 OR R01_AX0220_03=1)."
+(36498-1001-Codebook.pdf p. 1000)
+<ul>
+<li>W1 to W2: wording_only [model tag]: Same ever used alcohol or drugs
+condition; variable codes replaced by plain wording and adult label. New
+text: "Adult respondents who report ever using alcohol or ever using
+drugs." (36498-2001-Codebook.pdf p. 1547)</li>
+<li>W5 to W5.5 (special collection): narrowed [model tag]: Respondents
+who ever used alcohol or drugs were restricted from all adults to adult
+teen respondents. New text: "Adult teen respondents who report ever
+using alcohol or ever using drugs." (37786-2001-Codebook.pdf p.
+1521)</li>
+<li>W5 to W6: redefined [model tag]: Condition changed from ever using
+alcohol or drugs to using alcohol or drugs in the past 12 months
+(including as of last interview). New text: "Adult respondents who have
+used alcohol or drugs in the past 12 months or had used alcohol or drugs
+in the past 12 months as of their last completed interview."
+(36498-6001-Codebook.pdf p. 1666)</li>
+<li>W5.5 to W6 (special collection): redefined [model tag]: Condition
+changed from ever using alcohol or drugs to use in the past 12 months
+(including as of last interview), a different time window that is
+neither clearly narrower nor broader. New text: "Adult respondents who
+have used alcohol or drugs in the past 12 months or had used alcohol or
+drugs in the past 12 months as of their last completed interview."
+(36498-6001-Codebook.pdf p. 1666)</li>
+<li>W6 to W7: broadened [model tag]: Added new cohort adults who report
+ever using alcohol or ever using drugs, beyond past-12-month use. New
+text: "Continuing and aged-up adult respondents who have used alcohol or
+drugs in the past 12 months or had used alcohol or drugs in the past 12
+months as of their last completed interview, or new cohort adult
+respondents who report ever using alcohol or ever using drugs."
+(36498-7001-Codebook.pdf p. 1979)</li>
+<li>W7 to W7.5 (special collection): narrowed [model tag]: The new
+cohort branch (ever using alcohol or drugs) was removed, leaving adults
+aged 18-22 with past-12-month alcohol or drug use. New text: "Adult
+18-22 year old respondents who have used alcohol or drugs in the past 12
+months or had used alcohol or drugs in the past 12 months as of their
+last completed interview." (37786-4001-Codebook.pdf p. 1842)</li>
+<li>W7 to W8: narrowed [model tag]: The new-cohort branch (ever used
+alcohol or drugs) was dropped, so only adults with past-12-month use
+(current or as of last interview) remain. New text: "Adult respondents
+who have used alcohol or drugs in the past 12 months or had used alcohol
+or drugs in the past 12 months as of their last completed interview."
+(36498-8001-Codebook.pdf p. 1952)</li>
+<li>W7.5 to W8 (special collection): broadened [model tag]: The 18-22
+year old age restriction was removed; the alcohol or drug use conditions
+are unchanged. New text: "Adult respondents who have used alcohol or
+drugs in the past 12 months or had used alcohol or drugs in the past 12
+months as of their last completed interview." (36498-8001-Codebook.pdf
+p. 1952)</li>
+</ul></li>
+<li><strong>adult AX0173</strong> (Last time that your use of alcohol or
+other drugs reduced your involvement in activities at work, school, home
+or social events). Wave 1: "Respondents who report ever using alcohol or
+ever using drugs ((VALID AGE REPORTED IN R01_AX0074 OR R01_AX0270&gt;0)
+OR R01_AX0085=1 OR R01_AG9105=1 OR R01_AX0089_01=1 OR R01_AX0089_02=1 OR
+R01_AX0220_01=1 OR R01_AX0220_02=1 OR R01_AX0220_03=1))."
+(36498-1001-Codebook.pdf p. 1001)
+<ul>
+<li>W1 to W2: wording_only [model tag]: Same ever used alcohol or drugs
+condition; variable codes replaced by plain wording and adult label. New
+text: "Adult respondents who report ever using alcohol or ever using
+drugs." (36498-2001-Codebook.pdf p. 1547)</li>
+<li>W5 to W5.5 (special collection): narrowed [model tag]: Respondents
+who ever used alcohol or drugs were restricted from all adults to adult
+teen respondents. New text: "Adult teen respondents who report ever
+using alcohol or ever using drugs." (37786-2001-Codebook.pdf p.
+1522)</li>
+<li>W5 to W6: redefined [model tag]: Condition changed from ever using
+alcohol or drugs to using alcohol or drugs in the past 12 months
+(including as of last interview). New text: "Adult respondents who have
+used alcohol or drugs in the past 12 months or had used alcohol or drugs
+in the past 12 months as of their last completed interview."
+(36498-6001-Codebook.pdf p. 1666)</li>
+<li>W5.5 to W6 (special collection): redefined [model tag]: Condition
+changed from ever using alcohol or drugs to use in the past 12 months
+(including as of last interview), a different time window that is
+neither clearly narrower nor broader. New text: "Adult respondents who
+have used alcohol or drugs in the past 12 months or had used alcohol or
+drugs in the past 12 months as of their last completed interview."
+(36498-6001-Codebook.pdf p. 1666)</li>
+<li>W6 to W7: broadened [model tag]: Added new cohort adults who report
+ever using alcohol or ever using drugs, beyond past-12-month use. New
+text: "Continuing and aged-up adult respondents who have used alcohol or
+drugs in the past 12 months or had used alcohol or drugs in the past 12
+months as of their last completed interview, or new cohort adult
+respondents who report ever using alcohol or ever using drugs."
+(36498-7001-Codebook.pdf p. 1980)</li>
+<li>W7 to W7.5 (special collection): narrowed [model tag]: The new
+cohort branch (ever using alcohol or drugs) was removed, leaving adults
+aged 18-22 with past-12-month alcohol or drug use. New text: "Adult
+18-22 year old respondents who have used alcohol or drugs in the past 12
+months or had used alcohol or drugs in the past 12 months as of their
+last completed interview." (37786-4001-Codebook.pdf p. 1843)</li>
+<li>W7 to W8: narrowed [model tag]: The new-cohort branch (ever used
+alcohol or drugs) was dropped, so only adults with past-12-month use
+(current or as of last interview) remain. New text: "Adult respondents
+who have used alcohol or drugs in the past 12 months or had used alcohol
+or drugs in the past 12 months as of their last completed interview."
+(36498-8001-Codebook.pdf p. 1953)</li>
+<li>W7.5 to W8 (special collection): broadened [model tag]: The 18-22
+year old age restriction was removed; the alcohol or drug use conditions
+are unchanged. New text: "Adult respondents who have used alcohol or
+drugs in the past 12 months or had used alcohol or drugs in the past 12
+months as of their last completed interview." (36498-8001-Codebook.pdf
+p. 1953)</li>
+</ul></li>
+<li><strong>adult AX0174</strong> (Last time that you had withdrawal
+problems such as shaky hands, throwing up, having trouble sitting still
+or sleeping). Wave 1: "Respondents who report ever using alcohol or ever
+using drugs ((VALID AGE REPORTED IN R01_AX0074 OR R01_AX0270&gt;0) OR
+R01_AX0085=1 OR R01_AG9105=1 OR R01_AX0089_01=1 OR R01_AX0089_02=1 OR
+R01_AX0220_01=1 OR R01_AX0220_02=1 OR R01_AX0220_03=1))."
+(36498-1001-Codebook.pdf p. 1001)
+<ul>
+<li>W1 to W2: wording_only [model tag]: Same ever used alcohol or drugs
+condition; variable codes replaced by plain wording and adult label. New
+text: "Adult respondents who report ever using alcohol or ever using
+drugs." (36498-2001-Codebook.pdf p. 1549)</li>
+<li>W5 to W5.5 (special collection): narrowed [model tag]: Respondents
+who ever used alcohol or drugs were restricted from all adults to adult
+teen respondents. New text: "Adult teen respondents who report ever
+using alcohol or ever using drugs." (37786-2001-Codebook.pdf p.
+1524)</li>
+<li>W5 to W6: redefined [model tag]: Condition changed from ever using
+alcohol or drugs to using alcohol or drugs in the past 12 months
+(including as of last interview). New text: "Adult respondents who have
+used alcohol or drugs in the past 12 months or had used alcohol or drugs
+in the past 12 months as of their last completed interview."
+(36498-6001-Codebook.pdf p. 1668)</li>
+<li>W5.5 to W6 (special collection): redefined [model tag]: Condition
+changed from ever using alcohol or drugs to use in the past 12 months
+(including as of last interview), a different time window that is
+neither clearly narrower nor broader. New text: "Adult respondents who
+have used alcohol or drugs in the past 12 months or had used alcohol or
+drugs in the past 12 months as of their last completed interview."
+(36498-6001-Codebook.pdf p. 1668)</li>
+<li>W6 to W7: broadened [model tag]: Added new cohort adults who report
+ever using alcohol or ever using drugs, beyond past-12-month use. New
+text: "Continuing and aged-up adult respondents who have used alcohol or
+drugs in the past 12 months or had used alcohol or drugs in the past 12
+months as of their last completed interview, or new cohort adult
+respondents who report ever using alcohol or ever using drugs."
+(36498-7001-Codebook.pdf p. 1982)</li>
+<li>W7 to W7.5 (special collection): narrowed [model tag]: The new
+cohort branch (ever using alcohol or drugs) was removed, leaving adults
+aged 18-22 with past-12-month alcohol or drug use. New text: "Adult
+18-22 year old respondents who have used alcohol or drugs in the past 12
+months or had used alcohol or drugs in the past 12 months as of their
+last completed interview." (37786-4001-Codebook.pdf p. 1844)</li>
+<li>W7 to W8: narrowed [model tag]: The new-cohort branch (ever used
+alcohol or drugs) was dropped, so only adults with past-12-month use
+(current or as of last interview) remain. New text: "Adult respondents
+who have used alcohol or drugs in the past 12 months or had used alcohol
+or drugs in the past 12 months as of their last completed interview."
+(36498-8001-Codebook.pdf p. 1955)</li>
+<li>W7.5 to W8 (special collection): broadened [model tag]: The 18-22
+year old age restriction was removed; the alcohol or drug use conditions
+are unchanged. New text: "Adult respondents who have used alcohol or
+drugs in the past 12 months or had used alcohol or drugs in the past 12
+months as of their last completed interview." (36498-8001-Codebook.pdf
+p. 1955)</li>
+</ul></li>
+<li><strong>adult AX0175_01</strong> (Substance used weekly or more
+often: Alcohol). Wave 1: "Respondents who used alcohol or other drugs
+weekly or more often (R01_AX0170 IN (1,2,3)) AND report ever using two
+or more substances (TWO OR MORE IN (VALID AGE REPORTED IN R01_AX0074 OR
+R01_AX0270&gt;0) OR R01_AX0085=1 OR R01_AG9105=1 OR R01_AX0089_01=1 OR
+R01_AX0089_02=1 OR R01_AX0220_01=1 OR R01_AX0220_02=1 OR
+R01_AX0220_03=1)." (36498-1001-Codebook.pdf p. 993)
+<ul>
+<li>W1 to W2: broadened [model tag]: Weekly-or-more alcohol/drug use now
+explicitly includes use in the past month, 2 to 12 months ago, or over a
+year ago, with an adult label. New text: "Adult respondents who used
+alcohol or other drugs weekly or more often in the past month, 2 to 12
+months ago, or over a year ago and report ever using two or more
+substances." (36498-2001-Codebook.pdf p. 1540)</li>
+<li>W5 to W5.5 (special collection): redefined [model tag]: The
+respondent group changed from 'adult' to 'adult teen' respondents, with
+the substance use conditions unchanged. New text: "Adult teen
+respondents who used alcohol or other drugs weekly or more often in the
+past month, 2 to 12 months ago, or over a year ago and report ever using
+two or more substances." (37786-2001-Codebook.pdf p. 1511)</li>
+<li>W5 to W6: narrowed [model tag]: Using two or more substances changed
+from ever to within the past 12 months (as of last interview). New text:
+"Adult respondents who used alcohol or other drugs weekly or more often
+in the past month, 2 to 12 months ago, or over a year ago and reported
+using two or more substances in the past 12 months or in the past 12
+months as of their last completed interview." (36498-6001-Codebook.pdf
+p. 1655)</li>
+<li>W5.5 to W6 (special collection): redefined [model tag]: Condition
+changed from ever using two or more substances to using two or more
+substances in the past 12 months (including as of last interview), a
+different time window. New text: "Adult respondents who used alcohol or
+other drugs weekly or more often in the past month, 2 to 12 months ago,
+or over a year ago and reported using two or more substances in the past
+12 months or in the past 12 months as of their last completed
+interview." (36498-6001-Codebook.pdf p. 1655)</li>
+<li>W6 to W7: longitudinal_routing [model tag]: Text split into
+continuing/aged-up versus new cohort routing, with new cohort asked
+about ever using two or more substances instead of the past 12 months
+(panel-design wording). New text: "Continuing and aged-up adult
+respondents who used alcohol or other drugs weekly or more often in the
+past month, 2 to 12 months ago, or over a year ago and reported using
+two or more substances in the past 12 months or in the past 12 months as
+of their last completed interview, or new cohort adult respondents who
+used alcohol or other drugs weekly or more often in the past month, 2 to
+12 months ago, or over a year ago and report ever using two or more
+substances." (36498-7001-Codebook.pdf p. 1966)</li>
+<li>W7 to W7.5 (special collection): narrowed [model tag]: Eligibility
+was restricted to 18-22 year old adults, dropping the new cohort route
+requiring ever using two or more substances. New text: "Adult 18-22 year
+old respondents who used alcohol or other drugs weekly or more often in
+the past month, 2 to 12 months ago, or over a year ago and reported
+using two or more substances in the past 12 months or in the past 12
+months as of their last completed interview." (37786-4001-Codebook.pdf
+p. 1831)</li>
+<li>W7 to W8: narrowed [model tag]: The new cohort branch (ever using
+two or more substances) was dropped, leaving only the past-12-month
+condition for continuing respondents. New text: "Adult respondents who
+used alcohol or other drugs weekly or more often in the past month, 2 to
+12 months ago, or over a year ago and reported using two or more
+substances in the past 12 months or in the past 12 months as of their
+last completed interview." (36498-8001-Codebook.pdf p. 1942)</li>
+<li>W7.5 to W8 (special collection): broadened [model tag]: The 18-22
+year old age restriction was removed, leaving all adults who meet the
+substance use criteria. New text: "Adult respondents who used alcohol or
+other drugs weekly or more often in the past month, 2 to 12 months ago,
+or over a year ago and reported using two or more substances in the past
+12 months or in the past 12 months as of their last completed
+interview." (36498-8001-Codebook.pdf p. 1942)</li>
+</ul></li>
+<li><strong>adult AX0176_01</strong> (Substance that caused some
+problems for you: Alcohol). Wave 1: "Respondents who indicated alcohol
+or drugs caused problems for them (R01_AX0193 IN (1,2,3) OR R01_AX0172
+IN (1,2,3) OR R01_AX0173 IN (1,2,3) OR R01_AX0174 IN (1,2,3) OR
+R01_AX0194 IN (1,2,3) AND ever used two or more substances (TWO OR MORE
+SELECTED IN (VALID AGE REPORTED IN R01_AX0074 OR R01_AX0270&gt;0) OR
+R01_AX0085=1 OR R01_AG9105=1 OR R01_AX0089_01=1 OR R01_AX0089_02=1 OR
+R01_AX0220_01=1 OR R01_AX0220_02=1 OR R01_AX0220_03=1)."
+(36498-1001-Codebook.pdf p. 1003)
+<ul>
+<li>W1 to W2: redefined [model tag]: Condition now spelled out as
+specific problem behaviors across time frames (past month, 2-12 months,
+over a year) plus two or more substances, rather than coded problem
+items with ever-used-two-or-more-substances; wording largely restates
+the same logic but defined differently. New text: "Adult respondents who
+have used two or more substances and kept using alcohol or other drugs
+even though it was causing social problems, leading to fights, or
+getting them into trouble with other people in the past month, 2 to 12
+months ago, or over a year ago, or their use of alcohol or other drugs
+reduced their involvement with activities at work, school, home, or
+social events in the past month, 2 to 12 months ago, or over a year ago,
+or spent a lot of time using or recovering from alcohol or other drugs
+in the past month, 2 to 12 months ago, or over a year ago, or had
+withdrawal problems such as shaky hands, throwing up, having trouble
+sitting still or sleeping in the past month, 2 to 12 months ago, or over
+a year ago, or used any alcohol or other drugs to stop being sick or
+avoid withdrawal problems in the past month, 2 to 12 months ago, or over
+a year ago." (36498-2001-Codebook.pdf p. 1551)</li>
+<li>W4 to W5: wording_only [model tag]: Only punctuation changed, adding
+a comma before 'or sleeping' in the withdrawal item. New text: "Adult
+respondents who have used two or more substances and kept using alcohol
+or other drugs even though it was causing social problems, leading to
+fights, or getting them into trouble with other people in the past
+month, 2 to 12 months ago, or over a year ago, or their use of alcohol
+or other drugs reduced their involvement with activities at work,
+school, home, or social events in the past month, 2 to 12 months ago, or
+over a year ago, or spent a lot of time using or recovering from alcohol
+or other drugs in the past month, 2 to 12 months ago, or over a year
+ago, or had withdrawal problems such as shaky hands, throwing up, having
+trouble sitting still, or sleeping in the past month, 2 to 12 months
+ago, or over a year ago, or used any alcohol or other drugs to stop
+being sick or avoid withdrawal problems in the past month, 2 to 12
+months ago, or over a year ago." (36498-5001-Codebook.pdf p. 1554)</li>
+<li>W5 to W5.5 (special collection): longitudinal_routing [model tag]:
+Respondent label changed from 'Adult' to 'Adult teen' with identical
+substance-use conditions. New text: "Adult teen respondents who have
+used two or more substances and kept using alcohol or other drugs even
+though it was causing social problems, leading to fights, or getting
+them into trouble with other people in the past month, 2 to 12 months
+ago, or over a year ago, or their use of alcohol or other drugs reduced
+their involvement with activities at work, school, home, or social
+events in the past month, 2 to 12 months ago, or over a year ago, or
+spent a lot of time using or recovering from alcohol or other drugs in
+the past month, 2 to 12 months ago, or over a year ago, or had
+withdrawal problems such as shaky hands, throwing up, having trouble
+sitting still, or sleeping in the past month, 2 to 12 months ago, or
+over a year ago, or used any alcohol or other drugs to stop being sick
+or avoid withdrawal problems in the past month, 2 to 12 months ago, or
+over a year ago." (37786-2001-Codebook.pdf p. 1525)</li>
+<li>W5 to W6: narrowed [model tag]: The later text requires the two or
+more substances to have been used in the past 12 months (or as of last
+interview), adding a time condition not present before. New text: "Adult
+respondents who have used two or more substances in the past 12 months
+or in the past 12 months as of their last completed interview and kept
+using alcohol or other drugs even though it was causing social problems,
+leading to fights, or getting them into trouble with other people in the
+past month, 2 to 12 months ago, or over a year ago, or their use of
+alcohol or other drugs reduced their involvement with activities at
+work, school, home, or social events in the past month, 2 to 12 months
+ago, or over a year ago, or spent a lot of time using or recovering from
+alcohol or other drugs in the past month, 2 to 12 months ago, or over a
+year ago, or had withdrawal problems such as shaky hands, throwing up,
+having trouble sitting still, or sleeping in the past month, 2 to 12
+months ago, or over a year ago, or used any alcohol or other drugs to
+stop being sick or avoid withdrawal problems in the past month, 2 to 12
+months ago, or over a year ago." (36498-6001-Codebook.pdf p. 1670)</li>
+<li>W5.5 to W6 (special collection): narrowed [model tag]: The later
+text requires use of two or more substances in the past 12 months (or as
+of the last interview) rather than any time, and drops the 'teen' label.
+New text: "Adult respondents who have used two or more substances in the
+past 12 months or in the past 12 months as of their last completed
+interview and kept using alcohol or other drugs even though it was
+causing social problems, leading to fights, or getting them into trouble
+with other people in the past month, 2 to 12 months ago, or over a year
+ago, or their use of alcohol or other drugs reduced their involvement
+with activities at work, school, home, or social events in the past
+month, 2 to 12 months ago, or over a year ago, or spent a lot of time
+using or recovering from alcohol or other drugs in the past month, 2 to
+12 months ago, or over a year ago, or had withdrawal problems such as
+shaky hands, throwing up, having trouble sitting still, or sleeping in
+the past month, 2 to 12 months ago, or over a year ago, or used any
+alcohol or other drugs to stop being sick or avoid withdrawal problems
+in the past month, 2 to 12 months ago, or over a year ago."
+(36498-6001-Codebook.pdf p. 1670)</li>
+<li>W6 to W7: longitudinal_routing [model tag]: The original criteria
+are now limited to continuing and aged-up adults, and a new cohort
+branch is added that uses 'ever used two or more substances' in place of
+the past-12-month window. New text: "Continuing and aged-up adult
+respondents who have used two or more substances in the past 12 months
+or in the past 12 months as of their last completed interview and kept
+using alcohol or other drugs even though it was causing social problems,
+leading to fights, or getting them into trouble with other people in the
+past month, 2 to 12 months ago, or over a year ago, or their use of
+alcohol or other drugs reduced their involvement with activities at
+work, school, home, or social events in the past month, 2 to 12 months
+ago, or over a year ago, or spent a lot of time using or recovering from
+alcohol or other drugs in the past month, 2 to 12 months ago, or over a
+year ago, or had withdrawal problems such as shaky hands, throwing up,
+having trouble sitting still, or sleeping in the past month, 2 to 12
+months ago, or over a year ago, or used any alcohol or other drugs to
+stop being sick or avoid withdrawal problems in the past month, 2 to 12
+months ago, or over a year ago, or new cohort adult respondents who have
+ever used two or more substances and kept using alcohol or other drugs
+even though it was causing social problems, leading to fights, or
+getting them into trouble with other people in the past month, 2 to 12
+months ago, or over a year ago, or their use of alcohol or other drugs
+reduced their involvement with activities at work, school, home, or
+social events in the past month, 2 to 12 months ago, or over a year ago,
+or spent a lot of time using or recovering from alcohol or other drugs
+in the past month, 2 to 12 months ago, or over a year ago, or had
+withdrawal problems such as shaky hands, throwing up, having trouble
+sitting still, or sleeping in the past month, 2 to 12 months ago, or
+over a year ago, or used any alcohol or other drugs to stop being sick
+or avoid withdrawal problems in the past month, 2 to 12 months ago, or
+over a year ago." (36498-7001-Codebook.pdf p. 1983)</li>
+<li>W7 to W7.5 (special collection): narrowed [model tag]: The universe
+was limited to adults aged 18-22 with the same past-12-month
+multi-substance and problem criteria, dropping the new cohort ever-use
+branch. New text: "Adult 18-22 year old respondents who have used two or
+more substances in the past 12 months or in the past 12 months as of
+their last completed interview and kept using alcohol or other drugs
+even though it was causing social problems, leading to fights, or
+getting them into trouble with other people in the past month, 2 to 12
+months ago, or over a year ago, or their use of alcohol or other drugs
+reduced their involvement with activities at work, school, home, or
+social events in the past month, 2 to 12 months ago, or over a year ago,
+or spent a lot of time using or recovering from alcohol or other drugs
+in the past month, 2 to 12 months ago, or over a year ago, or had
+withdrawal problems such as shaky hands, throwing up, having trouble
+sitting still, or sleeping in the past month, 2 to 12 months ago, or
+over a year ago, or used any alcohol or other drugs to stop being sick
+or avoid withdrawal problems in the past month, 2 to 12 months ago, or
+over a year ago." (37786-4001-Codebook.pdf p. 1846)</li>
+<li>W7 to W8: narrowed [model tag]: The new-cohort branch (ever used two
+or more substances) was dropped, and an ASK specification was added,
+leaving only past-12-month multi-substance users with the symptom
+conditions. New text: "Adult respondents who have used two or more
+substances in the past 12 months or in the past 12 months as of their
+last completed interview and kept using alcohol or other drugs even
+though it was causing social problems, leading to fights, or getting
+them into trouble with other people in the past month, 2 to 12 months
+ago, or over a year ago, or their use of alcohol or other drugs reduced
+their involvement with activities at work, school, home, or social
+events in the past month, 2 to 12 months ago, or over a year ago, or
+spent a lot of time using or recovering from alcohol or other drugs in
+the past month, 2 to 12 months ago, or over a year ago, or had
+withdrawal problems such as shaky hands, throwing up, having trouble
+sitting still, or sleeping in the past month, 2 to 12 months ago, or
+over a year ago, or used any alcohol or other drugs to stop being sick
+or avoid withdrawal problems in the past month, 2 to 12 months ago, or
+over a year ago. ASK Specification: IF R08_PASTUSE_COUNT &gt;= 2 AND
+(R08_AX0193 = 1, 2, 3 OR R08_AX0172 = 1, 2, 3 OR R08_AX0173 = 1, 2, 3 OR
+R08_AX0174 = 1, 2, 3 OR R08_AX0194 = 1, 2, 3)." (36498-8001-Codebook.pdf
+p. 1956)</li>
+<li>W7.5 to W8 (special collection): broadened [model tag]: The 18-22
+age restriction was dropped; an ASK specification restating the same
+conditions was added. New text: "Adult respondents who have used two or
+more substances in the past 12 months or in the past 12 months as of
+their last completed interview and kept using alcohol or other drugs
+even though it was causing social problems, leading to fights, or
+getting them into trouble with other people in the past month, 2 to 12
+months ago, or over a year ago, or their use of alcohol or other drugs
+reduced their involvement with activities at work, school, home, or
+social events in the past month, 2 to 12 months ago, or over a year ago,
+or spent a lot of time using or recovering from alcohol or other drugs
+in the past month, 2 to 12 months ago, or over a year ago, or had
+withdrawal problems such as shaky hands, throwing up, having trouble
+sitting still, or sleeping in the past month, 2 to 12 months ago, or
+over a year ago, or used any alcohol or other drugs to stop being sick
+or avoid withdrawal problems in the past month, 2 to 12 months ago, or
+over a year ago. ASK Specification: IF R08_PASTUSE_COUNT &gt;= 2 AND
+(R08_AX0193 = 1, 2, 3 OR R08_AX0172 = 1, 2, 3 OR R08_AX0173 = 1, 2, 3 OR
+R08_AX0174 = 1, 2, 3 OR R08_AX0194 = 1, 2, 3)." (36498-8001-Codebook.pdf
+p. 1956)</li>
+</ul></li>
+<li><strong>adult AX0193</strong> (Last time you spent a lot of time
+using or recovering from alcohol or other drugs). Wave 1: "Respondents
+who report ever using alcohol or ever using drugs ((VALID AGE REPORTED
+IN R01_AX0074 OR R01_AX0270&gt;0) OR R01_AX0085=1 OR R01_AG9105=1 OR
+R01_AX0089_01=1 OR R01_AX0089_02=1 OR R01_AX0220_01=1 OR R01_AX0220_02=1
+OR R01_AX0220_03=1)." (36498-1001-Codebook.pdf p. 999)
+<ul>
+<li>W1 to W2: wording_only [model tag]: Same ever used alcohol or drugs
+condition; variable codes replaced by plain wording and adult label. New
+text: "Adult respondents who report ever using alcohol or ever using
+drugs." (36498-2001-Codebook.pdf p. 1548)</li>
+<li>W5 to W5.5 (special collection): narrowed [model tag]: Respondents
+who ever used alcohol or drugs were restricted from all adults to adult
+teen respondents. New text: "Adult teen respondents who report ever
+using alcohol or ever using drugs." (37786-2001-Codebook.pdf p.
+1523)</li>
+<li>W5 to W6: redefined [model tag]: Condition changed from ever using
+alcohol or drugs to using alcohol or drugs in the past 12 months
+(including as of last interview). New text: "Adult respondents who have
+used alcohol or drugs in the past 12 months or had used alcohol or drugs
+in the past 12 months as of their last completed interview."
+(36498-6001-Codebook.pdf p. 1667)</li>
+<li>W5.5 to W6 (special collection): redefined [model tag]: Condition
+changed from ever using alcohol or drugs to use in the past 12 months
+(including as of last interview), a different time window that is
+neither clearly narrower nor broader. New text: "Adult respondents who
+have used alcohol or drugs in the past 12 months or had used alcohol or
+drugs in the past 12 months as of their last completed interview."
+(36498-6001-Codebook.pdf p. 1667)</li>
+<li>W6 to W7: broadened [model tag]: Added new cohort adults who report
+ever using alcohol or ever using drugs, beyond past-12-month use. New
+text: "Continuing and aged-up adult respondents who have used alcohol or
+drugs in the past 12 months or had used alcohol or drugs in the past 12
+months as of their last completed interview, or new cohort adult
+respondents who report ever using alcohol or ever using drugs."
+(36498-7001-Codebook.pdf p. 1981)</li>
+<li>W7 to W7.5 (special collection): narrowed [model tag]: The new
+cohort branch (ever using alcohol or drugs) was removed, leaving adults
+aged 18-22 with past-12-month alcohol or drug use. New text: "Adult
+18-22 year old respondents who have used alcohol or drugs in the past 12
+months or had used alcohol or drugs in the past 12 months as of their
+last completed interview." (37786-4001-Codebook.pdf p. 1843)</li>
+<li>W7 to W8: narrowed [model tag]: The new-cohort branch (ever used
+alcohol or drugs) was dropped, so only adults with past-12-month use
+(current or as of last interview) remain. New text: "Adult respondents
+who have used alcohol or drugs in the past 12 months or had used alcohol
+or drugs in the past 12 months as of their last completed interview."
+(36498-8001-Codebook.pdf p. 1954)</li>
+<li>W7.5 to W8 (special collection): broadened [model tag]: The 18-22
+year old age restriction was removed; the alcohol or drug use conditions
+are unchanged. New text: "Adult respondents who have used alcohol or
+drugs in the past 12 months or had used alcohol or drugs in the past 12
+months as of their last completed interview." (36498-8001-Codebook.pdf
+p. 1954)</li>
+</ul></li>
+<li><strong>adult AX0194</strong> (Last time you used any alcohol or
+other drugs to stop being sick or avoid withdrawal problems When was the
+last time that...). Wave 1: "Respondents who report ever using alcohol
+or ever using drugs ((VALID AGE REPORTED IN R01_AX0074 OR
+R01_AX0270&gt;0) OR R01_AX0085=1 OR R01_AG9105=1 OR R01_AX0089_01=1 OR
+R01_AX0089_02=1 OR R01_AX0220_01=1 OR R01_AX0220_02=1 OR
+R01_AX0220_03=1))." (36498-1001-Codebook.pdf p. 1002)
+<ul>
+<li>W1 to W2: wording_only [model tag]: Same ever used alcohol or drugs
+condition; variable codes replaced by plain wording and adult label. New
+text: "Adult respondents who report ever using alcohol or ever using
+drugs." (36498-2001-Codebook.pdf p. 1550)</li>
+<li>W5 to W5.5 (special collection): narrowed [model tag]: Respondents
+who ever used alcohol or drugs were restricted from all adults to adult
+teen respondents. New text: "Adult teen respondents who report ever
+using alcohol or ever using drugs." (37786-2001-Codebook.pdf p.
+1524)</li>
+<li>W5 to W6: redefined [model tag]: Condition changed from ever using
+alcohol or drugs to using alcohol or drugs in the past 12 months
+(including as of last interview). New text: "Adult respondents who have
+used alcohol or drugs in the past 12 months or had used alcohol or drugs
+in the past 12 months as of their last completed interview."
+(36498-6001-Codebook.pdf p. 1669)</li>
+<li>W5.5 to W6 (special collection): redefined [model tag]: Condition
+changed from ever using alcohol or drugs to use in the past 12 months
+(including as of last interview), a different time window that is
+neither clearly narrower nor broader. New text: "Adult respondents who
+have used alcohol or drugs in the past 12 months or had used alcohol or
+drugs in the past 12 months as of their last completed interview."
+(36498-6001-Codebook.pdf p. 1669)</li>
+<li>W6 to W7: broadened [model tag]: Added new cohort adults who report
+ever using alcohol or ever using drugs, beyond past-12-month use. New
+text: "Continuing and aged-up adult respondents who have used alcohol or
+drugs in the past 12 months or had used alcohol or drugs in the past 12
+months as of their last completed interview, or new cohort adult
+respondents who report ever using alcohol or ever using drugs."
+(36498-7001-Codebook.pdf p. 1982)</li>
+<li>W7 to W7.5 (special collection): narrowed [model tag]: The new
+cohort branch (ever using alcohol or drugs) was removed, leaving adults
+aged 18-22 with past-12-month alcohol or drug use. New text: "Adult
+18-22 year old respondents who have used alcohol or drugs in the past 12
+months or had used alcohol or drugs in the past 12 months as of their
+last completed interview." (37786-4001-Codebook.pdf p. 1845)</li>
+<li>W7 to W8: narrowed [model tag]: The new-cohort branch (ever used
+alcohol or drugs) was dropped, so only adults with past-12-month use
+(current or as of last interview) remain. New text: "Adult respondents
+who have used alcohol or drugs in the past 12 months or had used alcohol
+or drugs in the past 12 months as of their last completed interview."
+(36498-8001-Codebook.pdf p. 1955)</li>
+<li>W7.5 to W8 (special collection): broadened [model tag]: The 18-22
+year old age restriction was removed; the alcohol or drug use conditions
+are unchanged. New text: "Adult respondents who have used alcohol or
+drugs in the past 12 months or had used alcohol or drugs in the past 12
+months as of their last completed interview." (36498-8001-Codebook.pdf
+p. 1955)</li>
+</ul></li>
+<li><strong>adult AX0303</strong> (Consumed any alcoholic drinks during
+most recent pregnancy). Wave 1: "Female respondents who have been
+pregnant (R01_AX0134=1) and who have ever used alcohol (R01_AX0084=1)."
+(36498-1001-Codebook.pdf p. 1013)
+<ul>
+<li>W1 to W2: mixed [model tag]: Pregnancy changed from ever pregnant to
+currently or past-12-month pregnant under age 50 and alcohol use from
+ever to past 12 months (narrower), while adding currently pregnant. New
+text: "Adult respondents who are female and less than 50 years old and
+are currently pregnant or were pregnant in the past 12 months, and have
+used alcohol in the past 12 months." (36498-2001-Codebook.pdf p.
+1563)</li>
+</ul></li>
+<li><strong>adult AX0340</strong> (During the 3 months before your
+pregnancy, number of alcoholic drinks you had in an average week). Wave
+3: "Adult female respondents who are less than 50 years old and are
+currently pregnant or have been pregnant in the past 12 months or were
+pregnant as of their last completed interview." (36498-3001-Codebook.pdf
+p. 1518)
+<ul>
+<li>W3 to W4: mixed [model tag]: New cohort females under 50 who have
+ever been pregnant are added (broadened) while continuing respondents
+get a restructured pregnancy condition; the change is neither purely
+wider nor narrower. New text: "New cohort adult female respondents who
+are less than 50 years old and have ever been pregnant, or continuing
+and aged-up adult female respondents who are less than 50 years old and
+have been pregnant in the past 12 months and are now pregnant or not
+currently pregnant or have not been pregnant in the past 12 months and
+were pregnant as of their last completed interview."
+(36498-4001-Codebook.pdf p. 1364)</li>
+<li>W4 to W5: narrowed [model tag]: New cohort women who were ever
+pregnant are no longer eligible; only those currently pregnant, pregnant
+in the past 12 months, or pregnant at last interview remain. New text:
+"Adult female respondents who are less than 50 years old and are
+currently pregnant or have been pregnant in the past 12 months or were
+pregnant as of their last completed interview." (36498-5001-Codebook.pdf
+p. 1506)</li>
+<li>W5 to W5.5 (special collection): redefined [model tag]: The age
+condition changed from females under 50 to adult teen females, with the
+pregnancy condition unchanged. New text: "Adult teen female respondents
+who are currently pregnant or have been pregnant in the past 12 months
+or were pregnant as of their last completed interview."
+(37786-2001-Codebook.pdf p. 1467)</li>
+<li>W5 to W6: broadened [model tag]: Added continuing females 50 or
+older who were pregnant as of their last interview. New text: "Adult
+female respondents who are less than 50 years old and are currently
+pregnant or have been pregnant in the past 12 months or were pregnant as
+of their last completed interview, or Continuing adult female
+respondents who are 50 years old or older and were pregnant as of their
+last completed interview." (36498-6001-Codebook.pdf p. 1563)</li>
+<li>W5.5 to W6 (special collection): broadened [model tag]: The universe
+expanded from adult teen females to adult females under 50 with the same
+pregnancy condition, plus continuing females 50+ pregnant at last
+interview. New text: "Adult female respondents who are less than 50
+years old and are currently pregnant or have been pregnant in the past
+12 months or were pregnant as of their last completed interview, or
+Continuing adult female respondents who are 50 years old or older and
+were pregnant as of their last completed interview."
+(36498-6001-Codebook.pdf p. 1563)</li>
+<li>W6 to W7: longitudinal_routing [model tag]: Added aged-up
+respondents to the under-50 group and a new cohort branch of women who
+have ever been pregnant, which are panel-design changes. New text:
+"Continuing and aged-up adult female respondents who are less than 50
+years old and are currently pregnant or have been pregnant in the past
+12 months or were pregnant as of their last completed interview, or
+Continuing adult female respondents who are 50 years old or older and
+were pregnant as of their last completed interview, or New cohort adult
+female respondents who have ever been pregnant."
+(36498-7001-Codebook.pdf p. 1863)</li>
+<li>W7 to W7.5 (special collection): narrowed [model tag]: The universe
+was restricted from all continuing, aged-up and new cohort adult women
+to only 18-22 year old women who are or recently were pregnant. New
+text: "Adult 18-22 year old female respondents who are currently
+pregnant or have been pregnant in the past 12 months or were pregnant as
+of their last completed interview." (37786-4001-Codebook.pdf p.
+1720)</li>
+<li>W7 to W8: longitudinal_routing [model tag]: Cohort-specific branches
+were collapsed into a single condition for adult females currently or
+recently pregnant or pregnant at last interview. New text: "Adult female
+respondents who are currently pregnant or have been pregnant in the past
+12 months or were pregnant as of their last completed interview."
+(36498-8001-Codebook.pdf p. 1846)</li>
+<li>W7.5 to W8 (special collection): broadened [model tag]: The 18-22
+age restriction was dropped, so all adult female respondents who are or
+were recently pregnant are eligible. New text: "Adult female respondents
+who are currently pregnant or have been pregnant in the past 12 months
+or were pregnant as of their last completed interview."
+(36498-8001-Codebook.pdf p. 1846)</li>
+</ul></li>
+<li><strong>adult AX0341</strong> (During the last 3 months of your
+pregnancy, number of alcoholic drinks you had in an average week). Wave
+3: "Adult female respondents who are less than 50 years old and are
+currently pregnant or have been pregnant in the past 12 months or were
+pregnant as of their last completed interview." (36498-3001-Codebook.pdf
+p. 1518)
+<ul>
+<li>W3 to W4: mixed [model tag]: New cohort females under 50 who have
+ever been pregnant are added (broadened) while continuing respondents
+get a restructured pregnancy condition; the change is neither purely
+wider nor narrower. New text: "New cohort adult female respondents who
+are less than 50 years old and have ever been pregnant, or continuing
+and aged-up adult female respondents who are less than 50 years old and
+have been pregnant in the past 12 months and are now pregnant or not
+currently pregnant or have not been pregnant in the past 12 months and
+were pregnant as of their last completed interview."
+(36498-4001-Codebook.pdf p. 1365)</li>
+<li>W4 to W5: narrowed [model tag]: New cohort women who were ever
+pregnant are no longer eligible; only those currently pregnant, pregnant
+in the past 12 months, or pregnant at last interview remain. New text:
+"Adult female respondents who are less than 50 years old and are
+currently pregnant or have been pregnant in the past 12 months or were
+pregnant as of their last completed interview." (36498-5001-Codebook.pdf
+p. 1507)</li>
+<li>W5 to W5.5 (special collection): redefined [model tag]: The age
+condition changed from females under 50 to adult teen females, with the
+pregnancy condition unchanged. New text: "Adult teen female respondents
+who are currently pregnant or have been pregnant in the past 12 months
+or were pregnant as of their last completed interview."
+(37786-2001-Codebook.pdf p. 1468)</li>
+<li>W5 to W6: broadened [model tag]: Added continuing females 50 or
+older who were pregnant as of their last interview. New text: "Adult
+female respondents who are less than 50 years old and are currently
+pregnant or have been pregnant in the past 12 months or were pregnant as
+of their last completed interview, or Continuing adult female
+respondents who are 50 years old or older and were pregnant as of their
+last completed interview." (36498-6001-Codebook.pdf p. 1564)</li>
+<li>W5.5 to W6 (special collection): broadened [model tag]: The universe
+expanded from adult teen females to adult females under 50 with the same
+pregnancy condition, plus continuing females 50+ pregnant at last
+interview. New text: "Adult female respondents who are less than 50
+years old and are currently pregnant or have been pregnant in the past
+12 months or were pregnant as of their last completed interview, or
+Continuing adult female respondents who are 50 years old or older and
+were pregnant as of their last completed interview."
+(36498-6001-Codebook.pdf p. 1564)</li>
+<li>W6 to W7: longitudinal_routing [model tag]: Added aged-up
+respondents to the under-50 group and a new cohort branch of women who
+have ever been pregnant, which are panel-design changes. New text:
+"Continuing and aged-up adult female respondents who are less than 50
+years old and are currently pregnant or have been pregnant in the past
+12 months or were pregnant as of their last completed interview, or
+Continuing adult female respondents who are 50 years old or older and
+were pregnant as of their last completed interview, or New cohort adult
+female respondents who have ever been pregnant."
+(36498-7001-Codebook.pdf p. 1864)</li>
+<li>W7 to W7.5 (special collection): narrowed [model tag]: The universe
+was restricted from all continuing, aged-up and new cohort adult women
+to only 18-22 year old women who are or recently were pregnant. New
+text: "Adult 18-22 year old female respondents who are currently
+pregnant or have been pregnant in the past 12 months or were pregnant as
+of their last completed interview." (37786-4001-Codebook.pdf p.
+1721)</li>
+<li>W7 to W8: longitudinal_routing [model tag]: Cohort-specific branches
+were collapsed into a single condition for adult females currently or
+recently pregnant or pregnant at last interview. New text: "Adult female
+respondents who are currently pregnant or have been pregnant in the past
+12 months or were pregnant as of their last completed interview."
+(36498-8001-Codebook.pdf p. 1847)</li>
+<li>W7.5 to W8 (special collection): broadened [model tag]: The 18-22
+age restriction was dropped, so all adult female respondents who are or
+were recently pregnant are eligible. New text: "Adult female respondents
+who are currently pregnant or have been pregnant in the past 12 months
+or were pregnant as of their last completed interview."
+(36498-8001-Codebook.pdf p. 1847)</li>
+</ul></li>
+<li><strong>adult AX0673</strong> (In past 30 days, used alcohol). Wave
+2: "Adult respondents who have used alcohol in the past 12 months."
+(36498-2001-Codebook.pdf p. 1528)
+<ul>
+<li>W3 to W4: longitudinal_routing [model tag]: The later text splits
+alcohol users into continuing/aged-up and new cohort groups, with the
+new cohort requiring having ever used alcohol, which is panel-design
+wording. New text: "Continuing and aged-up adult respondents who have
+used alcohol in the past 12 months, or new cohort adult respondents who
+have ever used alcohol and have used alcohol in the past 12 months."
+(36498-4001-Codebook.pdf p. 1393)</li>
+<li>W4 to W5: longitudinal_routing [model tag]: The continuing/aged-up
+versus new-cohort (ever use) branches were removed, leaving adults with
+past-12-month alcohol use. New text: "Adult respondents who have used
+alcohol in the past 12 months." (36498-5001-Codebook.pdf p. 1532)</li>
+<li>W5 to W5.5 (special collection): narrowed [model tag]: Universe
+restricted from all adult respondents to adult teen respondents who used
+alcohol in the past 12 months. New text: "Adult teen respondents who
+have used alcohol in the past 12 months." (37786-2001-Codebook.pdf p.
+1492)</li>
+<li>W5.5 to W6 (special collection): wording_only [model tag]: Only the
+respondent label changed from 'Adult teen' to 'Adult'; the past-12-month
+alcohol condition is the same. New text: "Adult respondents who have
+used alcohol in the past 12 months." (36498-6001-Codebook.pdf p.
+1608)</li>
+<li>W7 to W7.5 (special collection): narrowed [model tag]: Universe
+restricted from all adult respondents to adult 18-22 year olds who used
+alcohol in the past 12 months. New text: "Adult 18-22 year old
+respondents who have used alcohol in the past 12 months."
+(37786-4001-Codebook.pdf p. 1782)</li>
+<li>W7.5 to W8 (special collection): broadened [model tag]: The 18-22
+year old age restriction was removed, so all adults who used alcohol in
+the past 12 months are eligible. New text: "Adult respondents who have
+used alcohol in the past 12 months." (36498-8001-Codebook.pdf p.
+1894)</li>
+</ul></li>
+<li><strong>adult AX0731</strong> (Close biological or blood relatives
+ever been an alcoholic or problem drinker). Wave 3: "All adult
+respondents." (36498-3001-Codebook.pdf p. 1582)
+<ul>
+<li>W5 to W5.5 (special collection): redefined [model tag]: All adult
+respondents became adult teen respondents, a different age-defined group
+rather than a clear subset. New text: "All adult teen respondents."
+(37786-2001-Codebook.pdf p. 1542)</li>
+<li>W5.5 to W6 (special collection): redefined [model tag]: Adult teen
+respondents became all adult respondents, a different age-defined group.
+New text: "All adult respondents." (36498-6001-Codebook.pdf p.
+1604)</li>
+<li>W7 to W7.5 (special collection): narrowed [model tag]: All adults
+became only adults aged 18-22. New text: "All adult 18-22 year old
+respondents." (37786-4001-Codebook.pdf p. 1760)</li>
+<li>W7.5 to W8 (special collection): broadened [model tag]: The 18-22
+age restriction was removed so all adult respondents are eligible. New
+text: "All adult respondents." (36498-8001-Codebook.pdf p. 1890)</li>
+</ul></li>
+<li><strong>youth YX0075</strong> (In past 30 days, number of days drank
+one or more alcoholic beverages). Wave 1: "Respondents who have ever
+used alcohol (VALID AGE REPORTED IN R01_YX0074 OR R01_YX0270 &gt; 0) and
+have used alcohol in the past 30 days (R01_YX0073 = 1)."
+(36498-1002-Codebook.pdf p. 669)
+<ul>
+<li>W1 to W2: longitudinal_routing [model tag]: New baseline youth use
+ever-use while continuing youth use past-12-month alcohol use,
+reflecting panel design, plus past-30-day use. New text: "New baseline
+youth respondents who have ever used alcohol or continuing youth
+respondents who have used alcohol in the past 12 months, and have used
+alcohol in the past 30 days." (36498-2002-Codebook.pdf p. 954)</li>
+<li>W2 to W3: narrowed [model tag]: The past 30 day alcohol use
+condition now applies to both cohorts, restructured so it clearly
+applies to each group; the same eligible population results. New text:
+"New baseline youth respondents who have ever used alcohol and have used
+alcohol in the past 30 days, or continuing youth respondents who have
+used alcohol in the past 12 months and have used alcohol in the past 30
+days." (36498-3002-Codebook.pdf p. 995)</li>
+<li>W3 to W4: narrowed [model tag]: New baseline youth now must also
+have used alcohol in the past 12 months, in addition to past 30 days.
+New text: "New baseline youth respondents who have ever used alcohol and
+have used alcohol in the past 12 months and have used alcohol in the
+past 30 days, or continuing youth respondents who have used alcohol in
+the past 12 months and have used alcohol in the past 30 days."
+(36498-4002-Codebook.pdf p. 920)</li>
+<li>W5 to W6: broadened [model tag]: Removed the 'ever used alcohol'
+condition for new baseline youth and merged the cohorts into all youth
+with past 12 month and past 30 day alcohol use. New text: "Youth
+respondents who have used alcohol in the past 12 months and have used
+alcohol in the past 30 days." (36498-6002-Codebook.pdf p. 1186)</li>
+<li>W5.5 to W6 (special collection): broadened [model tag]: Removed the
+'ever used alcohol' condition for new baseline youth and merged the
+cohorts into all youth with past 12 month and past 30 day alcohol use.
+New text: "Youth respondents who have used alcohol in the past 12 months
+and have used alcohol in the past 30 days." (36498-6002-Codebook.pdf p.
+1186)</li>
+</ul></li>
+<li><strong>youth YX0076</strong> (In past 30 days, number of drinks
+usually consumed on days drank). Wave 1: "Respondents who have used
+alcohol one or more days in the past 30 days (R01_YX0075 != 0)."
+(36498-1002-Codebook.pdf p. 670)
+<ul>
+<li>W1 to W2: narrowed [model tag]: Added requirements of ever alcohol
+use for new baseline youth or past 12 month use for continuing youth, in
+addition to past 30 day use. New text: "New baseline youth respondents
+who have ever used alcohol or continuing youth respondents who have used
+alcohol in the past 12 months, and have used alcohol in the past 30 days
+and have had an alcoholic drink on one or more of the past 30 days."
+(36498-2002-Codebook.pdf p. 955)</li>
+<li>W2 to W3: wording_only [model tag]: Same conditions restructured for
+each cohort, with a variable-based routing logic added that does not
+change the described population. New text: "New baseline youth
+respondents who have ever used alcohol and have used alcohol in the past
+30 days and have had an alcoholic drink on one or more of the past 30
+days, or continuing youth respondents who have used alcohol in the past
+12 months and have used alcohol in the past 30 days and have had an
+alcoholic drink on one or more of the past 30 days. IF ((R03_YOUTHTYPE =
+2 AND R03_YX0084_NB = 1 AND R03_YX0673 = 1 AND R03_YX0075 &gt; 0) OR
+(R03_YOUTHTYPE = 1 AND R03_YX0084_12M = 1 AND R03_YX0673 = 1 AND
+R03_YX0075 &gt; 0)) AND R03_YX0076 != -8, -7 AND R03_YX0076 &gt; 30."
+(36498-3002-Codebook.pdf p. 996)</li>
+<li>W3 to W4: mixed [model tag]: Later requires past 12 month alcohol
+use for new baseline youth (narrowed) and drops the earlier routing
+logic on YX0076 &gt; 30 (broadened). New text: "New baseline youth
+respondents who have ever used alcohol and have used alcohol in the past
+12 months and have used alcohol in the past 30 days and have had an
+alcoholic drink on one or more of the past 30 days, or continuing youth
+respondents who have used alcohol in the past 12 months and have used
+alcohol in the past 30 days and have had an alcoholic drink on one or
+more of the past 30 days." (36498-4002-Codebook.pdf p. 921)</li>
+<li>W5 to W6: mixed [model tag]: Dropped the new baseline/continuing
+split and 'ever used alcohol' (broader), and added those who did not
+know or refused the number of drinking days in the past 30 days
+(broader), so everything broadened. New text: "Youth respondents who
+have used alcohol in the past 12 months and have used alcohol in the
+past 30 days and had an alcoholic drink on one or more of the past 30
+days or did not know or refused to report on how many of the last 30
+days they had one or more alcoholic drinks." (36498-6002-Codebook.pdf p.
+1187)</li>
+<li>W5.5 to W6 (special collection): mixed [model tag]: Dropped the new
+baseline/continuing split and 'ever used alcohol' (broader), and added
+those who did not know or refused the number of drinking days in the
+past 30 days (broader), so everything broadened. New text: "Youth
+respondents who have used alcohol in the past 12 months and have used
+alcohol in the past 30 days and had an alcoholic drink on one or more of
+the past 30 days or did not know or refused to report on how many of the
+last 30 days they had one or more alcoholic drinks."
+(36498-6002-Codebook.pdf p. 1187)</li>
+</ul></li>
+<li><strong>youth YX0077_NB</strong> (At the age you first started
+drinking, did you also smoke cigarettes or use any other tobacco or
+nicotine products). Wave 2: "New baseline youth respondents who have
+ever used alcohol and have ever used tobacco, and whose age of first
+tobacco use precedes age of first alcohol use." (36498-2002-Codebook.pdf
+p. 952)
+<ul>
+<li>W3 to W4: wording_only [model tag]: Only a comma was removed; the
+conditions are the same. New text: "New baseline youth respondents who
+have ever used alcohol and have ever used tobacco and whose age of first
+tobacco use precedes age of first alcohol use." (36498-4002-Codebook.pdf
+p. 918)</li>
+<li>W4 to W5: wording_only [model tag]: Only the order of the 'ever used
+alcohol' and 'ever used tobacco' clauses was swapped. New text: "New
+baseline youth respondents who have ever used tobacco and have ever used
+alcohol and whose age of first tobacco use precedes age of first alcohol
+use." (36498-5002-Codebook.pdf p. 1039)</li>
+<li>W4.5 to W5 (special collection): wording_only [model tag]: Only the
+order of the 'ever used alcohol' and 'ever used tobacco' clauses was
+swapped. New text: "New baseline youth respondents who have ever used
+tobacco and have ever used alcohol and whose age of first tobacco use
+precedes age of first alcohol use." (36498-5002-Codebook.pdf p.
+1039)</li>
+<li>W5 to W6: broadened [model tag]: Alcohol condition changed from ever
+used alcohol to used alcohol in the past 12 months or ever used alcohol,
+which loosens the condition. New text: "New baseline youth respondents
+who have ever used tobacco and have used alcohol in the past 12 months
+or have ever used alcohol and whose age of first tobacco use precedes
+age of first alcohol use." (36498-6002-Codebook.pdf p. 1185)</li>
+<li>W5.5 to W6 (special collection): broadened [model tag]: Alcohol
+condition changed from ever used alcohol to used alcohol in the past 12
+months or ever used alcohol, which loosens the condition. New text: "New
+baseline youth respondents who have ever used tobacco and have used
+alcohol in the past 12 months or have ever used alcohol and whose age of
+first tobacco use precedes age of first alcohol use."
+(36498-6002-Codebook.pdf p. 1185)</li>
+</ul></li>
+<li><strong>youth YX0084_12M</strong> (In past 12 months, used alcohol
+at all). Wave 2: "Continuing youth respondents."
+(36498-2002-Codebook.pdf p. 953)
+<ul>
+<li>W3 to W4: broadened [model tag]: New baseline youth who have ever
+used alcohol were added to continuing youth. New text: "New baseline
+youth respondents who have ever used alcohol, or continuing youth
+respondents." (36498-4002-Codebook.pdf p. 919)</li>
+<li>W5 to W6: broadened [model tag]: Dropped the 'ever used alcohol'
+requirement for new baseline youth, so all youth are asked. New text:
+"All youth respondents." (36498-6002-Codebook.pdf p. 1182)</li>
+<li>W5.5 to W6 (special collection): broadened [model tag]: Dropped the
+'ever used alcohol' requirement for new baseline youth, so all youth are
+asked. New text: "All youth respondents." (36498-6002-Codebook.pdf p.
+1182)</li>
+</ul></li>
+<li><strong>youth YX0084_NB</strong> (Ever used alcohol at all). Wave 2:
+"New baseline youth respondents." (36498-2002-Codebook.pdf p. 949)
+<ul>
+<li>W5 to W6: narrowed [model tag]: New baseline youth must now also
+have not used alcohol in the past 12 months or have not known or refused
+to report it. New text: "New baseline youth respondents who have not
+used alcohol in the past 12 months or did not know or refused to report
+whether they used alcohol in the past 12 months.."
+(36498-6002-Codebook.pdf p. 1183)</li>
+<li>W5.5 to W6 (special collection): narrowed [model tag]: New baseline
+youth must now also have not used alcohol in the past 12 months or have
+not known or refused to report it. New text: "New baseline youth
+respondents who have not used alcohol in the past 12 months or did not
+know or refused to report whether they used alcohol in the past 12
+months.." (36498-6002-Codebook.pdf p. 1183)</li>
+</ul></li>
+<li><strong>youth YX0170</strong> (Last time that you used alcohol or
+other drugs weekly or more often). Wave 1: "Respondents who report ever
+using alcohol or ever using drugs ((VALID AGE REPORTED IN R01_YX0074 OR
+R01_YX0270&gt;0) OR R01_YX0085=1 OR R01_YG9105=1 OR R01_YX0089_01=1 OR
+R01_YX0089_02=1 OR R01_YX0220_01=1 OR R01_YX0220_02=1 OR
+R01_YX0220_03=1)." (36498-1002-Codebook.pdf p. 688)
+<ul>
+<li>W1 to W2: wording_only [model tag]: Same ever used alcohol or drugs
+condition for youth; variable codes replaced by plain wording. New text:
+"Youth respondents who have ever used alcohol or have ever used drugs."
+(36498-2002-Codebook.pdf p. 981)</li>
+<li>W2 to W3: wording_only [model tag]: Same eligibility (ever used
+alcohol or ever used drugs); only 'report ever using' phrasing changed.
+New text: "Youth respondents who report ever using alcohol or ever using
+drugs." (36498-3002-Codebook.pdf p. 1024)</li>
+<li>W5 to W6: longitudinal_routing [model tag]: Routing was split by
+cohort: continuing respondents are asked based on past-12-month use
+(including as of last interview), while new baseline respondents keep
+the ever-use condition. New text: "Continuing youth respondents who have
+used alcohol or drugs in the past 12 months or had used alcohol or drugs
+in the past 12 months as of their last completed interview, or new
+baseline youth respondents who have ever used alcohol or ever used
+drugs." (36498-6002-Codebook.pdf p. 1241)</li>
+<li>W5.5 to W6 (special collection): longitudinal_routing [model tag]:
+Routing was split by cohort: continuing respondents are asked based on
+past-12-month use (including as of last interview), while new baseline
+respondents keep the ever-use condition. New text: "Continuing youth
+respondents who have used alcohol or drugs in the past 12 months or had
+used alcohol or drugs in the past 12 months as of their last completed
+interview, or new baseline youth respondents who have ever used alcohol
+or ever used drugs." (36498-6002-Codebook.pdf p. 1241)</li>
+</ul></li>
+<li><strong>youth YX0171</strong> (Last time that you spent a lot of
+time either getting alcohol or other drugs). Wave 1: "Respondents who
+report ever using alcohol or ever using drugs (VALID AGE REPORTED IN
+R01_YX0074 OR R01_YX0270 &gt; 0 OR R01_YX0085 = 1 OR R01_YG9105 = 1 OR
+R01_YX0089_01 = 1 OR R01_YX0089_02 = 1 OR R01_YX0220_01 = 1 OR
+R01_YX0220_02 = 1 OR R01_YX0220_03 = 1)." (36498-1002-Codebook.pdf p.
+695)
+<ul>
+<li>W1 to W2: wording_only [model tag]: Same ever-alcohol/ever-drug
+universe; later text only adds 'Youth' and drops variable-coded
+conditions. New text: "Youth respondents who report ever using alcohol
+or ever using drugs." (36498-2002-Codebook.pdf p. 988)</li>
+<li>W5 to W6: longitudinal_routing [model tag]: Routing was split by
+cohort: continuing respondents are asked based on past-12-month use
+(including as of last interview), while new baseline respondents keep
+the ever-use condition. New text: "Continuing youth respondents who have
+used alcohol or drugs in the past 12 months or had used alcohol or drugs
+in the past 12 months as of their last completed interview, or new
+baseline youth respondents who have ever used alcohol or ever using
+drugs." (36498-6002-Codebook.pdf p. 1253)</li>
+<li>W5.5 to W6 (special collection): longitudinal_routing [model tag]:
+Routing was split by cohort: continuing respondents are asked based on
+past-12-month use (including as of last interview), while new baseline
+respondents keep the ever-use condition. New text: "Continuing youth
+respondents who have used alcohol or drugs in the past 12 months or had
+used alcohol or drugs in the past 12 months as of their last completed
+interview, or new baseline youth respondents who have ever used alcohol
+or ever using drugs." (36498-6002-Codebook.pdf p. 1253)</li>
+</ul></li>
+<li><strong>youth YX0172</strong> (Last time that you kept using alcohol
+or other drugs even though it was causing social problems, leading to
+fights, or getting you into trouble with other people). Wave 1:
+"Respondents who report ever using alcohol or ever using drugs (VALID
+AGE REPORTED IN R01_YX0074 OR R01_YX0270 &gt; 0 OR R01_YX0085 = 1 OR
+R01_YG9105 = 1 OR R01_YX0089_01 = 1 OR R01_YX0089_02 = 1 OR
+R01_YX0220_01 = 1 OR R01_YX0220_02 = 1 OR R01_YX0220_03 = 1)."
+(36498-1002-Codebook.pdf p. 696)
+<ul>
+<li>W1 to W2: wording_only [model tag]: Same ever-alcohol/ever-drug
+universe; later text only adds 'Youth' and drops variable-coded
+conditions. New text: "Youth respondents who report ever using alcohol
+or ever using drugs." (36498-2002-Codebook.pdf p. 989)</li>
+<li>W5 to W6: longitudinal_routing [model tag]: Routing was split by
+cohort: continuing respondents are asked based on past-12-month use
+(including as of last interview), while new baseline respondents keep
+the ever-use condition. New text: "Continuing youth respondents who have
+used alcohol or drugs in the past 12 months or had used alcohol or drugs
+in the past 12 months as of their last completed interview, or new
+baseline youth respondents who have ever used alcohol or ever using
+drugs." (36498-6002-Codebook.pdf p. 1254)</li>
+<li>W5.5 to W6 (special collection): longitudinal_routing [model tag]:
+Routing was split by cohort: continuing respondents are asked based on
+past-12-month use (including as of last interview), while new baseline
+respondents keep the ever-use condition. New text: "Continuing youth
+respondents who have used alcohol or drugs in the past 12 months or had
+used alcohol or drugs in the past 12 months as of their last completed
+interview, or new baseline youth respondents who have ever used alcohol
+or ever using drugs." (36498-6002-Codebook.pdf p. 1254)</li>
+</ul></li>
+<li><strong>youth YX0173</strong> (Last time that your use of alcohol or
+other drugs caused you to reduce your involvement in activities at work,
+school, home or social events). Wave 1: "Respondents who report ever
+using alcohol or ever using drugs (VALID AGE REPORTED IN R01_YX0074 OR
+R01_YX0270 &gt; 0 OR R01_YX0085 = 1 OR R01_YG9105 = 1 OR R01_YX0089_01 =
+1 OR R01_YX0089_02 = 1 OR R01_YX0220_01 = 1 OR R01_YX0220_02 = 1 OR
+R01_YX0220_03 = 1)." (36498-1002-Codebook.pdf p. 697)
+<ul>
+<li>W1 to W2: wording_only [model tag]: Same ever-alcohol/ever-drug
+universe; later text only adds 'Youth' and drops variable-coded
+conditions. New text: "Youth respondents who report ever using alcohol
+or ever using drugs." (36498-2002-Codebook.pdf p. 990)</li>
+<li>W5 to W6: longitudinal_routing [model tag]: Routing was split by
+cohort: continuing respondents are asked based on past-12-month use
+(including as of last interview), while new baseline respondents keep
+the ever-use condition. New text: "Continuing youth respondents who have
+used alcohol or drugs in the past 12 months or had used alcohol or drugs
+in the past 12 months as of their last completed interview, or new
+baseline youth respondents who have ever used alcohol or ever using
+drugs." (36498-6002-Codebook.pdf p. 1255)</li>
+<li>W5.5 to W6 (special collection): longitudinal_routing [model tag]:
+Routing was split by cohort: continuing respondents are asked based on
+past-12-month use (including as of last interview), while new baseline
+respondents keep the ever-use condition. New text: "Continuing youth
+respondents who have used alcohol or drugs in the past 12 months or had
+used alcohol or drugs in the past 12 months as of their last completed
+interview, or new baseline youth respondents who have ever used alcohol
+or ever using drugs." (36498-6002-Codebook.pdf p. 1255)</li>
+</ul></li>
+<li><strong>youth YX0174</strong> (Last time that you had withdrawal
+problems). Wave 1: "Respondents who report ever using alcohol or ever
+using drugs (VALID AGE REPORTED IN R01_YX0074 OR R01_YX0270 &gt; 0 OR
+R01_YX0085 = 1 OR R01_YG9105 = 1 OR R01_YX0089_01 = 1 OR R01_YX0089_02 =
+1 OR R01_YX0220_01 = 1 OR R01_YX0220_02 = 1 OR R01_YX0220_03 = 1)."
+(36498-1002-Codebook.pdf p. 697)
+<ul>
+<li>W1 to W2: wording_only [model tag]: Same ever-alcohol/ever-drug
+universe; later text only adds 'Youth' and drops variable-coded
+conditions. New text: "Youth respondents who report ever using alcohol
+or ever using drugs." (36498-2002-Codebook.pdf p. 991)</li>
+<li>W5 to W6: longitudinal_routing [model tag]: Routing was split by
+cohort: continuing respondents are asked based on past-12-month use
+(including as of last interview), while new baseline respondents keep
+the ever-use condition. New text: "Continuing youth respondents who have
+used alcohol or drugs in the past 12 months or had used alcohol or drugs
+in the past 12 months as of their last completed interview, or new
+baseline youth respondents who have ever used alcohol or ever using
+drugs." (36498-6002-Codebook.pdf p. 1257)</li>
+<li>W5.5 to W6 (special collection): longitudinal_routing [model tag]:
+Routing was split by cohort: continuing respondents are asked based on
+past-12-month use (including as of last interview), while new baseline
+respondents keep the ever-use condition. New text: "Continuing youth
+respondents who have used alcohol or drugs in the past 12 months or had
+used alcohol or drugs in the past 12 months as of their last completed
+interview, or new baseline youth respondents who have ever used alcohol
+or ever using drugs." (36498-6002-Codebook.pdf p. 1257)</li>
+</ul></li>
+<li><strong>youth YX0175_01</strong> (Substance used weekly or more
+often: Alcohol). Wave 1: "All respondents who used alcohol or other
+drugs weekly or more often (R01_YX0170 = 1,2,3) AND report ever using
+two or more substances (TWO OR MORE SELECTED IN (VALID AGE REPORTED IN
+R01_YX0074 OR R01_YX0270 &gt; 0 OR R01_YX0085 = 1 OR R01_YG9105 = 1 OR
+R01_YX0089_01 = 1 OR R01_YX0089_02 = 1 OR R01_YX0220_01 = 1 OR
+R01_YX0220_02 = 1 OR R01_YX0220_03 = 1)." (36498-1002-Codebook.pdf p.
+688)
+<ul>
+<li>W1 to W2: mixed [model tag]: Restricted to youth and specified
+weekly use timeframes (past month, 2-12 months ago, over a year ago),
+with variable-based wording replaced by descriptive wording. New text:
+"Youth respondents who used alcohol or other drugs weekly or more often
+in the past month, 2 to 12 months ago, or over a year ago and report
+ever using two or more substances." (36498-2002-Codebook.pdf p.
+982)</li>
+<li>W4 to W5: wording_only [model tag]: The same two conditions (weekly
+or more substance use and ever using two or more substances) were
+reordered; the eligible population is unchanged. New text: "Youth
+respondents who report ever using two or more substances and used
+alcohol or other drugs weekly or more often in the past month, 2 to 12
+months ago, or over a year ago." (36498-5002-Codebook.pdf p. 1066)</li>
+<li>W4.5 to W5 (special collection): wording_only [model tag]: The same
+two conditions (weekly or more substance use and ever using two or more
+substances) were reordered; the eligible population is unchanged. New
+text: "Youth respondents who report ever using two or more substances
+and used alcohol or other drugs weekly or more often in the past month,
+2 to 12 months ago, or over a year ago." (36498-5002-Codebook.pdf p.
+1066)</li>
+<li>W5 to W6: longitudinal_routing [model tag]: Routing was split by
+cohort: continuing respondents need two or more substances in the past
+12 months (or as of last interview) while new baseline respondents keep
+the ever-use condition. New text: "Continuing youth respondents who used
+alcohol or other drugs weekly or more often in the past month, 2 to 12
+months ago, or over a year ago and reported using two or more substances
+in the past 12 months or in the past 12 months as of their last
+completed interview, or new baseline youth respondents who have ever
+used two or more substances and used alcohol or other drugs weekly or
+more often in the past month, 2 to 12 months ago, or over a year ago."
+(36498-6002-Codebook.pdf p. 1242)</li>
+<li>W5.5 to W6 (special collection): longitudinal_routing [model tag]:
+Routing was split by cohort: continuing respondents need two or more
+substances in the past 12 months (or as of last interview) while new
+baseline respondents keep the ever-use condition. New text: "Continuing
+youth respondents who used alcohol or other drugs weekly or more often
+in the past month, 2 to 12 months ago, or over a year ago and reported
+using two or more substances in the past 12 months or in the past 12
+months as of their last completed interview, or new baseline youth
+respondents who have ever used two or more substances and used alcohol
+or other drugs weekly or more often in the past month, 2 to 12 months
+ago, or over a year ago." (36498-6002-Codebook.pdf p. 1242)</li>
+</ul></li>
+<li><strong>youth YX0176_01</strong> (Substance that caused some
+problems for you: Alcohol). Wave 1: "Respondents who indicated alcohol
+or drugs caused problems for them (R01_YX0193 = 1, 2, OR 3 OR R01_YX0172
+= 1, 2, OR 3 OR R01_YX0173 = 1, 2, OR 3 OR R01_YX0174 = 1, 2, OR 3 OR
+R01_YX0194 = 1, 2, OR 3)." (36498-1002-Codebook.pdf p. 699)
+<ul>
+<li>W1 to W2: narrowed [model tag]: Added requirement of having used two
+or more substances to the problem-behavior condition, now for youth
+respondents. New text: "Youth respondents who have used two or more
+substances and kept using alcohol or other drugs even though it was
+causing social problems, leading to fights, or getting them into trouble
+with other people in the past month, 2 to 12 months ago, or over a year
+ago, or their use of alcohol or other drugs reduced their involvement
+with activities at work, school, home, or social events in the past
+month, 2 to 12 months ago, or over a year ago, or spent a lot of time
+using or recovering from alcohol or other drugs in the past month, 2 to
+12 months ago, or over a year ago, or had withdrawal problems such as
+shaky hands, throwing up, having trouble sitting still or sleeping in
+the past month, 2 to 12 months ago, or over a year ago, or used any
+alcohol or other drugs to stop being sick or avoid withdrawal problems
+in the past month, 2 to 12 months ago, or over a year ago."
+(36498-2002-Codebook.pdf p. 993)</li>
+<li>W4 to W5: wording_only [model tag]: Only wording changed ('have
+used' became 'report ever using' two or more substances, plus a comma
+added); the eligible population is the same. New text: "Youth
+respondents who report ever using two or more substances and kept using
+alcohol or other drugs even though it was causing social problems,
+leading to fights, or getting them into trouble with other people in the
+past month, 2 to 12 months ago, or over a year ago, or their use of
+alcohol or other drugs reduced their involvement with activities at
+work, school, home, or social events in the past month, 2 to 12 months
+ago, or over a year ago, or spent a lot of time using or recovering from
+alcohol or other drugs in the past month, 2 to 12 months ago, or over a
+year ago, or had withdrawal problems such as shaky hands, throwing up,
+having trouble sitting still, or sleeping in the past month, 2 to 12
+months ago, or over a year ago, or used any alcohol or other drugs to
+stop being sick or avoid withdrawal problems in the past month, 2 to 12
+months ago, or over a year ago." (36498-5002-Codebook.pdf p. 1077)</li>
+<li>W4.5 to W5 (special collection): wording_only [model tag]: Only
+wording changed ('have used' became 'report ever using' two or more
+substances, plus a comma added); the eligible population is the same.
+New text: "Youth respondents who report ever using two or more
+substances and kept using alcohol or other drugs even though it was
+causing social problems, leading to fights, or getting them into trouble
+with other people in the past month, 2 to 12 months ago, or over a year
+ago, or their use of alcohol or other drugs reduced their involvement
+with activities at work, school, home, or social events in the past
+month, 2 to 12 months ago, or over a year ago, or spent a lot of time
+using or recovering from alcohol or other drugs in the past month, 2 to
+12 months ago, or over a year ago, or had withdrawal problems such as
+shaky hands, throwing up, having trouble sitting still, or sleeping in
+the past month, 2 to 12 months ago, or over a year ago, or used any
+alcohol or other drugs to stop being sick or avoid withdrawal problems
+in the past month, 2 to 12 months ago, or over a year ago."
+(36498-5002-Codebook.pdf p. 1077)</li>
+<li>W5 to W6: longitudinal_routing [model tag]: Routing was split by
+cohort: continuing respondents need two or more substances in the past
+12 months (or as of last interview) while new baseline respondents keep
+the ever-use condition. New text: "Continuing youth respondents who have
+used two or more substances in the past 12 months or in the past 12
+months as of their last completed interview and kept using alcohol or
+other drugs even though it was causing social problems, leading to
+fights, or getting them into trouble with other people in the past
+month, 2 to 12 months ago, or over a year ago, or their use of alcohol
+or other drugs reduced their involvement with activities at work,
+school, home, or social events in the past month, 2 to 12 months ago, or
+over a year ago, or spent a lot of time using or recovering from alcohol
+or other drugs in the past month, 2 to 12 months ago, or over a year
+ago, or had withdrawal problems such as shaky hands, throwing up, having
+trouble sitting still, or sleeping in the past month, 2 to 12 months
+ago, or over a year ago, or used any alcohol or other drugs to stop
+being sick or avoid withdrawal problems in the past month, 2 to 12
+months ago, or over a year ago, or new baseline youth respondents who
+have ever used two or more substances and kept using alcohol or other
+drugs even though it was causing social problems, leading to fights, or
+getting them into trouble with other people in the past month, 2 to 12
+months ago, or over a year ago, or their use of alcohol or other drugs
+reduced their involvement with activities at work, school, home, or
+social events in the past month, 2 to 12 months ago, or over a year ago,
+or spent a lot of time using or recovering from alcohol or other drugs
+in the past month, 2 to 12 months ago, or over a year ago, or had
+withdrawal problems such as shaky hands, throwing up, having trouble
+sitting still, or sleeping in the past month, 2 to 12 months ago, or
+over a year ago, or used any alcohol or other drugs to stop being sick
+or avoid withdrawal problems in the past month, 2 to 12 months ago, or
+over a year ago." (36498-6002-Codebook.pdf p. 1258)</li>
+<li>W5.5 to W6 (special collection): longitudinal_routing [model tag]:
+Routing was split by cohort: continuing respondents need two or more
+substances in the past 12 months (or as of last interview) while new
+baseline respondents keep the ever-use condition. New text: "Continuing
+youth respondents who have used two or more substances in the past 12
+months or in the past 12 months as of their last completed interview and
+kept using alcohol or other drugs even though it was causing social
+problems, leading to fights, or getting them into trouble with other
+people in the past month, 2 to 12 months ago, or over a year ago, or
+their use of alcohol or other drugs reduced their involvement with
+activities at work, school, home, or social events in the past month, 2
+to 12 months ago, or over a year ago, or spent a lot of time using or
+recovering from alcohol or other drugs in the past month, 2 to 12 months
+ago, or over a year ago, or had withdrawal problems such as shaky hands,
+throwing up, having trouble sitting still, or sleeping in the past
+month, 2 to 12 months ago, or over a year ago, or used any alcohol or
+other drugs to stop being sick or avoid withdrawal problems in the past
+month, 2 to 12 months ago, or over a year ago, or new baseline youth
+respondents who have ever used two or more substances and kept using
+alcohol or other drugs even though it was causing social problems,
+leading to fights, or getting them into trouble with other people in the
+past month, 2 to 12 months ago, or over a year ago, or their use of
+alcohol or other drugs reduced their involvement with activities at
+work, school, home, or social events in the past month, 2 to 12 months
+ago, or over a year ago, or spent a lot of time using or recovering from
+alcohol or other drugs in the past month, 2 to 12 months ago, or over a
+year ago, or had withdrawal problems such as shaky hands, throwing up,
+having trouble sitting still, or sleeping in the past month, 2 to 12
+months ago, or over a year ago, or used any alcohol or other drugs to
+stop being sick or avoid withdrawal problems in the past month, 2 to 12
+months ago, or over a year ago." (36498-6002-Codebook.pdf p. 1258)</li>
+</ul></li>
+<li><strong>youth YX0193</strong> (Last time that you spent a lot of
+time using or recovering from alcohol or other drugs). Wave 1:
+"Respondents who report ever using alcohol or ever using drugs (VALID
+AGE REPORTED IN R01_YX0074 OR R01_YX0270 &gt; 0 OR R01_YX0085 = 1 OR
+R01_YG9105 = 1 OR R01_YX0089_01 = 1 OR R01_YX0089_02 = 1 OR
+R01_YX0220_01 = 1 OR R01_YX0220_02 = 1 OR R01_YX0220_03 = 1)."
+(36498-1002-Codebook.pdf p. 695)
+<ul>
+<li>W1 to W2: wording_only [model tag]: Same ever-alcohol/ever-drug
+universe; later text only adds 'Youth' and drops variable-coded
+conditions. New text: "Youth respondents who report ever using alcohol
+or ever using drugs." (36498-2002-Codebook.pdf p. 990)</li>
+<li>W5 to W6: longitudinal_routing [model tag]: Routing was split by
+cohort: continuing respondents are asked based on past-12-month use
+(including as of last interview), while new baseline respondents keep
+the ever-use condition. New text: "Continuing youth respondents who have
+used alcohol or drugs in the past 12 months or had used alcohol or drugs
+in the past 12 months as of their last completed interview, or new
+baseline youth respondents who have ever used alcohol or ever using
+drugs." (36498-6002-Codebook.pdf p. 1256)</li>
+<li>W5.5 to W6 (special collection): longitudinal_routing [model tag]:
+Routing was split by cohort: continuing respondents are asked based on
+past-12-month use (including as of last interview), while new baseline
+respondents keep the ever-use condition. New text: "Continuing youth
+respondents who have used alcohol or drugs in the past 12 months or had
+used alcohol or drugs in the past 12 months as of their last completed
+interview, or new baseline youth respondents who have ever used alcohol
+or ever using drugs." (36498-6002-Codebook.pdf p. 1256)</li>
+</ul></li>
+<li><strong>youth YX0194</strong> (Last time that you used alcohol or
+other drugs to stop being sick or avoid withdrawal problems). Wave 1:
+"Respondents who report ever using alcohol or ever using drugs (VALID
+AGE REPORTED IN R01_YX0074 OR R01_YX0270 &gt; 0) OR R01_YX0085 = 1 OR
+R01_YG9105 = 1 OR R01_YX0089_01 = 1 OR R01_YX0089_02 = 1 OR
+R01_YX0220_01 = 1 OR R01_YX0220_02 = 1 OR R01_YX0220_03 = 1)."
+(36498-1002-Codebook.pdf p. 698)
+<ul>
+<li>W1 to W2: wording_only [model tag]: Same ever-alcohol/ever-drug
+universe; later text just labels respondents as youth and drops variable
+codes. New text: "Youth respondents who report ever using alcohol or
+ever using drugs." (36498-2002-Codebook.pdf p. 992)</li>
+<li>W5 to W6: longitudinal_routing [model tag]: Routing was split by
+cohort: continuing respondents are asked based on past-12-month use
+(including as of last interview), while new baseline respondents keep
+the ever-use condition. New text: "Continuing youth respondents who have
+used alcohol or drugs in the past 12 months or had used alcohol or drugs
+in the past 12 months as of their last completed interview, or new
+baseline youth respondents who have ever used alcohol or ever using
+drugs." (36498-6002-Codebook.pdf p. 1257)</li>
+<li>W5.5 to W6 (special collection): longitudinal_routing [model tag]:
+Routing was split by cohort: continuing respondents are asked based on
+past-12-month use (including as of last interview), while new baseline
+respondents keep the ever-use condition. New text: "Continuing youth
+respondents who have used alcohol or drugs in the past 12 months or had
+used alcohol or drugs in the past 12 months as of their last completed
+interview, or new baseline youth respondents who have ever used alcohol
+or ever using drugs." (36498-6002-Codebook.pdf p. 1257)</li>
+</ul></li>
+<li><strong>youth YX0673</strong> (In past 30 days, used alcohol). Wave
+2: "New baseline youth respondents who have ever used alcohol or
+continuing youth respondents who have used alcohol in the past 12
+months." (36498-2002-Codebook.pdf p. 954)
+<ul>
+<li>W2 to W3: wording_only [model tag]: Only a comma was added; the
+conditions are the same. New text: "New baseline youth respondents who
+have ever used alcohol, or continuing youth respondents who have used
+alcohol in the past 12 months." (36498-3002-Codebook.pdf p. 994)</li>
+<li>W3 to W4: narrowed [model tag]: New baseline youth must now also
+have used alcohol in the past 12 months, not just ever used alcohol. New
+text: "New baseline youth respondents who have ever used alcohol and
+have used alcohol in the past 12 months, or continuing youth respondents
+who have used alcohol in the past 12 months." (36498-4002-Codebook.pdf
+p. 920)</li>
+<li>W5 to W6: broadened [model tag]: Dropped the 'ever used alcohol'
+requirement for new baseline youth, so all youth with past 12 month
+alcohol use are asked. New text: "Youth respondents who have used
+alcohol in the past 12 months." (36498-6002-Codebook.pdf p. 1185)</li>
+<li>W5.5 to W6 (special collection): broadened [model tag]: Dropped the
+'ever used alcohol' requirement for new baseline youth, so all youth
+with past 12 month alcohol use are asked. New text: "Youth respondents
+who have used alcohol in the past 12 months." (36498-6002-Codebook.pdf
+p. 1185)</li>
+</ul></li>
+</ul>
+<p>Items whose skip pattern text is the same in every wave asked (after
+normalizing case, spacing and wave prefixes):</p>
+<table>
+<thead>
+<tr>
+<th>survey</th>
+<th>stem</th>
+<th>label</th>
+<th>first wave</th>
+<th>ASK text</th>
+<th>codebook</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>adult</td>
+<td>AX0073</td>
+<td>How long since last used alcohol</td>
+<td>1</td>
+<td>Respondents who have ever used alcohol (R01_AX0084 = 1 AND (VALID
+AGE IN R01_AX0074 OR R01_AX0270&gt;0)).</td>
+<td>36498-1001-Codebook.pdf p. 973</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0077</td>
+<td>At age when first started drinking alcohol, also smoked cigarettes /
+used other tobacco products</td>
+<td>1</td>
+<td>Ever tobacco users (R01_EVER_USER_TOBACCO = 1) if onset of tobacco
+use precedes onset of alcohol use (age in AC1006 or AE1006 or AG1006 or
+AP1006 or AH1006 or AS1006 or AD1006 &lt; age in AX0074).</td>
+<td>36498-1001-Codebook.pdf p. 972</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0084</td>
+<td>Ever used alcohol</td>
+<td>1</td>
+<td>All respondents.</td>
+<td>36498-1001-Codebook.pdf p. 969</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0731</td>
+<td>Close biological or blood relatives ever been an alcoholic or
+problem drinker</td>
+<td>3</td>
+<td>All adult respondents.</td>
+<td>36498-3001-Codebook.pdf p. 1582</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_AX0074</td>
+<td>DERIVED - Age range when had your first alcoholic drink, other than
+small tastes or sips (6 levels)</td>
+<td>1</td>
+<td></td>
+<td>36498-1001-Codebook.pdf p. 971</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_AX0074_RS</td>
+<td>DERIVED - Age group when first alcoholic drink was consumed, other
+than small tastes or sips (6 levels)</td>
+<td>4</td>
+<td></td>
+<td>36498-4001-Codebook.pdf p. 1391</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_AX0086</td>
+<td>DERIVED - Age range when you first drank alcohol at all, counting
+small tastes or sips (6 levels)</td>
+<td>1</td>
+<td></td>
+<td>36498-1001-Codebook.pdf p. 970</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_AX0086_RS</td>
+<td>DERIVED - Age group when you first drank alcohol at all, counting
+small tastes or sips (6 levels)</td>
+<td>4</td>
+<td></td>
+<td>36498-4001-Codebook.pdf p. 1390</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YH1131_06</td>
+<td>In past 30 days, smoked shisha or hookah tobacco flavored to taste
+like: An alcoholic drink</td>
+<td>2</td>
+<td>Youth respondents who are past 30 day hookah smokers and have smoked
+flavored shisha or hookah tobacco in the past 30 days.</td>
+<td>36498-2002-Codebook.pdf p. 462</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0073</td>
+<td>How long since last used alcohol</td>
+<td>1</td>
+<td>Respondents who have ever used alcohol (VALID AGE REPORTED IN
+R01_YX0074 OR R01_YX0270 &gt; 0).</td>
+<td>36498-1002-Codebook.pdf p. 668</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0077</td>
+<td>At the age you first started drinking, did you also smoke cigarettes
+or use any other tobacco products</td>
+<td>1</td>
+<td>Respondents who have ever used any tobacco products in their
+lifetime (R01_EVER_USE_TOB = 1) where the onset of tobacco use precedes
+onset of alcohol use (age in R01_YC1006 or R01_YE1006 or
+R01_YG1006[TC/CL/FC] or R01_YP1006 or R01_YH1006 or R01_YS1006[SM/SU] or
+R01_YD1006 or R01_YB1006[BD/KK] &lt; age in R01_YX0074).</td>
+<td>36498-1002-Codebook.pdf p. 668</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0084</td>
+<td>Ever used alcohol at all</td>
+<td>1</td>
+<td>All respondents.</td>
+<td>36498-1002-Codebook.pdf p. 665</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_YX0074</td>
+<td>DERIVED - Age range when had first alcoholic drink, other than small
+tastes or sips (3 levels)</td>
+<td>1</td>
+<td></td>
+<td>36498-1002-Codebook.pdf p. 667</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_YX0074_NB</td>
+<td>DERIVED - Age range when had first alcoholic drink, other than small
+tastes or sips (3 levels)</td>
+<td>2</td>
+<td></td>
+<td>36498-2002-Codebook.pdf p. 951</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_YX0086</td>
+<td>DERIVED - Age range when first drank alcohol at all, counting small
+tastes or sips (3 levels)</td>
+<td>1</td>
+<td></td>
+<td>36498-1002-Codebook.pdf p. 666</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>Y_YX0086_NB</td>
+<td>DERIVED - Age range when first drank alcohol at all, counting small
+tastes or sips (3 levels)</td>
+<td>2</td>
+<td></td>
+<td>36498-2002-Codebook.pdf p. 950</td>
+</tr>
+<tr>
+<td>parent</td>
+<td>PX0225_02</td>
+<td>Youth's close biological relatives ever been an alcoholic or problem
+drinker</td>
+<td>5</td>
+<td>All parent/guardian respondents of all youth respondents.</td>
+<td>36498-5002-Codebook.pdf p. 58</td>
+</tr>
+<tr>
+<td>parent</td>
+<td>PX0731</td>
+<td>Youth's close biological relatives have ever been an alcoholic or
+problem drinker</td>
+<td>3</td>
+<td>All parent/guardian respondents of all youth respondents.</td>
+<td>36498-3002-Codebook.pdf p. 53</td>
+</tr>
+</tbody>
+</table>
+<h2
+id="skip-errors-and-data-errors-noted-in-the-annotated-instruments">Skip
+errors and data errors noted in the annotated instruments</h2>
+<p>A skip error (<code>**</code> after the variable name) means the
+instrument routed some respondents incorrectly, so they have missing
+data for the item; a data error (<code>***</code>) means missing or
+wrong data for some respondents for other reasons. The note text is the
+instrument's; a note belongs to the instrument block, so when a block
+covers several variables it may concern only those it names.</p>
+<ul>
+<li><strong>adult AX0077</strong> W1 (skip error): INSTRUMENT ERROR:
+This item was skipped incorrectly by respondents who answered R01_AX0074
+as don’t know or refused. (36498-1001-Questionnaire.pdf p. 416)</li>
+<li><strong>adult AX0170</strong> W2 (skip error + data error): **SKIP
+ERROR: R02_EVER_USER_ALC was not set correctly for respondents who
+reported using small sips of alcohol. R02_EVER_USER_MJ was not set
+correctly for respondents who reported smoking marijuana in a hookah
+(R02_AH9031 = 1). The incorrect setting of those data collection
+variables also caused this item to be skipped incorrectly. The error was
+not corrected during Wave 2 Data Collection. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable.
+(36498-2001-Questionnaire.pdf p. 591)</li>
+<li><strong>adult AX0170</strong> W3 (data error): ***DATA ERROR: Some
+respondents have missing data (-9) for this variable.
+(36498-3001-Questionnaire.pdf p. 843)</li>
+<li><strong>adult AX0170</strong> W6 (data error): ***DATA ERROR: Some
+respondents have missing data (-9) for this variable.
+(36498-6001-Questionnaire-English.pdf p. 1053)</li>
+<li><strong>adult AX0171</strong> W2 (skip error + data error): **SKIP
+ERROR: R02_EVER_USER_ALC was not set correctly for respondents who
+reported using small sips of alcohol. R02_EVER_USER_MJ was not set
+correctly for respondents who reported smoking marijuana in a hookah
+(R02_AH9031 = 1). The incorrect setting of those data collection
+variables also caused this item to be skipped incorrectly. The error was
+not corrected during Wave 2 Data Collection. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable.
+(36498-2001-Questionnaire.pdf p. 594)</li>
+<li><strong>adult AX0171</strong> W3 (data error): ***DATA ERROR: Some
+respondents have missing data (-9) for this variable.
+(36498-3001-Questionnaire.pdf p. 845)</li>
+<li><strong>adult AX0171</strong> W6 (data error): ***DATA ERROR: Some
+respondents have missing data (-9) for this variable.
+(36498-6001-Questionnaire-English.pdf p. 1055)</li>
+<li><strong>adult AX0172</strong> W2 (skip error + data error): **SKIP
+ERROR: R02_EVER_USER_ALC was not set correctly for respondents who
+reported using small sips of alcohol. R02_EVER_USER_MJ was not set
+correctly for respondents who reported smoking marijuana in a hookah
+(R02_AH9031 = 1). The incorrect setting of those data collection
+variables also caused this item to be skipped incorrectly. The error was
+not corrected during Wave 2 Data Collection. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable.
+(36498-2001-Questionnaire.pdf p. 594)</li>
+<li><strong>adult AX0172</strong> W3 (data error): ***DATA ERROR: Some
+respondents have missing data (-9) for this variable.
+(36498-3001-Questionnaire.pdf p. 845)</li>
+<li><strong>adult AX0172</strong> W6 (data error): ***DATA ERROR: Some
+respondents have missing data (-9) for this variable.
+(36498-6001-Questionnaire-English.pdf p. 1055)</li>
+<li><strong>adult AX0173</strong> W2 (skip error + data error): **SKIP
+ERROR: R02_EVER_USER_ALC was not set correctly for respondents who
+reported using small sips of alcohol. R02_EVER_USER_MJ was not set
+correctly for respondents who reported smoking marijuana in a hookah
+(R02_AH9031 = 1). The incorrect setting of those data collection
+variables also caused this item to be skipped incorrectly. The error was
+not corrected during Wave 2 Data Collection. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable.
+(36498-2001-Questionnaire.pdf p. 595)</li>
+<li><strong>adult AX0173</strong> W3 (data error): ***DATA ERROR: Some
+respondents have missing data (-9) for this variable.
+(36498-3001-Questionnaire.pdf p. 846)</li>
+<li><strong>adult AX0173</strong> W6 (data error): ***DATA ERROR: Some
+respondents have missing data (-9) for this variable.
+(36498-6001-Questionnaire-English.pdf p. 1056)</li>
+<li><strong>adult AX0174</strong> W2 (skip error + data error): **SKIP
+ERROR: R02_EVER_USER_ALC was not set correctly for respondents who
+reported using small sips of alcohol. R02_EVER_USER_MJ was not set
+correctly for respondents who reported smoking marijuana in a hookah
+(R02_AH9031 = 1). The incorrect setting of those data collection
+variables also caused this item to be skipped incorrectly. The error was
+not corrected during Wave 2 Data Collection. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable.
+(36498-2001-Questionnaire.pdf p. 596)</li>
+<li><strong>adult AX0174</strong> W3 (data error): ***DATA ERROR: Some
+respondents have missing data (-9) for this variable.
+(36498-3001-Questionnaire.pdf p. 847)</li>
+<li><strong>adult AX0174</strong> W6 (data error): ***DATA ERROR: Some
+respondents have missing data (-9) for this variable.
+(36498-6001-Questionnaire-English.pdf p. 1057)</li>
+<li><strong>adult AX0175_01</strong> W1 (skip error): INSTRUMENT ERROR:
+These items were skipped incorrectly for respondents who used alcohol or
+other drugs weekly or more often and reported ever using two or more
+substances ((R01_AX0170 = 1, 2, OR 3) AND (TWO OR MORE IN
+((R01_AX0074&gt;0 OR R01_AX0270&gt;0) OR (R01_AX0085=1 OR R01_AG9105=1)
+OR R01_AX0089_01=1 OR R01_AX0089_02=1 OR R01_AX0220_01=1 OR
+R01_AX0220_02=1 OR R01_AX0220_03=1))). The error was corrected during
+Wave 1 Data Collection on 01/31/2014. (36498-1001-Questionnaire.pdf p.
+426)</li>
+<li><strong>adult AX0175_01</strong> W2 (skip error + data error):
+**SKIP ERROR: R02_EVER_USER_ALC was not set correctly for respondents
+who reported using small sips of alcohol. R02_EVER_USER_MJ was not set
+correctly for respondents who reported smoking marijuana in a hookah
+(R02_AH9031 = 1). The incorrect setting of those data collection
+variables also caused this item to be skipped incorrectly. The error was
+not corrected during Wave 2 Data Collection. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable.
+(36498-2001-Questionnaire.pdf p. 593)</li>
+<li><strong>adult AX0175_01</strong> W3 (data error): ***DATA ERROR:
+Some respondents have missing data (-9) for this variable.
+(36498-3001-Questionnaire.pdf p. 844)</li>
+<li><strong>adult AX0176_01</strong> W2 (skip error + data error):
+**SKIP ERROR: R02_EVER_USER_ALC was not set correctly for respondents
+who reported using small sips of alcohol. R02_EVER_USER_MJ was not set
+correctly for respondents who reported smoking marijuana in a hookah
+(R02_AH9031 = 1). The incorrect setting of those data collection
+variables also caused this item to be skipped incorrectly. The error was
+not corrected during Wave 2 Data Collection. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable.
+(36498-2001-Questionnaire.pdf p. 598)</li>
+<li><strong>adult AX0176_01</strong> W3 (data error): ***DATA ERROR:
+Some respondents have missing data (-9) for this variable.
+(36498-3001-Questionnaire.pdf p. 849)</li>
+<li><strong>adult AX0193</strong> W2 (skip error + data error): **SKIP
+ERROR: R02_EVER_USER_ALC was not set correctly for respondents who
+reported using small sips of alcohol. R02_EVER_USER_MJ was not set
+correctly for respondents who reported smoking marijuana in a hookah
+(R02_AH9031 = 1). The incorrect setting of those data collection
+variables also caused this item to be skipped incorrectly. The error was
+not corrected during Wave 2 Data Collection. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable.
+(36498-2001-Questionnaire.pdf p. 595)</li>
+<li><strong>adult AX0193</strong> W3 (data error): ***DATA ERROR: Some
+respondents have missing data (-9) for this variable.
+(36498-3001-Questionnaire.pdf p. 846)</li>
+<li><strong>adult AX0193</strong> W6 (data error): ***DATA ERROR: Some
+respondents have missing data (-9) for this variable.
+(36498-6001-Questionnaire-English.pdf p. 1056)</li>
+<li><strong>adult AX0194</strong> W2 (skip error + data error): **SKIP
+ERROR: R02_EVER_USER_ALC was not set correctly for respondents who
+reported using small sips of alcohol. R02_EVER_USER_MJ was not set
+correctly for respondents who reported smoking marijuana in a hookah
+(R02_AH9031 = 1). The incorrect setting of those data collection
+variables also caused this item to be skipped incorrectly. The error was
+not corrected during Wave 2 Data Collection. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable.
+(36498-2001-Questionnaire.pdf p. 597)</li>
+<li><strong>adult AX0194</strong> W3 (data error): ***DATA ERROR: Some
+respondents have missing data (-9) for this variable.
+(36498-3001-Questionnaire.pdf p. 847)</li>
+<li><strong>adult AX0194</strong> W6 (data error): ***DATA ERROR: Some
+respondents have missing data (-9) for this variable.
+(36498-6001-Questionnaire-English.pdf p. 1057)</li>
+<li><strong>adult AX0340</strong> W3 (skip error): **SKIP ERROR: This
+item was skipped incorrectly by respondents who were pregnant during
+their W2 interview (R02_PREGNANT = 1) and are 50 years old or older
+(R03R_A_AGE &gt;= 50). The error was not corrected during Wave 3 Data
+Collection. (36498-3001-Questionnaire.pdf p. 804)</li>
+<li><strong>adult AX0340</strong> W7 (skip error): **SKIP ERROR: This
+item was skipped incorrectly by some respondents who were new cohort
+adults and 50 years old or older. This issue was fixed in a field update
+on 02/03/2022. Wave 7 (36498-7001-Questionnaire-English.pdf p.
+1001)</li>
+<li><strong>adult AX0341</strong> W3 (skip error): **SKIP ERROR: This
+item was skipped incorrectly by respondents who were pregnant during
+their W2 interview (R02_PREGNANT = 1) and are 50 years old or older
+(R03R_A_AGE &gt;= 50). The error was not corrected during Wave 3 Data
+Collection. (36498-3001-Questionnaire.pdf p. 805)</li>
+<li><strong>adult AX0341</strong> W7 (skip error): **SKIP ERROR: This
+item was skipped incorrectly by some respondents who were new cohort
+adults and 50 years old or older. This issue was fixed in a field update
+on 02/03/2022. Wave 7 (36498-7001-Questionnaire-English.pdf p.
+1002)</li>
+<li><strong>youth YX0077</strong> W1 (skip error): INSTRUMENT ERROR:
+R01_EVER_USE_TOB was not correctly set to 1 unless R01_PASTYEAR_TOB was
+also set to 1. The incorrect setting of that variable also caused this
+item to be skipped incorrectly. The error was corrected during Wave 1
+Data Collection on 06/17/2014. (36498-1002-Questionnaire.pdf p.
+237)</li>
+<li><strong>youth YX0084_12M</strong> W3 (data error): ***DATA ERROR:
+Some respondents have missing data (-9) for this variable.
+(36498-3002-Questionnaire.pdf p. 419)</li>
+<li><strong>youth YX0084_NB</strong> W3 (data error): ***DATA ERROR:
+Some respondents have missing data (-9) for this variable.
+(36498-3002-Questionnaire.pdf p. 415)</li>
+<li><strong>youth YX0170</strong> W2 (skip error): **SKIP ERROR: The
+definition of R02_EVER_USER_ALC was edited after Wave 2 Data Collection
+was completed to include respondents who reported having small sips or
+tastes of alcohol in Wave 1 or Wave 2. Values in R02_SUBSTANCE_COUNT
+were also revised to account for changes in R02_EVER_USER_ALC. These
+changes caused R02_YX0170 to be skipped incorrectly.
+(36498-2002-Questionnaire.pdf p. 388)</li>
+<li><strong>youth YX0170</strong> W3 (skip error + data error): **SKIP
+ERROR: The definition of R02_EVER_USER_ALC was edited after Wave 2 Data
+Collection was completed to include respondents who reported having
+small sips or tastes of alcohol in Wave 1 or Wave 2. Changes in the
+preload R02_EVER_USER_ALC resulted in new values for R03_EVER_USER_ALC.
+These changes caused this item to be skipped incorrectly. The error was
+not corrected during Wave 3 Data Collection. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable.
+(36498-3002-Questionnaire.pdf p. 437)</li>
+<li><strong>youth YX0171</strong> W2 (skip error): **SKIP ERROR: The
+definition of R02_EVER_USER_ALC was edited after Wave 2 Data Collection
+was completed to include respondents who reported having small sips or
+tastes of alcohol in Wave 1 or Wave 2. Values in R02_SUBSTANCE_COUNT
+were also revised to account for changes in R02_EVER_USER_ALC. These
+changes caused R02_YX0171 to be skipped incorrectly.
+(36498-2002-Questionnaire.pdf p. 389)</li>
+<li><strong>youth YX0171</strong> W3 (skip error + data error): **SKIP
+ERROR: The definition of R02_EVER_USER_ALC was edited after Wave 2 Data
+Collection was completed to include respondents who reported having
+small sips or tastes of alcohol in Wave 1 or Wave 2. Changes in the
+preload R02_EVER_USER_ALC resulted in new values for R03_EVER_USER_ALC.
+These changes caused this item to be skipped incorrectly. The error was
+not corrected during Wave 3 Data Collection. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable.
+(36498-3002-Questionnaire.pdf p. 439)</li>
+<li><strong>youth YX0172</strong> W2 (skip error): **SKIP ERROR: The
+definition of R02_EVER_USER_ALC was edited after Wave 2 Data Collection
+was completed to include respondents who reported having small sips or
+tastes of alcohol in Wave 1 or Wave 2. Values in R02_SUBSTANCE_COUNT
+were also revised to account for changes in R02_EVER_USER_ALC. These
+changes caused R02_YX0172 to be skipped incorrectly.
+(36498-2002-Questionnaire.pdf p. 390)</li>
+<li><strong>youth YX0172</strong> W3 (skip error + data error): **SKIP
+ERROR: The definition of R02_EVER_USER_ALC was edited after Wave 2 Data
+Collection was completed to include respondents who reported having
+small sips or tastes of alcohol in Wave 1 or Wave 2. Changes in the
+preload R02_EVER_USER_ALC resulted in new values for R03_EVER_USER_ALC.
+These changes caused this item to be skipped incorrectly. The error was
+not corrected during Wave 3 Data Collection. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable.
+(36498-3002-Questionnaire.pdf p. 439)</li>
+<li><strong>youth YX0173</strong> W2 (skip error): **SKIP ERROR: The
+definition of R02_EVER_USER_ALC was edited after Wave 2 Data Collection
+was completed to include respondents who reported having small sips or
+tastes of alcohol in Wave 1 or Wave 2. Values in R02_SUBSTANCE_COUNT
+were also revised to account for changes in R02_EVER_USER_ALC. These
+changes caused R02_YX0173 to be skipped incorrectly.
+(36498-2002-Questionnaire.pdf p. 390)</li>
+<li><strong>youth YX0173</strong> W3 (skip error + data error): **SKIP
+ERROR: The definition of R02_EVER_USER_ALC was edited after Wave 2 Data
+Collection was completed to include respondents who reported having
+small sips or tastes of alcohol in Wave 1 or Wave 2. Changes in the
+preload R02_EVER_USER_ALC resulted in new values for R03_EVER_USER_ALC.
+These changes caused this item to be skipped incorrectly. The error was
+not corrected during Wave 3 Data Collection. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable.
+(36498-3002-Questionnaire.pdf p. 440)</li>
+<li><strong>youth YX0174</strong> W2 (skip error): **SKIP ERROR: The
+definition of R02_EVER_USER_ALC was edited after Wave 2 Data Collection
+was completed to include respondents who reported having small sips or
+tastes of alcohol in Wave 1 or Wave 2. Values in R02_SUBSTANCE_COUNT
+were also revised to account for changes in R02_EVER_USER_ALC. These
+changes caused R02_YX0174 to be skipped incorrectly.
+(36498-2002-Questionnaire.pdf p. 391)</li>
+<li><strong>youth YX0174</strong> W3 (skip error + data error): **SKIP
+ERROR: The definition of R02_EVER_USER_ALC was edited after Wave 2 Data
+Collection was completed to include respondents who reported having
+small sips or tastes of alcohol in Wave 1 or Wave 2. Changes in the
+preload R02_EVER_USER_ALC resulted in new values for R03_EVER_USER_ALC.
+These changes caused this item to be skipped incorrectly. The error was
+not corrected during Wave 3 Data Collection. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable.
+(36498-3002-Questionnaire.pdf p. 441)</li>
+<li><strong>youth YX0175_01</strong> W2 (skip error): **SKIP ERROR: The
+definition of R02_EVER_USER_ALC was edited after Wave 2 Data Collection
+was completed to include respondents who reported having small sips or
+tastes of alcohol in Wave 1 or Wave 2. Values in R02_SUBSTANCE_COUNT
+were also revised to account for changes in R02_EVER_USER_ALC. These
+changes caused R02_YX0175_01 through R02_YX0175_07 to be skipped
+incorrectly. (36498-2002-Questionnaire.pdf p. 389)</li>
+<li><strong>youth YX0175_01</strong> W3 (skip error + data error):
+**SKIP ERROR: The definition of R02_EVER_USER_ALC was edited after Wave
+2 Data Collection was completed to include respondents who reported
+having small sips or tastes of alcohol in Wave 1 or Wave 2. Changes in
+the preload R02_EVER_USER_ALC resulted in new values for
+R03_EVER_USER_ALC. These changes caused this item to be skipped
+incorrectly. The error was not corrected during Wave 3 Data Collection.
+***DATA ERROR: Some respondents have missing data (-9) for this
+variable. (36498-3002-Questionnaire.pdf p. 438)</li>
+<li><strong>youth YX0176_01</strong> W2 (skip error): **SKIP ERROR: The
+definition of R02_EVER_USER_ALC was edited after Wave 2 Data Collection
+was completed to include respondents who reported having small sips or
+tastes of alcohol in Wave 1 or Wave 2. Values in R02_SUBSTANCE_COUNT
+were also revised to account for changes in R02_EVER_USER_ALC. These
+changes caused R02_YX0176_01 through R02_YX0176_07 to be skipped
+incorrectly. ADDITIONAL DEMOGRAPHICS (36498-2002-Questionnaire.pdf p.
+393)</li>
+<li><strong>youth YX0193</strong> W2 (skip error): **SKIP ERROR: The
+definition of R02_EVER_USER_ALC was edited after Wave 2 Data Collection
+was completed to include respondents who reported having small sips or
+tastes of alcohol in Wave 1 or Wave 2. Values in R02_SUBSTANCE_COUNT
+were also revised to account for changes in R02_EVER_USER_ALC. These
+changes caused R02_YX0193 to be skipped incorrectly.
+(36498-2002-Questionnaire.pdf p. 391)</li>
+<li><strong>youth YX0193</strong> W3 (skip error + data error): **SKIP
+ERROR: The definition of R02_EVER_USER_ALC was edited after Wave 2 Data
+Collection was completed to include respondents who reported having
+small sips or tastes of alcohol in Wave 1 or Wave 2. Changes in the
+preload R02_EVER_USER_ALC resulted in new values for R03_EVER_USER_ALC.
+These changes caused this item to be skipped incorrectly. The error was
+not corrected during Wave 3 Data Collection. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable.
+(36498-3002-Questionnaire.pdf p. 440)</li>
+<li><strong>youth YX0194</strong> W2 (skip error): **SKIP ERROR: The
+definition of R02_EVER_USER_ALC was edited after Wave 2 Data Collection
+was completed to include respondents who reported having small sips or
+tastes of alcohol in Wave 1 or Wave 2. Values in R02_SUBSTANCE_COUNT
+were also revised to account for changes in R02_EVER_USER_ALC. These
+changes caused R02_YX0194 to be skipped incorrectly.
+(36498-2002-Questionnaire.pdf p. 392)</li>
+<li><strong>youth YX0194</strong> W3 (skip error + data error): **SKIP
+ERROR: The definition of R02_EVER_USER_ALC was edited after Wave 2 Data
+Collection was completed to include respondents who reported having
+small sips or tastes of alcohol in Wave 1 or Wave 2. Changes in the
+preload R02_EVER_USER_ALC resulted in new values for R03_EVER_USER_ALC.
+These changes caused this item to be skipped incorrectly. The error was
+not corrected during Wave 3 Data Collection. ***DATA ERROR: Some
+respondents have missing data (-9) for this variable.
+(36498-3002-Questionnaire.pdf p. 441)</li>
+</ul>
+</body>
+</html>

@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.10" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>PATH documentation: README.md</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      white-space: pre-wrap;
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+<style>body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;max-width:60rem;margin:0 auto; padding:1rem 1.5rem 3rem;line-height:1.5;color:#1d2433}table{border-collapse:collapse;font-size:.88rem; display:block;overflow-x:auto}th,td{border:1px solid #d6dbe3;padding:3px 7px;text-align:left;vertical-align:top} th{background:#f1f4f8}code{background:#f1f4f8;padding:0 3px;border-radius:3px} pre{background:#f1f4f8;padding:8px;overflow-x:auto}.kbnav{font-size:.85rem;border-bottom:1px solid #d6dbe3; padding-bottom:6px;margin-bottom:1rem}.kbnav a{margin-right:1rem}</style>
+</head>
+<body>
+<div class="kbnav"><a href="../index.html">&larr; PATH documentation explorer</a><a href="README.html">Knowledge base contents</a><a href="README.md">Markdown source</a></div>
+<h1 id="path-study-documentation-knowledge-base">PATH Study
+documentation knowledge base</h1>
+<p>Reference notes on the Population Assessment of Tobacco and Health
+(PATH) Study public-use files, built from the documentation only (no
+microdata). Read this before searching or analyzing the PATH data: it
+says which waves and surveys ask about a topic, under which variable
+names, who was asked (skip patterns), how that changed between waves,
+and what the public-use files leave out.</p>
+<p>Source: ICPSR 36498 (PATH Study public-use files), version V25, and
+ICPSR 37786 (Special Collection public-use files: Waves 4.5, 5.5, 7.5,
+PATH-ATS), version V10; documentation-only bundles. Built on 2026-12-07;
+see README.md for provenance labels.</p>
+<h2 id="provenance-labels">Provenance labels</h2>
+<ul>
+<li>Lines that cite a file and page (e.g.
+<code>36498-7001-Codebook.pdf p. 186</code>) restate the
+documentation.</li>
+<li><code>[model tag]</code>: assigned by a Claude model reading item
+text (product/topic codes, skip-change types and their one-line
+descriptions). Useful for finding items; check the codebook before
+relying on it.</li>
+<li>Facts in study_design.md were extracted by a Claude model with a
+verbatim quote; only facts whose quote was found on the cited page by a
+text search are listed.</li>
+</ul>
+<h2 id="what-is-and-is-not-covered">What is and is not covered</h2>
+<ul>
+<li>Questionnaire data codebooks: Waves 1-8 (ICPSR 36498) and the
+special collections, Waves 4.5, 5.5, and 7.5 and the PATH Adult
+Telephone Survey (ATS; ICPSR 37786; variables prefixed X04_, X05_, X07_,
+and T05_); 106 datasets in all, including weights and ever/never
+reference files.</li>
+<li>Skip-pattern changes are counted along Waves 1-8. Each special
+collection is compared separately with the primary waves before and
+after it (4.5 with 4 and 5; 5.5 and ATS with 5 and 6; 7.5 with 7 and 8);
+those comparisons are listed with the items, marked (special
+collection), and counted separately.</li>
+<li>The annotated instruments (instrument ASK text, skip errors, data
+errors) cover Waves 1-8 only.</li>
+<li>No geography below the national level, and some questionnaire items,
+are withheld from the public-use files; see excluded_and_outliers.md and
+study_design.md (restricted_use).</li>
+</ul>
+<h2 id="naming-conventions">Naming conventions</h2>
+<ul>
+<li>Datasets: <code>DS&lt;wave&gt;&lt;nnn&gt;</code>, e.g. DS7001 = Wave
+7 adult questionnaire data, DS7002 = Wave 7 youth/parent data, DSx503 =
+ever/never reference data (all participants); DSx1xx/x2xx/x3xx are
+weights files (see waves_and_files.md).</li>
+<li>Variables: wave prefix + stem. <code>R07_AA0100NP</code> = Wave 7
+(<code>R07_</code>) item <code>AA0100NP</code>. The stem is the same
+item across waves. Prefixes: <code>R0n_</code> main waves,
+<code>X0n_</code> Waves 4.5/5.5/7.5, <code>T05_</code> PATH-ATS; an
+<code>R</code> after the wave number (<code>R07R_A_...</code>) marks a
+derived variable.</li>
+<li>Stems: first letter A = adult instrument, Y = youth, P = parent; the
+second letter is the section (e.g. C cigarettes, E e-products, G cigars,
+A nicotine pouches/other products in later waves). Check the codebook
+label: section letters are not stable across all waves.</li>
+</ul>
+<h2 id="files">Files</h2>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Contents</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>waves_and_files.md</td>
+<td>Waves, datasets, variable counts, crosswalk notes</td>
+</tr>
+<tr>
+<td>topic_grid.md</td>
+<td>Number of variables per product and per topic domain, by wave and
+survey</td>
+</tr>
+<tr>
+<td>products/<code>.md</td>
+<td>Per product overview: coverage by survey and wave, topic domains,
+brand variables, withheld items</td>
+</tr>
+<tr>
+<td>products/<code>_items.md</td>
+<td>Per product: every item by topic domain (waves, variable name, valid
+N, codebook page)</td>
+</tr>
+<tr>
+<td>products/<code>_skip_patterns.md</td>
+<td>Per product: who was asked each item and how that changed between
+waves</td>
+</tr>
+<tr>
+<td>study_design.md</td>
+<td>Design, weights, linking, response and nonresponse facts with page
+and quote</td>
+</tr>
+<tr>
+<td>skip_patterns.md</td>
+<td>How skip patterns were compared, change counts, and skip and data
+errors noted in the annotated instruments</td>
+</tr>
+<tr>
+<td>brands.md</td>
+<td>Tobacco Brand and Product Guide summary</td>
+</tr>
+<tr>
+<td>excluded_and_outliers.md</td>
+<td>Items withheld from the public-use files, and variables with coded
+outliers</td>
+</tr>
+<tr>
+<td>types_and_flavors.md</td>
+<td>Product types (devices, forms), flavors, flavor groups, which use an
+item refers to, use measures and nicotine attributes, by survey and
+wave</td>
+</tr>
+</tbody>
+</table>
+<h2 id="product-codes">Product codes</h2>
+<table>
+<thead>
+<tr>
+<th>code</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>cigarettes</td>
+<td>manufactured cigarettes</td>
+</tr>
+<tr>
+<td>roll_your_own</td>
+<td>roll-your-own cigarettes or loose tobacco for them</td>
+</tr>
+<tr>
+<td>e_cigarettes</td>
+<td>e-cigarettes, vapes and other electronic nicotine products (incl.
+e-hookah, vape pens, pods)</td>
+</tr>
+<tr>
+<td>traditional_cigars</td>
+<td>traditional/premium cigars</td>
+</tr>
+<tr>
+<td>cigarillos</td>
+<td>cigarillos and little cigars (incl. blunts made from them)</td>
+</tr>
+<tr>
+<td>filtered_cigars</td>
+<td>filtered cigars</td>
+</tr>
+<tr>
+<td>pipe</td>
+<td>pipe tobacco</td>
+</tr>
+<tr>
+<td>hookah</td>
+<td>hookah/waterpipe tobacco</td>
+</tr>
+<tr>
+<td>smokeless</td>
+<td>smokeless tobacco other than snus: moist snuff, dip, spit, chewing
+tobacco</td>
+</tr>
+<tr>
+<td>snus</td>
+<td>snus (including snus pouches)</td>
+</tr>
+<tr>
+<td>nicotine_pouches</td>
+<td>nicotine pouches (tobacco-leaf-free oral pouches such as Zyn, On!,
+Velo)</td>
+</tr>
+<tr>
+<td>dissolvables</td>
+<td>dissolvable tobacco</td>
+</tr>
+<tr>
+<td>heated_tobacco</td>
+<td>heated tobacco products (e.g., IQOS)</td>
+</tr>
+<tr>
+<td>bidis_kreteks</td>
+<td>bidis or kreteks</td>
+</tr>
+<tr>
+<td>nicotine_replacement</td>
+<td>nicotine replacement therapy and cessation medications</td>
+</tr>
+<tr>
+<td>any_tobacco</td>
+<td>tobacco or nicotine products in general, not one product</td>
+</tr>
+<tr>
+<td>marijuana</td>
+<td>marijuana/cannabis (any form)</td>
+</tr>
+<tr>
+<td>alcohol</td>
+<td>alcohol</td>
+</tr>
+<tr>
+<td>other_substances</td>
+<td>other drugs or substances</td>
+</tr>
+<tr>
+<td>none</td>
+<td>no tobacco, nicotine or substance product</td>
+</tr>
+</tbody>
+</table>
+<h2 id="topic-domain-codes">Topic domain codes</h2>
+<table>
+<thead>
+<tr>
+<th>code</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>use_status</td>
+<td>ever/current use, frequency, amount, recency</td>
+</tr>
+<tr>
+<td>initiation</td>
+<td>first use, age or circumstances of first use</td>
+</tr>
+<tr>
+<td>brand</td>
+<td>brand used, usual/regular/favorite brand, brand loyalty</td>
+</tr>
+<tr>
+<td>flavor</td>
+<td>flavors, menthol</td>
+</tr>
+<tr>
+<td>device_product_features</td>
+<td>device type, nicotine strength, packaging, product
+characteristics</td>
+</tr>
+<tr>
+<td>purchase_source</td>
+<td>where or how obtained or bought</td>
+</tr>
+<tr>
+<td>price</td>
+<td>price paid, coupons, discounts, cost</td>
+</tr>
+<tr>
+<td>harm_perception</td>
+<td>perceived harm, risk, relative risk, beliefs</td>
+</tr>
+<tr>
+<td>dependence</td>
+<td>addiction, dependence symptoms, craving, time to first use</td>
+</tr>
+<tr>
+<td>cessation</td>
+<td>quitting, quit attempts, intentions, cessation methods</td>
+</tr>
+<tr>
+<td>product_switching</td>
+<td>switching between products, considering other products, using
+several products (dual or poly use)</td>
+</tr>
+<tr>
+<td>marketing</td>
+<td>advertising, promotions, packaging and marketing exposure</td>
+</tr>
+<tr>
+<td>health_communication</td>
+<td>warning labels, health messages, campaigns</td>
+</tr>
+<tr>
+<td>policy_rules</td>
+<td>policies, rules, laws, home/workplace restrictions</td>
+</tr>
+<tr>
+<td>social_environment</td>
+<td>household, peers, family use, social norms</td>
+</tr>
+<tr>
+<td>health_conditions</td>
+<td>physical health conditions, symptoms, biomarker-related items</td>
+</tr>
+<tr>
+<td>mental_health_substance</td>
+<td>mental health, substance-use problems</td>
+</tr>
+<tr>
+<td>demographics</td>
+<td>demographics, socioeconomic status, identity</td>
+</tr>
+<tr>
+<td>administrative</td>
+<td>interview administration, IDs, weights, flags, derived
+bookkeeping</td>
+</tr>
+<tr>
+<td>other</td>
+<td>none of the above</td>
+</tr>
+</tbody>
+</table>
+</body>
+</html>

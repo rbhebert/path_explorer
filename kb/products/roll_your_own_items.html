@@ -1,0 +1,1245 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.10" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>PATH documentation: roll_your_own_items.md</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      white-space: pre-wrap;
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+<style>body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;max-width:60rem;margin:0 auto; padding:1rem 1.5rem 3rem;line-height:1.5;color:#1d2433}table{border-collapse:collapse;font-size:.88rem; display:block;overflow-x:auto}th,td{border:1px solid #d6dbe3;padding:3px 7px;text-align:left;vertical-align:top} th{background:#f1f4f8}code{background:#f1f4f8;padding:0 3px;border-radius:3px} pre{background:#f1f4f8;padding:8px;overflow-x:auto}.kbnav{font-size:.85rem;border-bottom:1px solid #d6dbe3; padding-bottom:6px;margin-bottom:1rem}.kbnav a{margin-right:1rem}</style>
+</head>
+<body>
+<div class="kbnav"><a href="../../index.html">&larr; PATH documentation explorer</a><a href="../README.html">Knowledge base contents</a><a href="roll_your_own_items.md">Markdown source</a></div>
+<h1 id="items-roll_your_own">Items: roll_your_own</h1>
+<p>Items tagged <code>roll_your_own</code> [model tag], by topic domain.
+Overview: products/roll_your_own.md.</p>
+<p>Source: ICPSR 36498 (PATH Study public-use files), version V25, and
+ICPSR 37786 (Special Collection public-use files: Waves 4.5, 5.5, 7.5,
+PATH-ATS), version V10; documentation-only bundles. Built on 2026-12-07;
+see README.md for provenance labels.</p>
+<h2 id="items-by-topic-domain">Items by topic domain</h2>
+<p>One row per item (survey x stem). <code>waves</code> = waves with a
+codebook entry; label, variable, valid N and citation are from the
+latest wave. An item can appear under several domains.
+<code>ASK changes</code> = number of changes in its skip pattern along
+Waves 1-8 (see below).</p>
+<h3 id="use_status-evercurrent-use-frequency-amount-recency">use_status
+(ever/current use, frequency, amount, recency)</h3>
+<table>
+<thead>
+<tr>
+<th>survey</th>
+<th>stem</th>
+<th>label</th>
+<th>waves</th>
+<th>latest variable</th>
+<th>valid N</th>
+<th>ASK changes</th>
+<th>codebook</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>adult</td>
+<td>AC0100MC</td>
+<td>When last smoked a cigarette</td>
+<td>3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AC0100MC</td>
+<td>5268</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 212</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC0100RY</td>
+<td>When last smoked a roll-your-own cigarette</td>
+<td>3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AC0100RY</td>
+<td>571</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 234</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC0102MC</td>
+<td>Time period of day when you last smoked a cigarette</td>
+<td>3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AC0102MC</td>
+<td>1457</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 213</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC0102RY</td>
+<td>Time period of day when you last smoked a roll-your-own
+cigarette</td>
+<td>3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AC0102RY</td>
+<td>150</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 235</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC0103MC</td>
+<td>Number of cigarettes smoked today/yesterday/day before
+yesterday</td>
+<td>3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AC0103MC</td>
+<td>4169</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 214</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC0103RY</td>
+<td>Number of roll-your-own cigarettes smoked today/yesterday/day before
+yesterday</td>
+<td>3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AC0103RY</td>
+<td>362</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 235</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YC9048</td>
+<td>In past 30 days, smoked manufactured cigarettes or roll-your-own
+cigarettes</td>
+<td>3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YC9048</td>
+<td>100</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 113</td>
+</tr>
+</tbody>
+</table>
+<h3 id="brand-brand-used-usualregularfavorite-brand-brand-loyalty">brand
+(brand used, usual/regular/favorite brand, brand loyalty)</h3>
+<table>
+<thead>
+<tr>
+<th>survey</th>
+<th>stem</th>
+<th>label</th>
+<th>waves</th>
+<th>latest variable</th>
+<th>valid N</th>
+<th>ASK changes</th>
+<th>codebook</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>adult</td>
+<td>AC0104</td>
+<td>Brand of very last cigarette smoked is same as brand regularly/last
+smoked</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AC0104</td>
+<td>3332</td>
+<td>6</td>
+<td>36498-8001-Codebook.pdf p. 258</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC0105</td>
+<td>Brand of cigarette last smoked when used both manufactured
+cigarettes and roll-your-own tobacco</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AC0105</td>
+<td>87</td>
+<td>6</td>
+<td>36498-8001-Codebook.pdf p. 257</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC1047MC</td>
+<td>Have a regular brand of cigarettes you usually smoke</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AC1047MC</td>
+<td>7995</td>
+<td>5</td>
+<td>36498-8001-Codebook.pdf p. 228</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC1047RY</td>
+<td>Have a regular brand of roll-your-own cigarette tobacco you usually
+smoke</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AC1047RY</td>
+<td>607</td>
+<td>6</td>
+<td>36498-8001-Codebook.pdf p. 244</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC1048MC_BRAND</td>
+<td>Brand of cigarettes usually/last smoked</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AC1048MC_BRAND</td>
+<td>6182</td>
+<td>6</td>
+<td>36498-8001-Codebook.pdf p. 230</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC1048RY_BRAND</td>
+<td>Brand of roll-your-own cigarette tobacco usually/last smoked</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AC1048RY_BRAND</td>
+<td>345</td>
+<td>6</td>
+<td>36498-8001-Codebook.pdf p. 246</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC1051MC_NN</td>
+<td>How long smoked regular brand of manufactured cigarettes -
+Number</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AC1051MC_NN</td>
+<td>5222</td>
+<td>5</td>
+<td>36498-8001-Codebook.pdf p. 232</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC1051MC_UN</td>
+<td>How long smoked regular brand of manufactured cigarettes - Unit</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AC1051MC_UN</td>
+<td>5223</td>
+<td>5</td>
+<td>36498-8001-Codebook.pdf p. 233</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC1051RY_NN</td>
+<td>How long smoked regular brand of roll-your-own cigarette tobacco -
+Number</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AC1051RY_NN</td>
+<td>319</td>
+<td>5</td>
+<td>36498-8001-Codebook.pdf p. 248</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC1051RY_UN</td>
+<td>How long smoked regular brand of roll-your-own cigarette tobacco -
+Unit</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AC1051RY_UN</td>
+<td>319</td>
+<td>5</td>
+<td>36498-8001-Codebook.pdf p. 249</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC1052RY</td>
+<td>Regular / last brand of roll-your-own cigarette tobacco smoked is
+flavored to taste like menthol or mint</td>
+<td>1</td>
+<td>R01_AC1052RY</td>
+<td>1239</td>
+<td>0</td>
+<td>36498-1001-Codebook.pdf p. 91</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC1053RY</td>
+<td>Regular / last brand of roll-your-own cigarette tobacco smoked is
+flavored to taste like clove, spice, candy, fruit, chocolate, alcohol or
+other sweets</td>
+<td>1</td>
+<td>R01_AC1053RY</td>
+<td>935</td>
+<td>0</td>
+<td>36498-1001-Codebook.pdf p. 92</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC1070MC_PRODUCT</td>
+<td>Sub-brand of cigarette product usually/last smoked</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AC1070MC_PRODUCT</td>
+<td>5758</td>
+<td>7</td>
+<td>36498-8001-Codebook.pdf p. 231</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC1070RY_PRODUCT</td>
+<td>Sub-brand of roll-your-own cigarette tobacco product usually/last
+smoked</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AC1070RY_PRODUCT</td>
+<td>326</td>
+<td>7</td>
+<td>36498-8001-Codebook.pdf p. 247</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC1945MC</td>
+<td>Know the name of brand of cigarettes usually/last smoked Do you know
+the name of the brand of [cigarettes] you [usually smoke/usually
+smoked/last smoked]?</td>
+<td>3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AC1945MC</td>
+<td>7977</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 229</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC1945RY</td>
+<td>Know the name of brand of roll-your-own cigarette tobacco
+usually/last smoked Do you know the name of the brand of [roll-your-own
+cigarette tobacco] you [usually smoke/usually smoked/last smoked]?</td>
+<td>3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AC1945RY</td>
+<td>608</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 245</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC9150</td>
+<td>Regular/last brand of roll-your-own cigarette tobacco flavored to
+taste like menthol or mint</td>
+<td>3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AC9150</td>
+<td>611</td>
+<td>1</td>
+<td>36498-8001-Codebook.pdf p. 245</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC9150RY</td>
+<td>Regular/last brand of roll-your-own cigarette tobacco flavored to
+taste like menthol, mint, clove, spice, fruit, chocolate, alcoholic
+drinks, candy or other sweets</td>
+<td>2</td>
+<td>R02_AC9150RY</td>
+<td>876</td>
+<td>0</td>
+<td>36498-2001-Codebook.pdf p. 213</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0426_12</td>
+<td>Tobacco or nicotine brand you currently follow or regularly search
+on social media: Zig Zag</td>
+<td>7, 7.5, 8</td>
+<td>R08_AX0426_12</td>
+<td>122</td>
+<td>1</td>
+<td>36498-8001-Codebook.pdf p. 2012</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0686_15</td>
+<td>In past 12 months, liked or followed brand on social media sites:
+Phillies Blunts</td>
+<td>3, 4, 5</td>
+<td>R05_AX0686_15</td>
+<td>26295</td>
+<td>1</td>
+<td>36498-5001-Codebook.pdf p. 1271</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0686_16</td>
+<td>In past 12 months, liked or followed brand on social media sites:
+Zig Zag</td>
+<td>3, 4, 5</td>
+<td>R05_AX0686_16</td>
+<td>26295</td>
+<td>1</td>
+<td>36498-5001-Codebook.pdf p. 1272</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_DAYSBRAND_CIGSRYO</td>
+<td>DERIVED - Wave 8 Adult Number of Days Smoking Regular Brand of
+Roll-Your-Own Cigarette Tobacco</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08R_A_DAYSBRAND_CIGSRYO</td>
+<td>319</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2233</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0426_12</td>
+<td>Tobacco or nicotine product brand you currently follow or regularly
+search on social media: Zig Zag</td>
+<td>7, 7.5, 8</td>
+<td>R08_YX0426_12</td>
+<td>28</td>
+<td>1</td>
+<td>36498-8002-Codebook.pdf p. 1348</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0686_15</td>
+<td>In past 12 months, liked or followed tobacco or electronic nicotine
+product brand on social media sites: Phillies Blunts</td>
+<td>3, 4, 4.5, 5</td>
+<td>R05_YX0686_15</td>
+<td>9915</td>
+<td>1</td>
+<td>36498-5002-Codebook.pdf p. 925</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0686_16</td>
+<td>In past 12 months, liked or followed tobacco or electronic nicotine
+product brand on social media sites: Zig Zag</td>
+<td>3, 4, 4.5, 5</td>
+<td>R05_YX0686_16</td>
+<td>9915</td>
+<td>1</td>
+<td>36498-5002-Codebook.pdf p. 925</td>
+</tr>
+</tbody>
+</table>
+<h3 id="flavor-flavors-menthol">flavor (flavors, menthol)</h3>
+<table>
+<thead>
+<tr>
+<th>survey</th>
+<th>stem</th>
+<th>label</th>
+<th>waves</th>
+<th>latest variable</th>
+<th>valid N</th>
+<th>ASK changes</th>
+<th>codebook</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>adult</td>
+<td>AC1052RY</td>
+<td>Regular / last brand of roll-your-own cigarette tobacco smoked is
+flavored to taste like menthol or mint</td>
+<td>1</td>
+<td>R01_AC1052RY</td>
+<td>1239</td>
+<td>0</td>
+<td>36498-1001-Codebook.pdf p. 91</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC1053RY</td>
+<td>Regular / last brand of roll-your-own cigarette tobacco smoked is
+flavored to taste like clove, spice, candy, fruit, chocolate, alcohol or
+other sweets</td>
+<td>1</td>
+<td>R01_AC1053RY</td>
+<td>935</td>
+<td>0</td>
+<td>36498-1001-Codebook.pdf p. 92</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC1130MC</td>
+<td>In past 30 days, cigarette flavor smoked: Menthol or mint</td>
+<td>3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AC1130MC</td>
+<td>5289</td>
+<td>4</td>
+<td>36498-8001-Codebook.pdf p. 215</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC1130RY</td>
+<td>In past 30 days, smoked roll-your-own tobacco flavored to taste like
+menthol or mint</td>
+<td>3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AC1130RY</td>
+<td>571</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 236</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC9112RY_01</td>
+<td>Roll-your-own cigarette flavor usually/last smoke: Menthol or
+mint</td>
+<td>2</td>
+<td>R02_AC9112RY_01</td>
+<td>197</td>
+<td>0</td>
+<td>36498-2001-Codebook.pdf p. 214</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC9112RY_02</td>
+<td>Roll-your-own cigarette flavor usually/last smoke: Clove or
+spice</td>
+<td>2</td>
+<td>R02_AC9112RY_02</td>
+<td>197</td>
+<td>0</td>
+<td>36498-2001-Codebook.pdf p. 215</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC9112RY_03</td>
+<td>Roll-your-own cigarette flavor usually/last smoke: Fruit</td>
+<td>2</td>
+<td>R02_AC9112RY_03</td>
+<td>197</td>
+<td>0</td>
+<td>36498-2001-Codebook.pdf p. 215</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC9112RY_04</td>
+<td>Roll-your-own cigarette flavor usually/last smoke: Chocolate</td>
+<td>2</td>
+<td>R02_AC9112RY_04</td>
+<td>197</td>
+<td>0</td>
+<td>36498-2001-Codebook.pdf p. 216</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC9112RY_05</td>
+<td>Roll-your-own cigarette flavor usually/last smoke: An alcoholic
+drink</td>
+<td>2</td>
+<td>R02_AC9112RY_05</td>
+<td>197</td>
+<td>0</td>
+<td>36498-2001-Codebook.pdf p. 217</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC9112RY_06</td>
+<td>Roll-your-own cigarette flavor usually/last smoke: Candy or other
+sweets</td>
+<td>2</td>
+<td>R02_AC9112RY_06</td>
+<td>197</td>
+<td>0</td>
+<td>36498-2001-Codebook.pdf p. 218</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC9112RY_07</td>
+<td>Roll-your-own cigarette flavor usually/last smoke: Some other
+flavor</td>
+<td>2</td>
+<td>R02_AC9112RY_07</td>
+<td>197</td>
+<td>0</td>
+<td>36498-2001-Codebook.pdf p. 219</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC9150</td>
+<td>Regular/last brand of roll-your-own cigarette tobacco flavored to
+taste like menthol or mint</td>
+<td>3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AC9150</td>
+<td>611</td>
+<td>1</td>
+<td>36498-8001-Codebook.pdf p. 245</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC9150RY</td>
+<td>Regular/last brand of roll-your-own cigarette tobacco flavored to
+taste like menthol, mint, clove, spice, fruit, chocolate, alcoholic
+drinks, candy or other sweets</td>
+<td>2</td>
+<td>R02_AC9150RY</td>
+<td>876</td>
+<td>0</td>
+<td>36498-2001-Codebook.pdf p. 213</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YC9045</td>
+<td>In past 30 days, smoked roll-your-own tobacco flavored like menthol
+or mint</td>
+<td>3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YC9045</td>
+<td>13</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 114</td>
+</tr>
+</tbody>
+</table>
+<h3
+id="device_product_features-device-type-nicotine-strength-packaging-product-characteristics">device_product_features
+(device type, nicotine strength, packaging, product
+characteristics)</h3>
+<table>
+<thead>
+<tr>
+<th>survey</th>
+<th>stem</th>
+<th>label</th>
+<th>waves</th>
+<th>latest variable</th>
+<th>valid N</th>
+<th>ASK changes</th>
+<th>codebook</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>adult</td>
+<td>AC1039</td>
+<td>Usually buy cigarettes by carton, pack or as single cigarettes</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AC1039</td>
+<td>4938</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 220</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC9007_01</td>
+<td>When buying/bought cigarettes for self, purchased: Manufactured
+cigarettes</td>
+<td>1, 2</td>
+<td>R02_AC9007_01</td>
+<td>9601</td>
+<td>1</td>
+<td>36498-2001-Codebook.pdf p. 207</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC9007_02</td>
+<td>When buying/bought cigarettes for self, purchased: Pouch of tobacco
+to roll- your-own cigarettes</td>
+<td>1, 2</td>
+<td>R02_AC9007_02</td>
+<td>9601</td>
+<td>1</td>
+<td>36498-2001-Codebook.pdf p. 208</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC9048</td>
+<td>When smoking cigarettes, usually smoke manufactured cigarettes or
+roll-your- own cigarettes</td>
+<td>3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AC9048</td>
+<td>6016</td>
+<td>2</td>
+<td>36498-8001-Codebook.pdf p. 211</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YC9048</td>
+<td>In past 30 days, smoked manufactured cigarettes or roll-your-own
+cigarettes</td>
+<td>3, 4, 4.5, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_YC9048</td>
+<td>100</td>
+<td>0</td>
+<td>36498-8002-Codebook.pdf p. 113</td>
+</tr>
+</tbody>
+</table>
+<h3 id="purchase_source-where-or-how-obtained-or-bought">purchase_source
+(where or how obtained or bought)</h3>
+<table>
+<thead>
+<tr>
+<th>survey</th>
+<th>stem</th>
+<th>label</th>
+<th>waves</th>
+<th>latest variable</th>
+<th>valid N</th>
+<th>ASK changes</th>
+<th>codebook</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>adult</td>
+<td>AC1030MC</td>
+<td>How you usually buy your cigarettes</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AC1030MC</td>
+<td>5738</td>
+<td>5</td>
+<td>36498-8001-Codebook.pdf p. 217</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC1030RY</td>
+<td>How you usually buy your pouch of roll-your-own cigarette
+tobacco</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AC1030RY</td>
+<td>608</td>
+<td>5</td>
+<td>36498-8001-Codebook.pdf p. 239</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC1032MC</td>
+<td>Geographic area where you usually buy your cigarettes</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AC1032MC</td>
+<td>4905</td>
+<td>5</td>
+<td>36498-8001-Codebook.pdf p. 219</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC1032RY</td>
+<td>Geographic area where you usually buy your roll-your-own cigarette
+tobacco</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AC1032RY</td>
+<td>487</td>
+<td>5</td>
+<td>36498-8001-Codebook.pdf p. 240</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC1033MC</td>
+<td>Retail location where your cigarettes are purchased most of the
+time</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AC1033MC</td>
+<td>4907</td>
+<td>5</td>
+<td>36498-8001-Codebook.pdf p. 219</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC1033RY</td>
+<td>Retail location where your roll-your-own cigarette tobacco is
+purchased most of the time</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AC1033RY</td>
+<td>487</td>
+<td>5</td>
+<td>36498-8001-Codebook.pdf p. 241</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC1039</td>
+<td>Usually buy cigarettes by carton, pack or as single cigarettes</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AC1039</td>
+<td>4938</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 220</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC1118MC</td>
+<td>How you usually get your own cigarettes</td>
+<td>6, 7, 7.5, 8</td>
+<td>R08_AC1118MC</td>
+<td>854</td>
+<td>1</td>
+<td>36498-8001-Codebook.pdf p. 218</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC1118RY</td>
+<td>How you usually get your own roll-your-own cigarette tobacco</td>
+<td>6, 7, 7.5, 8</td>
+<td>R08_AC1118RY</td>
+<td>101</td>
+<td>1</td>
+<td>36498-8001-Codebook.pdf p. 239</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC1123RY</td>
+<td>In past 30 days, someone refused to sell you cigarettes because of
+your age (roll-your-own tobacco smokers)</td>
+<td>6, 7, 7.5, 8</td>
+<td>R08_AC1123RY</td>
+<td>40</td>
+<td>1</td>
+<td>36498-8001-Codebook.pdf p. 238</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC9007_01</td>
+<td>When buying/bought cigarettes for self, purchased: Manufactured
+cigarettes</td>
+<td>1, 2</td>
+<td>R02_AC9007_01</td>
+<td>9601</td>
+<td>1</td>
+<td>36498-2001-Codebook.pdf p. 207</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC9007_02</td>
+<td>When buying/bought cigarettes for self, purchased: Pouch of tobacco
+to roll- your-own cigarettes</td>
+<td>1, 2</td>
+<td>R02_AC9007_02</td>
+<td>9601</td>
+<td>1</td>
+<td>36498-2001-Codebook.pdf p. 208</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC9049RY_C</td>
+<td>How much you usually pay for a pouch of roll-your-own cigarette
+tobacco - Cents</td>
+<td>3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AC9049RY_C</td>
+<td>499</td>
+<td>2</td>
+<td>36498-8001-Codebook.pdf p. 243</td>
+</tr>
+</tbody>
+</table>
+<h3 id="price-price-paid-coupons-discounts-cost">price (price paid,
+coupons, discounts, cost)</h3>
+<table>
+<thead>
+<tr>
+<th>survey</th>
+<th>stem</th>
+<th>label</th>
+<th>waves</th>
+<th>latest variable</th>
+<th>valid N</th>
+<th>ASK changes</th>
+<th>codebook</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>adult</td>
+<td>AC1098RY</td>
+<td>In past 30 days, how often used a coupon when buying roll-your-own
+cigarette tobacco</td>
+<td>3</td>
+<td>R03_AC1098RY</td>
+<td>1294</td>
+<td>0</td>
+<td>36498-3001-Codebook.pdf p. 209</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC9049RY_C</td>
+<td>How much you usually pay for a pouch of roll-your-own cigarette
+tobacco - Cents</td>
+<td>3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AC9049RY_C</td>
+<td>499</td>
+<td>2</td>
+<td>36498-8001-Codebook.pdf p. 243</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AC9049RY_D</td>
+<td>How much you usually pay for a pouch of roll-your-own cigarette
+tobacco - Dollars</td>
+<td>3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AC9049RY_D</td>
+<td>499</td>
+<td>1</td>
+<td>36498-8001-Codebook.pdf p. 242</td>
+</tr>
+</tbody>
+</table>
+<h3
+id="marketing-advertising-promotions-packaging-and-marketing-exposure">marketing
+(advertising, promotions, packaging and marketing exposure)</h3>
+<table>
+<thead>
+<tr>
+<th>survey</th>
+<th>stem</th>
+<th>label</th>
+<th>waves</th>
+<th>latest variable</th>
+<th>valid N</th>
+<th>ASK changes</th>
+<th>codebook</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>adult</td>
+<td>AX0426_12</td>
+<td>Tobacco or nicotine brand you currently follow or regularly search
+on social media: Zig Zag</td>
+<td>7, 7.5, 8</td>
+<td>R08_AX0426_12</td>
+<td>122</td>
+<td>1</td>
+<td>36498-8001-Codebook.pdf p. 2012</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0686_15</td>
+<td>In past 12 months, liked or followed brand on social media sites:
+Phillies Blunts</td>
+<td>3, 4, 5</td>
+<td>R05_AX0686_15</td>
+<td>26295</td>
+<td>1</td>
+<td>36498-5001-Codebook.pdf p. 1271</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>AX0686_16</td>
+<td>In past 12 months, liked or followed brand on social media sites:
+Zig Zag</td>
+<td>3, 4, 5</td>
+<td>R05_AX0686_16</td>
+<td>26295</td>
+<td>1</td>
+<td>36498-5001-Codebook.pdf p. 1272</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0426_12</td>
+<td>Tobacco or nicotine product brand you currently follow or regularly
+search on social media: Zig Zag</td>
+<td>7, 7.5, 8</td>
+<td>R08_YX0426_12</td>
+<td>28</td>
+<td>1</td>
+<td>36498-8002-Codebook.pdf p. 1348</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0686_15</td>
+<td>In past 12 months, liked or followed tobacco or electronic nicotine
+product brand on social media sites: Phillies Blunts</td>
+<td>3, 4, 4.5, 5</td>
+<td>R05_YX0686_15</td>
+<td>9915</td>
+<td>1</td>
+<td>36498-5002-Codebook.pdf p. 925</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>YX0686_16</td>
+<td>In past 12 months, liked or followed tobacco or electronic nicotine
+product brand on social media sites: Zig Zag</td>
+<td>3, 4, 4.5, 5</td>
+<td>R05_YX0686_16</td>
+<td>9915</td>
+<td>1</td>
+<td>36498-5002-Codebook.pdf p. 925</td>
+</tr>
+</tbody>
+</table>
+<h3
+id="health_communication-warning-labels-health-messages-campaigns">health_communication
+(warning labels, health messages, campaigns)</h3>
+<table>
+<thead>
+<tr>
+<th>survey</th>
+<th>stem</th>
+<th>label</th>
+<th>waves</th>
+<th>latest variable</th>
+<th>valid N</th>
+<th>ASK changes</th>
+<th>codebook</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>adult</td>
+<td>AR0095</td>
+<td>In past 30 days, how often have you noticed health warnings on
+packages of roll-your-own tobacco</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AR0095</td>
+<td>607</td>
+<td>3</td>
+<td>36498-8001-Codebook.pdf p. 1465</td>
+</tr>
+</tbody>
+</table>
+<h3
+id="policy_rules-policies-rules-laws-homeworkplace-restrictions">policy_rules
+(policies, rules, laws, home/workplace restrictions)</h3>
+<table>
+<thead>
+<tr>
+<th>survey</th>
+<th>stem</th>
+<th>label</th>
+<th>waves</th>
+<th>latest variable</th>
+<th>valid N</th>
+<th>ASK changes</th>
+<th>codebook</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>adult</td>
+<td>AC1123RY</td>
+<td>In past 30 days, someone refused to sell you cigarettes because of
+your age (roll-your-own tobacco smokers)</td>
+<td>6, 7, 7.5, 8</td>
+<td>R08_AC1123RY</td>
+<td>40</td>
+<td>1</td>
+<td>36498-8001-Codebook.pdf p. 238</td>
+</tr>
+</tbody>
+</table>
+<h3
+id="administrative-interview-administration-ids-weights-flags-derived-bookkeeping">administrative
+(interview administration, IDs, weights, flags, derived
+bookkeeping)</h3>
+<table>
+<thead>
+<tr>
+<th>survey</th>
+<th>stem</th>
+<th>label</th>
+<th>waves</th>
+<th>latest variable</th>
+<th>valid N</th>
+<th>ASK changes</th>
+<th>codebook</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>adult</td>
+<td>AC1051RY_UN</td>
+<td>How long smoked regular brand of roll-your-own cigarette tobacco -
+Unit</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08_AC1051RY_UN</td>
+<td>319</td>
+<td>5</td>
+<td>36498-8001-Codebook.pdf p. 249</td>
+</tr>
+<tr>
+<td>adult</td>
+<td>A_DAYSBRAND_CIGSRYO</td>
+<td>DERIVED - Wave 8 Adult Number of Days Smoking Regular Brand of
+Roll-Your-Own Cigarette Tobacco</td>
+<td>1, 2, 3, 4, 5, 5.5, 6, 7, 7.5, 8</td>
+<td>R08R_A_DAYSBRAND_CIGSRYO</td>
+<td>319</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 2233</td>
+</tr>
+</tbody>
+</table>
+<h3 id="other-none-of-the-above">other (none of the above)</h3>
+<table>
+<thead>
+<tr>
+<th>survey</th>
+<th>stem</th>
+<th>label</th>
+<th>waves</th>
+<th>latest variable</th>
+<th>valid N</th>
+<th>ASK changes</th>
+<th>codebook</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>adult</td>
+<td>AC8802</td>
+<td>What you usually do with a pouch of roll-your-own cigarette tobacco
+when it's empty</td>
+<td>6, 7, 7.5, 8</td>
+<td>R08_AC8802</td>
+<td>606</td>
+<td>0</td>
+<td>36498-8001-Codebook.pdf p. 243</td>
+</tr>
+</tbody>
+</table>
+</body>
+</html>

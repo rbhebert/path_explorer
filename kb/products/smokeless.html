@@ -1,0 +1,4590 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.10" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>PATH documentation: smokeless.md</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      white-space: pre-wrap;
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+<style>body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;max-width:60rem;margin:0 auto; padding:1rem 1.5rem 3rem;line-height:1.5;color:#1d2433}table{border-collapse:collapse;font-size:.88rem; display:block;overflow-x:auto}th,td{border:1px solid #d6dbe3;padding:3px 7px;text-align:left;vertical-align:top} th{background:#f1f4f8}code{background:#f1f4f8;padding:0 3px;border-radius:3px} pre{background:#f1f4f8;padding:8px;overflow-x:auto}.kbnav{font-size:.85rem;border-bottom:1px solid #d6dbe3; padding-bottom:6px;margin-bottom:1rem}.kbnav a{margin-right:1rem}</style>
+</head>
+<body>
+<div class="kbnav"><a href="../../index.html">&larr; PATH documentation explorer</a><a href="../README.html">Knowledge base contents</a><a href="smokeless.md">Markdown source</a></div>
+<h1 id="product-smokeless">Product: smokeless</h1>
+<p>Items tagged <code>smokeless</code> (smokeless tobacco other than
+snus: moist snuff, dip, spit, chewing tobacco) [model tag], with where
+and when they were asked. Variable counts, labels, waves and
+skip-pattern texts come from the codebooks.</p>
+<p>Source: ICPSR 36498 (PATH Study public-use files), version V25, and
+ICPSR 37786 (Special Collection public-use files: Waves 4.5, 5.5, 7.5,
+PATH-ATS), version V10; documentation-only bundles. Built on 2026-12-07;
+see README.md for provenance labels.</p>
+<h2 id="coverage-by-wave">Coverage by wave</h2>
+<p>Variables tagged with this product, by survey and wave:</p>
+<table>
+<thead>
+<tr>
+<th>survey</th>
+<th>W1</th>
+<th>W2</th>
+<th>W3</th>
+<th>W4</th>
+<th>W4.5</th>
+<th>W5</th>
+<th>W5.5</th>
+<th>ATS</th>
+<th>W6</th>
+<th>W7</th>
+<th>W7.5</th>
+<th>W8</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>adult</td>
+<td>130</td>
+<td>147</td>
+<td>147</td>
+<td>152</td>
+<td></td>
+<td>164</td>
+<td>162</td>
+<td>76</td>
+<td>166</td>
+<td>170</td>
+<td>168</td>
+<td>197</td>
+</tr>
+<tr>
+<td>youth</td>
+<td>91</td>
+<td>105</td>
+<td>105</td>
+<td>106</td>
+<td>108</td>
+<td>122</td>
+<td>122</td>
+<td></td>
+<td>126</td>
+<td>123</td>
+<td>125</td>
+<td>150</td>
+</tr>
+<tr>
+<td>parent</td>
+<td>4</td>
+<td>3</td>
+<td>5</td>
+<td>5</td>
+<td>5</td>
+<td>5</td>
+<td>6</td>
+<td></td>
+<td>6</td>
+<td>5</td>
+<td>5</td>
+<td>5</td>
+</tr>
+<tr>
+<td>ever/never reference</td>
+<td></td>
+<td></td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td></td>
+<td>2</td>
+<td></td>
+<td>3</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Topic domains within this product, adult survey (variables per wave)
+[model tag]:</p>
+<table>
+<thead>
+<tr>
+<th>domain</th>
+<th>W1</th>
+<th>W2</th>
+<th>W3</th>
+<th>W4</th>
+<th>W4.5</th>
+<th>W5</th>
+<th>W5.5</th>
+<th>ATS</th>
+<th>W6</th>
+<th>W7</th>
+<th>W7.5</th>
+<th>W8</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>use_status</td>
+<td>32</td>
+<td>29</td>
+<td>32</td>
+<td>36</td>
+<td></td>
+<td>45</td>
+<td>47</td>
+<td>39</td>
+<td>48</td>
+<td>51</td>
+<td>51</td>
+<td>54</td>
+</tr>
+<tr>
+<td>initiation</td>
+<td>4</td>
+<td>15</td>
+<td>16</td>
+<td>16</td>
+<td></td>
+<td>16</td>
+<td>16</td>
+<td>10</td>
+<td>18</td>
+<td>17</td>
+<td>17</td>
+<td>18</td>
+</tr>
+<tr>
+<td>brand</td>
+<td>8</td>
+<td>8</td>
+<td>16</td>
+<td>13</td>
+<td></td>
+<td>21</td>
+<td>9</td>
+<td>2</td>
+<td>9</td>
+<td>13</td>
+<td>13</td>
+<td>19</td>
+</tr>
+<tr>
+<td>flavor</td>
+<td>3</td>
+<td>25</td>
+<td>28</td>
+<td>29</td>
+<td></td>
+<td>30</td>
+<td>30</td>
+<td>20</td>
+<td>30</td>
+<td>30</td>
+<td>30</td>
+<td>34</td>
+</tr>
+<tr>
+<td>device_product_features</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>5</td>
+<td></td>
+<td>5</td>
+<td>4</td>
+<td></td>
+<td>4</td>
+<td>4</td>
+<td>4</td>
+<td>6</td>
+</tr>
+<tr>
+<td>purchase_source</td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+<td></td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+<td>7</td>
+<td>8</td>
+<td>8</td>
+<td>12</td>
+</tr>
+<tr>
+<td>price</td>
+<td>5</td>
+<td>8</td>
+<td>5</td>
+<td>4</td>
+<td></td>
+<td>4</td>
+<td>4</td>
+<td></td>
+<td>4</td>
+<td>4</td>
+<td>4</td>
+<td>4</td>
+</tr>
+<tr>
+<td>harm_perception</td>
+<td>8</td>
+<td>6</td>
+<td>11</td>
+<td>11</td>
+<td></td>
+<td>11</td>
+<td>11</td>
+<td>1</td>
+<td>12</td>
+<td>10</td>
+<td>10</td>
+<td>11</td>
+</tr>
+<tr>
+<td>dependence</td>
+<td>4</td>
+<td>5</td>
+<td>11</td>
+<td>11</td>
+<td></td>
+<td>12</td>
+<td>12</td>
+<td>8</td>
+<td>7</td>
+<td>8</td>
+<td>7</td>
+<td>9</td>
+</tr>
+<tr>
+<td>cessation</td>
+<td>11</td>
+<td>10</td>
+<td>8</td>
+<td>7</td>
+<td></td>
+<td>8</td>
+<td>8</td>
+<td>4</td>
+<td>8</td>
+<td>7</td>
+<td>7</td>
+<td>7</td>
+</tr>
+<tr>
+<td>product_switching</td>
+<td>44</td>
+<td>44</td>
+<td>24</td>
+<td>24</td>
+<td></td>
+<td>26</td>
+<td>26</td>
+<td>2</td>
+<td>27</td>
+<td>30</td>
+<td>30</td>
+<td>31</td>
+</tr>
+<tr>
+<td>marketing</td>
+<td>11</td>
+<td>6</td>
+<td>7</td>
+<td>7</td>
+<td></td>
+<td>7</td>
+<td>3</td>
+<td></td>
+<td>4</td>
+<td>7</td>
+<td>7</td>
+<td>21</td>
+</tr>
+<tr>
+<td>health_communication</td>
+<td>8</td>
+<td>4</td>
+<td>7</td>
+<td>7</td>
+<td></td>
+<td>9</td>
+<td>9</td>
+<td></td>
+<td>9</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+</tr>
+<tr>
+<td>policy_rules</td>
+<td>4</td>
+<td>4</td>
+<td>4</td>
+<td>4</td>
+<td></td>
+<td>4</td>
+<td>4</td>
+<td></td>
+<td>5</td>
+<td>5</td>
+<td>5</td>
+<td>9</td>
+</tr>
+<tr>
+<td>social_environment</td>
+<td>5</td>
+<td>6</td>
+<td>9</td>
+<td>9</td>
+<td></td>
+<td>9</td>
+<td>8</td>
+<td></td>
+<td>9</td>
+<td>9</td>
+<td>8</td>
+<td>8</td>
+</tr>
+<tr>
+<td>health_conditions</td>
+<td></td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td></td>
+<td>2</td>
+<td>2</td>
+<td></td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+</tr>
+<tr>
+<td>administrative</td>
+<td>6</td>
+<td>12</td>
+<td>4</td>
+<td>12</td>
+<td></td>
+<td>18</td>
+<td>18</td>
+<td>21</td>
+<td>13</td>
+<td>14</td>
+<td>17</td>
+<td>29</td>
+</tr>
+<tr>
+<td>other</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Topic domains within this product, youth survey (variables per wave)
+[model tag]:</p>
+<table>
+<thead>
+<tr>
+<th>domain</th>
+<th>W1</th>
+<th>W2</th>
+<th>W3</th>
+<th>W4</th>
+<th>W4.5</th>
+<th>W5</th>
+<th>W5.5</th>
+<th>ATS</th>
+<th>W6</th>
+<th>W7</th>
+<th>W7.5</th>
+<th>W8</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>use_status</td>
+<td>13</td>
+<td>15</td>
+<td>15</td>
+<td>15</td>
+<td>19</td>
+<td>20</td>
+<td>24</td>
+<td></td>
+<td>26</td>
+<td>26</td>
+<td>28</td>
+<td>30</td>
+</tr>
+<tr>
+<td>initiation</td>
+<td>6</td>
+<td>15</td>
+<td>16</td>
+<td>15</td>
+<td>15</td>
+<td>16</td>
+<td>17</td>
+<td></td>
+<td>17</td>
+<td>17</td>
+<td>18</td>
+<td>19</td>
+</tr>
+<tr>
+<td>brand</td>
+<td>4</td>
+<td>5</td>
+<td>10</td>
+<td>9</td>
+<td>9</td>
+<td>9</td>
+<td>5</td>
+<td></td>
+<td>5</td>
+<td>9</td>
+<td>9</td>
+<td>15</td>
+</tr>
+<tr>
+<td>flavor</td>
+<td>4</td>
+<td>18</td>
+<td>20</td>
+<td>20</td>
+<td>20</td>
+<td>22</td>
+<td>22</td>
+<td></td>
+<td>22</td>
+<td>22</td>
+<td>22</td>
+<td>25</td>
+</tr>
+<tr>
+<td>device_product_features</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>4</td>
+<td>4</td>
+<td>4</td>
+<td>4</td>
+<td></td>
+<td>4</td>
+<td>4</td>
+<td>4</td>
+<td>6</td>
+</tr>
+<tr>
+<td>purchase_source</td>
+<td>5</td>
+<td>5</td>
+<td>5</td>
+<td>5</td>
+<td>5</td>
+<td>5</td>
+<td>5</td>
+<td></td>
+<td>5</td>
+<td>6</td>
+<td>6</td>
+<td>11</td>
+</tr>
+<tr>
+<td>price</td>
+<td>3</td>
+<td>6</td>
+<td>4</td>
+<td>4</td>
+<td>4</td>
+<td>4</td>
+<td>4</td>
+<td></td>
+<td>4</td>
+<td>4</td>
+<td>4</td>
+<td>4</td>
+</tr>
+<tr>
+<td>harm_perception</td>
+<td>12</td>
+<td>11</td>
+<td>9</td>
+<td>8</td>
+<td>8</td>
+<td>11</td>
+<td>11</td>
+<td></td>
+<td>12</td>
+<td>9</td>
+<td>10</td>
+<td>10</td>
+</tr>
+<tr>
+<td>dependence</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>2</td>
+<td>2</td>
+<td></td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+</tr>
+<tr>
+<td>cessation</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>1</td>
+<td>1</td>
+<td>3</td>
+<td>3</td>
+<td></td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>3</td>
+</tr>
+<tr>
+<td>product_switching</td>
+<td>25</td>
+<td>27</td>
+<td>27</td>
+<td>28</td>
+<td>26</td>
+<td>29</td>
+<td>29</td>
+<td></td>
+<td>30</td>
+<td>29</td>
+<td>28</td>
+<td>28</td>
+</tr>
+<tr>
+<td>marketing</td>
+<td>11</td>
+<td>4</td>
+<td>5</td>
+<td>5</td>
+<td>5</td>
+<td>5</td>
+<td>1</td>
+<td></td>
+<td>2</td>
+<td>6</td>
+<td>6</td>
+<td>21</td>
+</tr>
+<tr>
+<td>health_communication</td>
+<td>9</td>
+<td>8</td>
+<td>8</td>
+<td>3</td>
+<td>3</td>
+<td>9</td>
+<td>9</td>
+<td></td>
+<td>9</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+</tr>
+<tr>
+<td>policy_rules</td>
+<td>4</td>
+<td>4</td>
+<td>4</td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+<td></td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+<td>7</td>
+</tr>
+<tr>
+<td>social_environment</td>
+<td>6</td>
+<td>7</td>
+<td>7</td>
+<td>6</td>
+<td>6</td>
+<td>6</td>
+<td>6</td>
+<td></td>
+<td>6</td>
+<td>6</td>
+<td>6</td>
+<td>6</td>
+</tr>
+<tr>
+<td>administrative</td>
+<td>5</td>
+<td></td>
+<td>3</td>
+<td></td>
+<td></td>
+<td>9</td>
+<td></td>
+<td></td>
+<td>5</td>
+<td>6</td>
+<td>9</td>
+<td>10</td>
+</tr>
+<tr>
+<td>other</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p>Topic domains within this product, parent survey (variables per wave)
+[model tag]:</p>
+<table>
+<thead>
+<tr>
+<th>domain</th>
+<th>W1</th>
+<th>W2</th>
+<th>W3</th>
+<th>W4</th>
+<th>W4.5</th>
+<th>W5</th>
+<th>W5.5</th>
+<th>ATS</th>
+<th>W6</th>
+<th>W7</th>
+<th>W7.5</th>
+<th>W8</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>use_status</td>
+<td>3</td>
+<td>2</td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+<td></td>
+<td>4</td>
+<td>3</td>
+<td>2</td>
+<td>3</td>
+</tr>
+<tr>
+<td>harm_perception</td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td>policy_rules</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td>social_environment</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td>administrative</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Topic domains within this product, ever/never reference survey
+(variables per wave) [model tag]:</p>
+<table>
+<thead>
+<tr>
+<th>domain</th>
+<th>W1</th>
+<th>W2</th>
+<th>W3</th>
+<th>W4</th>
+<th>W4.5</th>
+<th>W5</th>
+<th>W5.5</th>
+<th>ATS</th>
+<th>W6</th>
+<th>W7</th>
+<th>W7.5</th>
+<th>W8</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>use_status</td>
+<td></td>
+<td></td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td></td>
+<td>2</td>
+<td></td>
+<td>3</td>
+<td></td>
+</tr>
+<tr>
+<td>administrative</td>
+<td></td>
+<td></td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td></td>
+<td>2</td>
+<td></td>
+<td>3</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="product-types-and-flavors-model-tag">Product types and flavors
+[model tag]</h2>
+<p>Variables tagged with this product, by the product types and flavors
+they ask about (codes in types_and_flavors.md). Types or flavors named
+only in a definition or as examples are not counted. A variable can
+carry codes of other products too.</p>
+<p>Product types, adult survey (variables per wave):</p>
+<table>
+<thead>
+<tr>
+<th>code</th>
+<th>W1</th>
+<th>W2</th>
+<th>W3</th>
+<th>W4</th>
+<th>W4.5</th>
+<th>W5</th>
+<th>W5.5</th>
+<th>ATS</th>
+<th>W6</th>
+<th>W7</th>
+<th>W7.5</th>
+<th>W8</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>cigarette_manufactured</td>
+<td>11</td>
+<td>14</td>
+<td>10</td>
+<td>11</td>
+<td></td>
+<td>20</td>
+<td>19</td>
+<td>6</td>
+<td>19</td>
+<td>20</td>
+<td>21</td>
+<td>13</td>
+</tr>
+<tr>
+<td>cigar_unspecified</td>
+<td></td>
+<td>2</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>cigar_traditional</td>
+<td>5</td>
+<td>4</td>
+<td>2</td>
+<td>3</td>
+<td></td>
+<td>10</td>
+<td>9</td>
+<td>5</td>
+<td>9</td>
+<td>10</td>
+<td>11</td>
+<td>3</td>
+</tr>
+<tr>
+<td>cigarillo</td>
+<td>5</td>
+<td>4</td>
+<td>2</td>
+<td>3</td>
+<td></td>
+<td>10</td>
+<td>9</td>
+<td>5</td>
+<td>9</td>
+<td>10</td>
+<td>11</td>
+<td>3</td>
+</tr>
+<tr>
+<td>filtered_cigar</td>
+<td>5</td>
+<td>4</td>
+<td>2</td>
+<td>3</td>
+<td></td>
+<td>10</td>
+<td>9</td>
+<td>5</td>
+<td>9</td>
+<td>10</td>
+<td>11</td>
+<td>3</td>
+</tr>
+<tr>
+<td>pipe_tobacco</td>
+<td>5</td>
+<td>4</td>
+<td>2</td>
+<td>3</td>
+<td></td>
+<td>10</td>
+<td>9</td>
+<td>5</td>
+<td>9</td>
+<td>10</td>
+<td>11</td>
+<td>3</td>
+</tr>
+<tr>
+<td>hookah_shisha</td>
+<td>5</td>
+<td>4</td>
+<td>2</td>
+<td>3</td>
+<td></td>
+<td>10</td>
+<td>9</td>
+<td>5</td>
+<td>9</td>
+<td>10</td>
+<td>11</td>
+<td>3</td>
+</tr>
+<tr>
+<td>ecig_unspecified</td>
+<td>6</td>
+<td>7</td>
+<td>3</td>
+<td>8</td>
+<td></td>
+<td>15</td>
+<td>10</td>
+<td>6</td>
+<td>10</td>
+<td>11</td>
+<td>12</td>
+<td>3</td>
+</tr>
+<tr>
+<td>heated_tobacco</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>6</td>
+<td>10</td>
+<td>11</td>
+<td>3</td>
+</tr>
+<tr>
+<td>smokeless_unspecified</td>
+<td>118</td>
+<td>143</td>
+<td>141</td>
+<td>143</td>
+<td></td>
+<td>155</td>
+<td>159</td>
+<td>72</td>
+<td>157</td>
+<td>155</td>
+<td>156</td>
+<td>170</td>
+</tr>
+<tr>
+<td>smokeless_moist_snuff_dip</td>
+<td>8</td>
+<td>1</td>
+<td>1</td>
+<td>3</td>
+<td></td>
+<td>2</td>
+<td>2</td>
+<td></td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+<td>7</td>
+</tr>
+<tr>
+<td>smokeless_chewing</td>
+<td>5</td>
+<td>1</td>
+<td>1</td>
+<td>3</td>
+<td></td>
+<td>2</td>
+<td>2</td>
+<td></td>
+<td>3</td>
+<td>3</td>
+<td>4</td>
+<td>3</td>
+</tr>
+<tr>
+<td>smokeless_dry_snuff</td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>snus_unspecified</td>
+<td>6</td>
+<td>1</td>
+<td></td>
+<td>4</td>
+<td></td>
+<td>4</td>
+<td>10</td>
+<td>5</td>
+<td>10</td>
+<td>11</td>
+<td>13</td>
+<td>5</td>
+</tr>
+<tr>
+<td>snus_pouch</td>
+<td>2</td>
+<td>4</td>
+<td>5</td>
+<td></td>
+<td></td>
+<td>7</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>snus_loose</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>nicotine_pouch</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>5</td>
+<td>6</td>
+<td>5</td>
+</tr>
+<tr>
+<td>dissolvable</td>
+<td>6</td>
+<td>5</td>
+<td></td>
+<td></td>
+<td></td>
+<td>2</td>
+<td>2</td>
+<td></td>
+<td>2</td>
+<td>2</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>oral_nicotine_other</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>6</td>
+<td>9</td>
+<td>2</td>
+</tr>
+</tbody>
+</table>
+<p>Flavors, adult survey (variables per wave):</p>
+<table>
+<thead>
+<tr>
+<th>code</th>
+<th>W1</th>
+<th>W2</th>
+<th>W3</th>
+<th>W4</th>
+<th>W4.5</th>
+<th>W5</th>
+<th>W5.5</th>
+<th>ATS</th>
+<th>W6</th>
+<th>W7</th>
+<th>W7.5</th>
+<th>W8</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>menthol</td>
+<td></td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+<td></td>
+<td>4</td>
+<td>4</td>
+<td>3</td>
+<td>4</td>
+<td>4</td>
+<td>4</td>
+<td>4</td>
+</tr>
+<tr>
+<td>mint</td>
+<td></td>
+<td>3</td>
+<td>6</td>
+<td>6</td>
+<td></td>
+<td>7</td>
+<td>7</td>
+<td>3</td>
+<td>4</td>
+<td>4</td>
+<td>4</td>
+<td>4</td>
+</tr>
+<tr>
+<td>cooling</td>
+<td></td>
+<td></td>
+<td>3</td>
+<td>3</td>
+<td></td>
+<td>4</td>
+<td>4</td>
+<td>3</td>
+<td>4</td>
+<td>4</td>
+<td>4</td>
+<td>7</td>
+</tr>
+<tr>
+<td>fruit</td>
+<td></td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+<td></td>
+<td>4</td>
+<td>4</td>
+<td>3</td>
+<td>4</td>
+<td>4</td>
+<td>4</td>
+<td>4</td>
+</tr>
+<tr>
+<td>candy_dessert_sweets</td>
+<td></td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+<td></td>
+<td>4</td>
+<td>4</td>
+<td>3</td>
+<td>4</td>
+<td>4</td>
+<td>4</td>
+<td>4</td>
+</tr>
+<tr>
+<td>chocolate</td>
+<td></td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+<td></td>
+<td>4</td>
+<td>4</td>
+<td>3</td>
+<td>4</td>
+<td>4</td>
+<td>4</td>
+<td>4</td>
+</tr>
+<tr>
+<td>clove_spice</td>
+<td></td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+<td></td>
+<td>4</td>
+<td>4</td>
+<td>3</td>
+<td>4</td>
+<td>4</td>
+<td>4</td>
+<td>4</td>
+</tr>
+<tr>
+<td>alcoholic_drink</td>
+<td></td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+<td></td>
+<td>4</td>
+<td>4</td>
+<td>3</td>
+<td>4</td>
+<td>4</td>
+<td>4</td>
+<td>4</td>
+</tr>
+<tr>
+<td>other_flavor</td>
+<td></td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+<td></td>
+<td>4</td>
+<td>4</td>
+<td>3</td>
+<td>4</td>
+<td>4</td>
+<td>4</td>
+<td>4</td>
+</tr>
+</tbody>
+</table>
+<p>Product types, youth survey (variables per wave):</p>
+<table>
+<thead>
+<tr>
+<th>code</th>
+<th>W1</th>
+<th>W2</th>
+<th>W3</th>
+<th>W4</th>
+<th>W4.5</th>
+<th>W5</th>
+<th>W5.5</th>
+<th>ATS</th>
+<th>W6</th>
+<th>W7</th>
+<th>W7.5</th>
+<th>W8</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>cigarette_manufactured</td>
+<td>10</td>
+<td>10</td>
+<td>10</td>
+<td>10</td>
+<td>11</td>
+<td>14</td>
+<td>14</td>
+<td></td>
+<td>15</td>
+<td>15</td>
+<td>15</td>
+<td>15</td>
+</tr>
+<tr>
+<td>bidi</td>
+<td>4</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>4</td>
+<td>5</td>
+<td>5</td>
+<td></td>
+<td>6</td>
+<td>6</td>
+<td>6</td>
+<td></td>
+</tr>
+<tr>
+<td>kretek</td>
+<td>4</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>4</td>
+<td>5</td>
+<td>5</td>
+<td></td>
+<td>6</td>
+<td>4</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>cigar_traditional</td>
+<td>5</td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+<td>5</td>
+<td>6</td>
+<td>6</td>
+<td></td>
+<td>7</td>
+<td>7</td>
+<td>7</td>
+<td>7</td>
+</tr>
+<tr>
+<td>cigarillo</td>
+<td>5</td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+<td>5</td>
+<td>6</td>
+<td>6</td>
+<td></td>
+<td>7</td>
+<td>7</td>
+<td>7</td>
+<td>7</td>
+</tr>
+<tr>
+<td>filtered_cigar</td>
+<td>5</td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+<td>5</td>
+<td>6</td>
+<td>6</td>
+<td></td>
+<td>7</td>
+<td>7</td>
+<td>7</td>
+<td>7</td>
+</tr>
+<tr>
+<td>pipe_tobacco</td>
+<td>4</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>4</td>
+<td>5</td>
+<td>5</td>
+<td></td>
+<td>6</td>
+<td>6</td>
+<td>6</td>
+<td>6</td>
+</tr>
+<tr>
+<td>hookah_shisha</td>
+<td>4</td>
+<td>2</td>
+<td>3</td>
+<td>3</td>
+<td>5</td>
+<td>6</td>
+<td>6</td>
+<td></td>
+<td>7</td>
+<td>7</td>
+<td>7</td>
+<td>7</td>
+</tr>
+<tr>
+<td>ecig_unspecified</td>
+<td>5</td>
+<td>2</td>
+<td>4</td>
+<td>8</td>
+<td>9</td>
+<td>11</td>
+<td>7</td>
+<td></td>
+<td>8</td>
+<td>8</td>
+<td>8</td>
+<td>8</td>
+</tr>
+<tr>
+<td>heated_tobacco</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>5</td>
+<td>6</td>
+<td>7</td>
+<td>7</td>
+</tr>
+<tr>
+<td>smokeless_unspecified</td>
+<td>79</td>
+<td>99</td>
+<td>96</td>
+<td>98</td>
+<td>102</td>
+<td>114</td>
+<td>120</td>
+<td></td>
+<td>122</td>
+<td>114</td>
+<td>113</td>
+<td>131</td>
+</tr>
+<tr>
+<td>smokeless_moist_snuff_dip</td>
+<td>7</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>3</td>
+<td>3</td>
+<td>4</td>
+<td></td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>7</td>
+</tr>
+<tr>
+<td>smokeless_chewing</td>
+<td>4</td>
+<td>2</td>
+<td>1</td>
+<td>2</td>
+<td>3</td>
+<td>3</td>
+<td>4</td>
+<td></td>
+<td>2</td>
+<td>2</td>
+<td>3</td>
+<td>3</td>
+</tr>
+<tr>
+<td>snus_unspecified</td>
+<td>5</td>
+<td></td>
+<td>1</td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+<td>6</td>
+<td></td>
+<td>7</td>
+<td>7</td>
+<td>8</td>
+<td>8</td>
+</tr>
+<tr>
+<td>snus_pouch</td>
+<td>1</td>
+<td>5</td>
+<td>4</td>
+<td></td>
+<td>2</td>
+<td>3</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>snus_loose</td>
+<td>1</td>
+<td>2</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>nicotine_pouch</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>2</td>
+<td>6</td>
+<td>8</td>
+</tr>
+<tr>
+<td>dissolvable</td>
+<td>5</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>4</td>
+<td>5</td>
+<td>5</td>
+<td></td>
+<td>6</td>
+<td>4</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>oral_nicotine_other</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>3</td>
+<td>9</td>
+<td>7</td>
+</tr>
+</tbody>
+</table>
+<p>Flavors, youth survey (variables per wave):</p>
+<table>
+<thead>
+<tr>
+<th>code</th>
+<th>W1</th>
+<th>W2</th>
+<th>W3</th>
+<th>W4</th>
+<th>W4.5</th>
+<th>W5</th>
+<th>W5.5</th>
+<th>ATS</th>
+<th>W6</th>
+<th>W7</th>
+<th>W7.5</th>
+<th>W8</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>menthol</td>
+<td></td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>3</td>
+<td>3</td>
+<td></td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+</tr>
+<tr>
+<td>mint</td>
+<td></td>
+<td>2</td>
+<td>4</td>
+<td>4</td>
+<td>4</td>
+<td>5</td>
+<td>5</td>
+<td></td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+</tr>
+<tr>
+<td>cooling</td>
+<td></td>
+<td></td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>3</td>
+<td>3</td>
+<td></td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+<td>5</td>
+</tr>
+<tr>
+<td>fruit</td>
+<td></td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>3</td>
+<td>3</td>
+<td></td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+</tr>
+<tr>
+<td>candy_dessert_sweets</td>
+<td></td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>3</td>
+<td>3</td>
+<td></td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+</tr>
+<tr>
+<td>chocolate</td>
+<td></td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>3</td>
+<td>3</td>
+<td></td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+</tr>
+<tr>
+<td>clove_spice</td>
+<td></td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>3</td>
+<td>3</td>
+<td></td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+</tr>
+<tr>
+<td>alcoholic_drink</td>
+<td></td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>3</td>
+<td>3</td>
+<td></td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+</tr>
+<tr>
+<td>other_flavor</td>
+<td></td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>3</td>
+<td>3</td>
+<td></td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+</tr>
+<tr>
+<td>unflavored</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p>Product types, parent survey (variables per wave):</p>
+<table>
+<thead>
+<tr>
+<th>code</th>
+<th>W1</th>
+<th>W2</th>
+<th>W3</th>
+<th>W4</th>
+<th>W4.5</th>
+<th>W5</th>
+<th>W5.5</th>
+<th>ATS</th>
+<th>W6</th>
+<th>W7</th>
+<th>W7.5</th>
+<th>W8</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>cigarette_manufactured</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td>cigar_unspecified</td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td>pipe_tobacco</td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td>hookah_shisha</td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td>ecig_unspecified</td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td>heated_tobacco</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td>smokeless_unspecified</td>
+<td>2</td>
+<td>1</td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+<td>4</td>
+<td></td>
+<td>4</td>
+<td>3</td>
+<td>3</td>
+<td>2</td>
+</tr>
+<tr>
+<td>snus_unspecified</td>
+<td>1</td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td>nicotine_pouch</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p>Product types, ever/never reference survey (variables per wave):</p>
+<table>
+<thead>
+<tr>
+<th>code</th>
+<th>W1</th>
+<th>W2</th>
+<th>W3</th>
+<th>W4</th>
+<th>W4.5</th>
+<th>W5</th>
+<th>W5.5</th>
+<th>ATS</th>
+<th>W6</th>
+<th>W7</th>
+<th>W7.5</th>
+<th>W8</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>smokeless_unspecified</td>
+<td></td>
+<td></td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td></td>
+<td>2</td>
+<td></td>
+<td>3</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="where-the-item-lists-are">Where the item lists are</h2>
+<ul>
+<li>products/smokeless_items.md: every item by topic domain, with waves,
+latest variable name, valid N and codebook page. Items per domain:
+administrative 72; brand 69; cessation 25; dependence 18;
+device_product_features 15; flavor 101; harm_perception 40;
+health_communication 25; health_conditions 4; initiation 69; marketing
+85; other 4; policy_rules 24; price 27; product_switching 136;
+purchase_source 31; social_environment 32; use_status 149.</li>
+<li>products/smokeless_skip_patterns.md: who was asked each item (ASK
+text) and how that changed between waves.</li>
+</ul>
+<p>Skip patterns: 670 items have ASK text; 342 change between waves (597
+changes: broadened 118; longitudinal_routing 87; mixed 90; narrowed 54;
+redefined 123; wording_only 125) [model tag].</p>
+<h2 id="brand-and-product-codes-tobacco-brand-and-product-guide">Brand
+and product codes (Tobacco Brand and Product Guide)</h2>
+<p>Product type(s) in the guide: Smokeless Tobacco. Brand/product rows
+listed for each wave and the variables that carry the codes
+(36498-Documentation-Tobacco_Brand.xlsx in the ICPSR 36498 bundle has
+the full list).</p>
+<table>
+<thead>
+<tr>
+<th>wave</th>
+<th>brand/product rows</th>
+<th>brands</th>
+<th>brand variables</th>
+<th>product variables</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>133</td>
+<td>25</td>
+<td>R01_AS1048SM_BRAND, R01_YS1048SM_BRAND</td>
+<td>R01_AS1070SM_PRODUCT, R01_YS1070SM_PRODUCT</td>
+</tr>
+<tr>
+<td>2</td>
+<td>150</td>
+<td>26</td>
+<td>R02_AS1048SM_BRAND, R02_YS1048SM_BRAND</td>
+<td>R02_AS1070SM_PRODUCT, R02_YS1070SM_PRODUCT</td>
+</tr>
+<tr>
+<td>3</td>
+<td>146</td>
+<td>28</td>
+<td>R03_AS1048_BRAND, R03_YS1048_BRAND</td>
+<td>R03_AS1070_PRODUCT, R03_YS1070_PRODUCT</td>
+</tr>
+<tr>
+<td>4</td>
+<td>148</td>
+<td>26</td>
+<td>R04_AS1048_BRAND, R04_YS1048_BRAND</td>
+<td>R04_AS1070_PRODUCT, R04_YS1070_PRODUCT</td>
+</tr>
+<tr>
+<td>4.5</td>
+<td>142</td>
+<td>24</td>
+<td>X04_YS1048_BRAND</td>
+<td>X04_YS1070_PRODUCT</td>
+</tr>
+<tr>
+<td>5</td>
+<td>156</td>
+<td>29</td>
+<td>R05_AS1048_BRAND, R05_YS1048_BRAND</td>
+<td>R05_AS1070_PRODUCT, R05_YS1070_PRODUCT</td>
+</tr>
+<tr>
+<td>5.5</td>
+<td>142</td>
+<td>24</td>
+<td>X05_AS1048_BRAND, X05_YS1048_BRAND</td>
+<td>X05_AS1070_PRODUCT, X05_YS1070_PRODUCT</td>
+</tr>
+<tr>
+<td>ATS</td>
+<td>143</td>
+<td>24</td>
+<td>T05_AS1048_BRAND</td>
+<td>T05_AS1070_PRODUCT</td>
+</tr>
+<tr>
+<td>6</td>
+<td>150</td>
+<td>28</td>
+<td>R06_AS1048_BRAND, R06_YS1048_BRAND</td>
+<td>R06_AS1070_PRODUCT, R06_YS1070_PRODUCT</td>
+</tr>
+<tr>
+<td>7</td>
+<td>147</td>
+<td>25</td>
+<td>R07_AS1048_BRAND, R07_YS1048_BRAND</td>
+<td>R07_AS1070_PRODUCT, R07_YS1070_PRODUCT</td>
+</tr>
+<tr>
+<td>7.5</td>
+<td>152</td>
+<td>25</td>
+<td>X07_AS1048_BRAND, X07_YS1048_BRAND</td>
+<td>X07_AS1070_PRODUCT, X07_YS1070_PRODUCT</td>
+</tr>
+<tr>
+<td>8</td>
+<td>156</td>
+<td>28</td>
+<td>R08_AS1048_BRAND, R08_YS1048_BRAND</td>
+<td>R08_AS1070_PRODUCT, R08_YS1070_PRODUCT</td>
+</tr>
+</tbody>
+</table>
+<h2
+id="questionnaire-items-withheld-from-the-public-use-files">Questionnaire
+items withheld from the public-use files</h2>
+<p>User guide Appendix E rows whose description mentions this product
+(keyword match on the description, so check the list).
+<code>entirely_excluded</code> items are not in the public-use files at
+all; <code>replaced_by_derived</code> items are replaced by the derived
+variable shown.</p>
+<table>
+<thead>
+<tr>
+<th>wave</th>
+<th>variable</th>
+<th>instrument</th>
+<th>exclusion</th>
+<th>derived variable</th>
+<th>description</th>
+<th>source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>R01_AS1006SM</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R01R_A_AS1006SM</td>
+<td>Age range when first used smokeless tobacco, even one or two times
+(6 levels)</td>
+<td>User guide E.2, PDF p. 202</td>
+</tr>
+<tr>
+<td>1</td>
+<td>R01_AS1007SM</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R01R_A_AS1007SM</td>
+<td>Age range when first started using smokeless tobacco fairly
+regularly (6 levels)</td>
+<td>User guide E.2, PDF p. 202</td>
+</tr>
+<tr>
+<td>1</td>
+<td>R01_AS1020SM</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R01R_A_AS1020SM</td>
+<td>Age range when first started using smokeless tobacco every day (6
+levels)</td>
+<td>User guide E.2, PDF p. 202</td>
+</tr>
+<tr>
+<td>1</td>
+<td>R01_AS1033SM_OS</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Retail location where your smokeless tobacco is purchased most of
+the time – specify</td>
+<td>User guide E.1, PDF p. 197</td>
+</tr>
+<tr>
+<td>1</td>
+<td>R01_AS1049SM</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Brand of smokeless tobacco usually/last used – specify</td>
+<td>User guide E.1, PDF p. 197</td>
+</tr>
+<tr>
+<td>1</td>
+<td>R01_AS1071SM</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Sub-brand of smokeless tobacco product usually/last smoked –
+specify</td>
+<td>User guide E.1, PDF p. 197</td>
+</tr>
+<tr>
+<td>1</td>
+<td>R01_AS1120SM</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R01R_A_AS1006SM</td>
+<td>Age range when first used smokeless tobacco, even one or two times
+(6 levels)</td>
+<td>User guide E.2, PDF p. 202</td>
+</tr>
+<tr>
+<td>1</td>
+<td>R01_AS1121SM</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R01R_A_AS1007SM</td>
+<td>Age range when first started using smokeless tobacco fairly
+regularly (6 levels)</td>
+<td>User guide E.2, PDF p. 202</td>
+</tr>
+<tr>
+<td>1</td>
+<td>R01_AS1122SM</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R01R_A_AS1020SM</td>
+<td>Age range when first started using smokeless tobacco every day (6
+levels)</td>
+<td>User guide E.2, PDF p. 202</td>
+</tr>
+<tr>
+<td>1</td>
+<td>R01_YS1006SM</td>
+<td>Youth</td>
+<td>replaced_by_derived</td>
+<td>R01R_Y_YS1006SM</td>
+<td>Age range when first tried smokeless tobacco, even one or two times
+(3 levels)</td>
+<td>User guide E.2, PDF p. 207</td>
+</tr>
+<tr>
+<td>1</td>
+<td>R01_YS1120SM</td>
+<td>Youth</td>
+<td>replaced_by_derived</td>
+<td>R01R_Y_YS1006SM</td>
+<td>Age range when first tried smokeless tobacco, even one or two times
+(3 levels)</td>
+<td>User guide E.2, PDF p. 207</td>
+</tr>
+<tr>
+<td>2</td>
+<td>R02_AS1007SM_NB</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R02R_A_AS1007SM_NB</td>
+<td>Age range when first started using smokeless tobacco fairly
+regularly (6 levels)</td>
+<td>User guide E.4, PDF p. 218</td>
+</tr>
+<tr>
+<td>2</td>
+<td>R02_AS1020SM_NB</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R02R_A_AS1020SM_NB</td>
+<td>Age range when first started using smokeless tobacco every day (6
+levels)</td>
+<td>User guide E.4, PDF p. 218</td>
+</tr>
+<tr>
+<td>2</td>
+<td>R02_AS1033SM_OS</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Retail location where your smokeless tobacco is purchased most of
+the time – specify</td>
+<td>User guide E.3, PDF p. 212</td>
+</tr>
+<tr>
+<td>2</td>
+<td>R02_AS1049SM</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Brand of smokeless tobacco usually/last used – specify</td>
+<td>User guide E.3, PDF p. 212</td>
+</tr>
+<tr>
+<td>2</td>
+<td>R02_AS1071SM</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Sub-brand of smokeless tobacco product usually/last used –
+specify</td>
+<td>User guide E.3, PDF p. 212</td>
+</tr>
+<tr>
+<td>2</td>
+<td>R02_AS1121SM_NB</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R02R_A_AS1007SM_NB</td>
+<td>Age range when first started using smokeless tobacco fairly
+regularly (6 levels)</td>
+<td>User guide E.4, PDF p. 218</td>
+</tr>
+<tr>
+<td>2</td>
+<td>R02_AS1122SM_NB</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R02R_A_AS1020SM_NB</td>
+<td>Age range when first started using smokeless tobacco every day (6
+levels)</td>
+<td>User guide E.4, PDF p. 218</td>
+</tr>
+<tr>
+<td>2</td>
+<td>R02_YS1006SM_NB</td>
+<td>Youth</td>
+<td>replaced_by_derived</td>
+<td>R02R_Y_YS1006SM_NB</td>
+<td>Age range when first tried smokeless tobacco, even one or two times
+(3 levels)</td>
+<td>User guide E.4, PDF p. 223</td>
+</tr>
+<tr>
+<td>2</td>
+<td>R02_YS1007SM</td>
+<td>Youth</td>
+<td>replaced_by_derived</td>
+<td>R02R_Y_YS1007SM</td>
+<td>Age range when first started using smokeless tobacco fairly
+regularly (3 levels)</td>
+<td>User guide E.4, PDF p. 224</td>
+</tr>
+<tr>
+<td>2</td>
+<td>R02_YS1033SM_OS</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Retail location where your smokeless tobacco is bought most of the
+time – specify</td>
+<td>User guide E.3, PDF p. 215</td>
+</tr>
+<tr>
+<td>2</td>
+<td>R02_YS1049SM</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Brand of smokeless tobacco usually/last used – specify</td>
+<td>User guide E.3, PDF p. 215</td>
+</tr>
+<tr>
+<td>2</td>
+<td>R02_YS1071SM</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Sub-brand of smokeless tobacco product usually/last used –
+specify</td>
+<td>User guide E.3, PDF p. 215</td>
+</tr>
+<tr>
+<td>2</td>
+<td>R02_YS1118SM_OS</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>In past 30 days, how you usually got your own smokeless tobacco –
+specify</td>
+<td>User guide E.3, PDF p. 215</td>
+</tr>
+<tr>
+<td>2</td>
+<td>R02_YS1120SM_NB</td>
+<td>Youth</td>
+<td>replaced_by_derived</td>
+<td>R02R_Y_YS1006SM_NB</td>
+<td>Age range when first tried smokeless tobacco, even one or two times
+(3 levels)</td>
+<td>User guide E.4, PDF p. 223</td>
+</tr>
+<tr>
+<td>2</td>
+<td>R02_YS1121SM</td>
+<td>Youth</td>
+<td>replaced_by_derived</td>
+<td>R02R_Y_YS1007SM</td>
+<td>Age range when first started using smokeless tobacco fairly
+regularly (3 levels)</td>
+<td>User guide E.4, PDF p. 224</td>
+</tr>
+<tr>
+<td>3</td>
+<td>R03_AS1007_NB</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R03R_A_AS1007_NB</td>
+<td>Age range when first started using smokeless tobacco fairly
+regularly (6 levels)</td>
+<td>User guide E.6, PDF p. 231</td>
+</tr>
+<tr>
+<td>3</td>
+<td>R03_AS1020_NB</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R03R_A_AS1020_NB</td>
+<td>Age range when first started using smokeless tobacco every day (6
+levels)</td>
+<td>User guide E.6, PDF p. 231</td>
+</tr>
+<tr>
+<td>3</td>
+<td>R03_AS1033_OS</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Retail location where your smokeless tobacco is purchased most of
+the time – specify</td>
+<td>User guide E.5, PDF p. 226</td>
+</tr>
+<tr>
+<td>3</td>
+<td>R03_AS1049</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Brand of smokeless tobacco usually/last used – specify</td>
+<td>User guide E.5, PDF p. 226</td>
+</tr>
+<tr>
+<td>3</td>
+<td>R03_AS1071</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Sub-brand of smokeless tobacco product usually/last used –
+specify</td>
+<td>User guide E.5, PDF p. 226</td>
+</tr>
+<tr>
+<td>3</td>
+<td>R03_AS1121_NB</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R03R_A_AS1007_NB</td>
+<td>Age range when first started using smokeless tobacco fairly
+regularly (6 levels)</td>
+<td>User guide E.6, PDF p. 231</td>
+</tr>
+<tr>
+<td>3</td>
+<td>R03_AS1122_NB</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R03R_A_AS1020_NB</td>
+<td>Age range when first started using smokeless tobacco every day (6
+levels)</td>
+<td>User guide E.6, PDF p. 231</td>
+</tr>
+<tr>
+<td>3</td>
+<td>R03_YS1006_NB</td>
+<td>Youth</td>
+<td>replaced_by_derived</td>
+<td>R03R_Y_YS1006_NB</td>
+<td>Age range when first tried smokeless tobacco, even one or two times
+(3 levels)</td>
+<td>User guide E.6, PDF p. 236</td>
+</tr>
+<tr>
+<td>3</td>
+<td>R03_YS1007</td>
+<td>Youth</td>
+<td>replaced_by_derived</td>
+<td>R03R_Y_YS1007</td>
+<td>Age range when first started using smokeless tobacco fairly
+regularly (3 levels)</td>
+<td>User guide E.6, PDF p. 236</td>
+</tr>
+<tr>
+<td>3</td>
+<td>R03_YS1033_OS</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Retail location where your smokeless tobacco is bought most of the
+time – specify</td>
+<td>User guide E.5, PDF p. 229</td>
+</tr>
+<tr>
+<td>3</td>
+<td>R03_YS1049</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Brand of smokeless tobacco usually/last used – specify</td>
+<td>User guide E.5, PDF p. 229</td>
+</tr>
+<tr>
+<td>3</td>
+<td>R03_YS1071</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Sub-brand of smokeless tobacco product usually/last used –
+specify</td>
+<td>User guide E.5, PDF p. 229</td>
+</tr>
+<tr>
+<td>3</td>
+<td>R03_YS1118_OS</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>In past 30 days, how you usually got your own smokeless tobacco –
+specify</td>
+<td>User guide E.5, PDF p. 229</td>
+</tr>
+<tr>
+<td>3</td>
+<td>R03_YS1120_NB</td>
+<td>Youth</td>
+<td>replaced_by_derived</td>
+<td>R03R_Y_YS1006_NB</td>
+<td>Age range when first tried smokeless tobacco, even one or two times
+(3 levels)</td>
+<td>User guide E.6, PDF p. 236</td>
+</tr>
+<tr>
+<td>3</td>
+<td>R03_YS1121</td>
+<td>Youth</td>
+<td>replaced_by_derived</td>
+<td>R03R_Y_YS1007</td>
+<td>Age range when first started using smokeless tobacco fairly
+regularly (3 levels)</td>
+<td>User guide E.6, PDF p. 236</td>
+</tr>
+<tr>
+<td>4</td>
+<td>R04_AS1006_RS</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R04R_A_AS1006_RS</td>
+<td>Age group when you first used smokeless tobacco, even one or two
+times (6 levels)</td>
+<td>User guide E.8, PDF p. 251</td>
+</tr>
+<tr>
+<td>4</td>
+<td>R04_AS1007_NB</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R04R_A_AS1007_NB</td>
+<td>Age range when first started using smokeless tobacco fairly
+regularly (6 levels)</td>
+<td>User guide E.8, PDF p. 246</td>
+</tr>
+<tr>
+<td>4</td>
+<td>R04_AS1011_OS</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Flavor of smokeless tobacco when first started using: Some other
+flavor – specify</td>
+<td>User guide E.7, PDF p. 241</td>
+</tr>
+<tr>
+<td>4</td>
+<td>R04_AS1012_OS</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Smokeless tobacco flavor usually/last used: Some other flavor –
+specify</td>
+<td>User guide E.7, PDF p. 241</td>
+</tr>
+<tr>
+<td>4</td>
+<td>R04_AS1020_NB</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R04R_A_AS1020_NB</td>
+<td>Age range when first started using smokeless tobacco every day (6
+levels)</td>
+<td>User guide E.8, PDF p. 246</td>
+</tr>
+<tr>
+<td>4</td>
+<td>R04_AS1033_OS</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Retail location where your smokeless tobacco is purchased most of
+the time – specify</td>
+<td>User guide E.7, PDF p. 239</td>
+</tr>
+<tr>
+<td>4</td>
+<td>R04_AS1049</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Brand of smokeless tobacco usually/last used – specify</td>
+<td>User guide E.7, PDF p. 239</td>
+</tr>
+<tr>
+<td>4</td>
+<td>R04_AS1071</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Sub-brand of smokeless tobacco product usually/last used –
+specify</td>
+<td>User guide E.7, PDF p. 239</td>
+</tr>
+<tr>
+<td>4</td>
+<td>R04_AS1120_RS</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R04R_A_AS1006_RS</td>
+<td>Age group when you first used smokeless tobacco, even one or two
+times (6 levels)</td>
+<td>User guide E.8, PDF p. 251</td>
+</tr>
+<tr>
+<td>4</td>
+<td>R04_AS1121_NB</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R04R_A_AS1007_NB</td>
+<td>Age range when first started using smokeless tobacco fairly
+regularly (6 levels)</td>
+<td>User guide E.8, PDF p. 246</td>
+</tr>
+<tr>
+<td>4</td>
+<td>R04_AS1122_NB</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R04R_A_AS1020_NB</td>
+<td>Age range when first started using smokeless tobacco every day (6
+levels)</td>
+<td>User guide E.8, PDF p. 246</td>
+</tr>
+<tr>
+<td>4</td>
+<td>R04_AS1131_OS</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>In past 30 days, smokeless tobacco flavor used: Some other flavor –
+specify</td>
+<td>User guide E.7, PDF p. 241</td>
+</tr>
+<tr>
+<td>4</td>
+<td>R04_YS1006_NB</td>
+<td>Youth</td>
+<td>replaced_by_derived</td>
+<td>R04R_Y_YS1006_NB</td>
+<td>Age range when first tried smokeless tobacco, even one or two times
+(3 levels)</td>
+<td>User guide E.8, PDF p. 254</td>
+</tr>
+<tr>
+<td>4</td>
+<td>R04_YS1007</td>
+<td>Youth</td>
+<td>replaced_by_derived</td>
+<td>R04R_Y_YS1007</td>
+<td>Age range when first started using smokeless tobacco fairly
+regularly (3 levels)</td>
+<td>User guide E.8, PDF p. 254</td>
+</tr>
+<tr>
+<td>4</td>
+<td>R04_YS1011_OS</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Flavor of first smokeless tobacco product used: Some other flavor –
+specify</td>
+<td>User guide E.7, PDF p. 245</td>
+</tr>
+<tr>
+<td>4</td>
+<td>R04_YS1033_OS</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Retail location where your smokeless tobacco is bought most of the
+time – specify</td>
+<td>User guide E.7, PDF p. 244</td>
+</tr>
+<tr>
+<td>4</td>
+<td>R04_YS1049</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Brand of smokeless tobacco usually/last used – specify</td>
+<td>User guide E.7, PDF p. 244</td>
+</tr>
+<tr>
+<td>4</td>
+<td>R04_YS1071</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Sub-brand of smokeless tobacco product usually/last used –
+specify</td>
+<td>User guide E.7, PDF p. 244</td>
+</tr>
+<tr>
+<td>4</td>
+<td>R04_YS1118_OS</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>In past 30 days, how you usually got your own smokeless tobacco –
+specify</td>
+<td>User guide E.7, PDF p. 244</td>
+</tr>
+<tr>
+<td>4</td>
+<td>R04_YS1120_NB</td>
+<td>Youth</td>
+<td>replaced_by_derived</td>
+<td>R04R_Y_YS1006_NB</td>
+<td>Age range when first tried smokeless tobacco, even one or two times
+(3 levels)</td>
+<td>User guide E.8, PDF p. 254</td>
+</tr>
+<tr>
+<td>4</td>
+<td>R04_YS1121</td>
+<td>Youth</td>
+<td>replaced_by_derived</td>
+<td>R04R_Y_YS1007</td>
+<td>Age range when first started using smokeless tobacco fairly
+regularly (3 levels)</td>
+<td>User guide E.8, PDF p. 254</td>
+</tr>
+<tr>
+<td>4</td>
+<td>R04_YS1131_OS</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>In past 30 days, used smokeless tobacco flavored to taste like: Some
+other flavor – specify</td>
+<td>User guide E.7, PDF p. 245</td>
+</tr>
+<tr>
+<td>4.5</td>
+<td>X04_YS1006_NB</td>
+<td>Youth</td>
+<td>replaced_by_derived</td>
+<td>X04R_Y_YS1006_NB</td>
+<td>Age range when first tried smokeless tobacco, even one or two times
+(3 levels)</td>
+<td>User guide E.10, PDF p. 262</td>
+</tr>
+<tr>
+<td>4.5</td>
+<td>X04_YS1007</td>
+<td>Youth</td>
+<td>replaced_by_derived</td>
+<td>X04R_Y_YS1007</td>
+<td>Age range when first started using smokeless tobacco fairly
+regularly (3 levels)</td>
+<td>User guide E.10, PDF p. 262</td>
+</tr>
+<tr>
+<td>4.5</td>
+<td>X04_YS1011_OS</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Flavor of first smokeless tobacco product used: Some other flavor –
+specify</td>
+<td>User guide E.9, PDF p. 259</td>
+</tr>
+<tr>
+<td>4.5</td>
+<td>X04_YS1033_OS</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Retail location where your smokeless tobacco is bought most of the
+time – specify</td>
+<td>User guide E.9, PDF p. 259</td>
+</tr>
+<tr>
+<td>4.5</td>
+<td>X04_YS1049</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Brand of smokeless tobacco usually/last used – specify</td>
+<td>User guide E.9, PDF p. 259</td>
+</tr>
+<tr>
+<td>4.5</td>
+<td>X04_YS1071</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Sub-brand of smokeless tobacco product usually/last used –
+specify</td>
+<td>User guide E.9, PDF p. 259</td>
+</tr>
+<tr>
+<td>4.5</td>
+<td>X04_YS1118_OS</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>In past 30 days, how you usually got your own smokeless tobacco –
+specify</td>
+<td>User guide E.9, PDF p. 258</td>
+</tr>
+<tr>
+<td>4.5</td>
+<td>X04_YS1120_NB</td>
+<td>Youth</td>
+<td>replaced_by_derived</td>
+<td>X04R_Y_YS1006_NB</td>
+<td>Age range when first tried smokeless tobacco, even one or two times
+(3 levels)</td>
+<td>User guide E.10, PDF p. 262</td>
+</tr>
+<tr>
+<td>4.5</td>
+<td>X04_YS1121</td>
+<td>Youth</td>
+<td>replaced_by_derived</td>
+<td>X04R_Y_YS1007</td>
+<td>Age range when first started using smokeless tobacco fairly
+regularly (3 levels)</td>
+<td>User guide E.10, PDF p. 262</td>
+</tr>
+<tr>
+<td>4.5</td>
+<td>X04_YS1131_OS</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>In past 30 days, used smokeless tobacco flavored to taste like: Some
+other flavor – specify</td>
+<td>User guide E.9, PDF p. 260</td>
+</tr>
+<tr>
+<td>5</td>
+<td>R05_AS1007_NB</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R05R_A_AS1007_NB</td>
+<td>Age range when first started using smokeless tobacco fairly
+regularly (6 levels)</td>
+<td>User guide E.12, PDF p. 273</td>
+</tr>
+<tr>
+<td>5</td>
+<td>R05_AS1011_OS</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Flavor of smokeless tobacco when first started using: Some other
+flavor – specify</td>
+<td>User guide E.11, PDF p. 266</td>
+</tr>
+<tr>
+<td>5</td>
+<td>R05_AS1012_OS</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Smokeless tobacco flavor usually/last used: Some other flavor –
+specify</td>
+<td>User guide E.11, PDF p. 266</td>
+</tr>
+<tr>
+<td>5</td>
+<td>R05_AS1020_NB</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R05R_A_AS1020_NB</td>
+<td>Age range when first started using smokeless tobacco every day (6
+levels)</td>
+<td>User guide E.12, PDF p. 273</td>
+</tr>
+<tr>
+<td>5</td>
+<td>R05_AS1121_NB</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R05R_A_AS1007_NB</td>
+<td>Age range when first started using smokeless tobacco fairly
+regularly (6 levels)</td>
+<td>User guide E.12, PDF p. 273</td>
+</tr>
+<tr>
+<td>5</td>
+<td>R05_AS1122_NB</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R05R_A_AS1020_NB</td>
+<td>Age range when first started using smokeless tobacco every day (6
+levels)</td>
+<td>User guide E.12, PDF p. 273</td>
+</tr>
+<tr>
+<td>5</td>
+<td>R05_AS1131_OS</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>In past 30 days, smokeless tobacco flavor used: Some other flavor –
+specify</td>
+<td>User guide E.11, PDF p. 266</td>
+</tr>
+<tr>
+<td>5</td>
+<td>R05_AS1133_OS</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>In past 30 days, flavor of smokeless tobacco used most often: Some
+other flavor – specify</td>
+<td>User guide E.11, PDF p. 267</td>
+</tr>
+<tr>
+<td>5</td>
+<td>R05_AX0066_01</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R05R_A_AX0066</td>
+<td>Recoded anyone who lives with you now: Cigarettes, cigars,
+cigarillos or filtered cigars, pipe tobacco, e-products exclusively,
+other tobacco products, including smokeless, snus and hookah, or no one
+living in the home uses tobacco (4 levels)</td>
+<td>User guide E.12, PDF p. 277</td>
+</tr>
+<tr>
+<td>5</td>
+<td>R05_AX0066_02</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R05R_A_AX0066</td>
+<td>Recoded anyone who lives with you now: Cigarettes, cigars,
+cigarillos or filtered cigars, pipe tobacco, e-products exclusively,
+other tobacco products, including smokeless, snus and hookah, or no one
+living in the home uses tobacco (4 levels)</td>
+<td>User guide E.12, PDF p. 277</td>
+</tr>
+<tr>
+<td>5</td>
+<td>R05_AX0066_03</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R05R_A_AX0066</td>
+<td>Recoded anyone who lives with you now: Cigarettes, cigars,
+cigarillos or filtered cigars, pipe tobacco, e-products exclusively,
+other tobacco products, including smokeless, snus and hookah, or no one
+living in the home uses tobacco (4 levels)</td>
+<td>User guide E.12, PDF p. 277</td>
+</tr>
+<tr>
+<td>5</td>
+<td>R05_AX0066_04</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R05R_A_AX0066</td>
+<td>Recoded anyone who lives with you now: Cigarettes, cigars,
+cigarillos or filtered cigars, pipe tobacco, e-products exclusively,
+other tobacco products, including smokeless, snus and hookah, or no one
+living in the home uses tobacco (4 levels)</td>
+<td>User guide E.12, PDF p. 277</td>
+</tr>
+<tr>
+<td>5</td>
+<td>R05_AX0066_05</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R05R_A_AX0066</td>
+<td>Recoded anyone who lives with you now: Cigarettes, cigars,
+cigarillos or filtered cigars, pipe tobacco, e-products exclusively,
+other tobacco products, including smokeless, snus and hookah, or no one
+living in the home uses tobacco (4 levels)</td>
+<td>User guide E.12, PDF p. 277</td>
+</tr>
+<tr>
+<td>5</td>
+<td>R05_AX0066_06</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R05R_A_AX0066</td>
+<td>Recoded anyone who lives with you now: Cigarettes, cigars,
+cigarillos or filtered cigars, pipe tobacco, e-products exclusively,
+other tobacco products, including smokeless, snus and hookah, or no one
+living in the home uses tobacco (4 levels)</td>
+<td>User guide E.12, PDF p. 277</td>
+</tr>
+<tr>
+<td>5</td>
+<td>R05_AX0066_07</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R05R_A_AX0066</td>
+<td>Recoded anyone who lives with you now: Cigarettes, cigars,
+cigarillos or filtered cigars, pipe tobacco, e-products exclusively,
+other tobacco products, including smokeless, snus and hookah, or no one
+living in the home uses tobacco (4 levels)</td>
+<td>User guide E.12, PDF p. 277</td>
+</tr>
+<tr>
+<td>5</td>
+<td>R05_AX0066_08</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R05R_A_AX0066</td>
+<td>Recoded anyone who lives with you now: Cigarettes, cigars,
+cigarillos or filtered cigars, pipe tobacco, e-products exclusively,
+other tobacco products, including smokeless, snus and hookah, or no one
+living in the home uses tobacco (4 levels)</td>
+<td>User guide E.12, PDF p. 277</td>
+</tr>
+<tr>
+<td>5</td>
+<td>R05_AX0066_09</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R05R_A_AX0066</td>
+<td>Recoded anyone who lives with you now: Cigarettes, cigars,
+cigarillos or filtered cigars, pipe tobacco, e-products exclusively,
+other tobacco products, including smokeless, snus and hookah, or no one
+living in the home uses tobacco (4 levels)</td>
+<td>User guide E.12, PDF p. 277</td>
+</tr>
+<tr>
+<td>5</td>
+<td>R05_YS1006_NB</td>
+<td>Youth</td>
+<td>replaced_by_derived</td>
+<td>R05R_Y_YS1006_NB</td>
+<td>Age range when first tried smokeless tobacco, even one or two times
+(3 levels)</td>
+<td>User guide E.12, PDF p. 280</td>
+</tr>
+<tr>
+<td>5</td>
+<td>R05_YS1007</td>
+<td>Youth</td>
+<td>replaced_by_derived</td>
+<td>R05R_Y_YS1007</td>
+<td>Age range when first started using smokeless tobacco fairly
+regularly (3 levels)</td>
+<td>User guide E.12, PDF p. 280</td>
+</tr>
+<tr>
+<td>5</td>
+<td>R05_YS1011_OS</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Flavor of first smokeless tobacco product used: Some other flavor –
+specify</td>
+<td>User guide E.11, PDF p. 271</td>
+</tr>
+<tr>
+<td>5</td>
+<td>R05_YS1033_OS</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Retail location where your smokeless tobacco is purchased most of
+the time: Somewhere else – specify</td>
+<td>User guide E.11, PDF p. 271</td>
+</tr>
+<tr>
+<td>5</td>
+<td>R05_YS1049</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Brand of smokeless tobacco usually/last used – specify</td>
+<td>User guide E.11, PDF p. 271</td>
+</tr>
+<tr>
+<td>5</td>
+<td>R05_YS1071</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Sub-brand of smokeless tobacco product usually/last used –
+specify</td>
+<td>User guide E.11, PDF p. 271</td>
+</tr>
+<tr>
+<td>5</td>
+<td>R05_YS1118_OS</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>In past 30 days, how you usually got your own smokeless tobacco –
+specify</td>
+<td>User guide E.11, PDF p. 271</td>
+</tr>
+<tr>
+<td>5</td>
+<td>R05_YS1120_NB</td>
+<td>Youth</td>
+<td>replaced_by_derived</td>
+<td>R05R_Y_YS1006_NB</td>
+<td>Age range when first tried smokeless tobacco, even one or two times
+(3 levels)</td>
+<td>User guide E.12, PDF p. 280</td>
+</tr>
+<tr>
+<td>5</td>
+<td>R05_YS1121</td>
+<td>Youth</td>
+<td>replaced_by_derived</td>
+<td>R05R_Y_YS1007</td>
+<td>Age range when first started using smokeless tobacco fairly
+regularly (3 levels)</td>
+<td>User guide E.12, PDF p. 280</td>
+</tr>
+<tr>
+<td>5</td>
+<td>R05_YS1131_OS</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>In past 30 days, used smokeless tobacco flavored to taste like: Some
+other flavor – specify</td>
+<td>User guide E.11, PDF p. 271</td>
+</tr>
+<tr>
+<td>5</td>
+<td>R05_YS1133_OS</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>In past 30 days, flavor of smokeless tobacco used most often: Some
+other flavor – specify</td>
+<td>User guide E.11, PDF p. 271</td>
+</tr>
+<tr>
+<td>5.5</td>
+<td>X05_AS1007_NB</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>X05R_A_AS1007_NB</td>
+<td>Age group when you first started using smokeless tobacco fairly
+regularly (6 levels)</td>
+<td>User guide E.14, PDF p. 293</td>
+</tr>
+<tr>
+<td>5.5</td>
+<td>X05_AS1011_OS</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Flavor of smokeless tobacco when first started using: Some other
+flavor – specify</td>
+<td>User guide E.13, PDF p. 285</td>
+</tr>
+<tr>
+<td>5.5</td>
+<td>X05_AS1012_OS</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Smokeless tobacco flavor usually/last used: Some other flavor –
+specify</td>
+<td>User guide E.13, PDF p. 285</td>
+</tr>
+<tr>
+<td>5.5</td>
+<td>X05_AS1020_NB</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>X05R_A_AS1020_NB</td>
+<td>Age group when you first started using smokeless tobacco every day
+(6 levels)</td>
+<td>User guide E.14, PDF p. 293</td>
+</tr>
+<tr>
+<td>5.5</td>
+<td>X05_AS1033_OS</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Retail location where your smokeless tobacco is purchased most of
+the time: Somewhere else – specify</td>
+<td>User guide E.13, PDF p. 283</td>
+</tr>
+<tr>
+<td>5.5</td>
+<td>X05_AS1049</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Brand of smokeless tobacco usually/last used – specify</td>
+<td>User guide E.13, PDF p. 283</td>
+</tr>
+<tr>
+<td>5.5</td>
+<td>X05_AS1071</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Sub-brand of smokeless tobacco product usually/last used–
+specify</td>
+<td>User guide E.13, PDF p. 283</td>
+</tr>
+<tr>
+<td>5.5</td>
+<td>X05_AS1121_NB</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>X05R_A_AS1007_NB</td>
+<td>Age group when you first started using smokeless tobacco fairly
+regularly (6 levels)</td>
+<td>User guide E.14, PDF p. 293</td>
+</tr>
+<tr>
+<td>5.5</td>
+<td>X05_AS1122_NB</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>X05R_A_AS1020_NB</td>
+<td>Age group when you first started using smokeless tobacco every day
+(6 levels)</td>
+<td>User guide E.14, PDF p. 293</td>
+</tr>
+<tr>
+<td>5.5</td>
+<td>X05_AS1131_OS</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>In past 30 days, smokeless tobacco flavor used: Some other flavor –
+specify</td>
+<td>User guide E.13, PDF p. 285</td>
+</tr>
+<tr>
+<td>5.5</td>
+<td>X05_AS1133_OS</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>In past 30 days, flavor of smokeless tobacco used most often: Some
+other flavor – specify</td>
+<td>User guide E.13, PDF p. 286</td>
+</tr>
+<tr>
+<td>5.5</td>
+<td>X05_YS1006_NB</td>
+<td>Youth</td>
+<td>replaced_by_derived</td>
+<td>X05R_Y_YS1006_NB</td>
+<td>Age range when first tried smokeless tobacco, even one or two times
+(3 levels)</td>
+<td>User guide E.14, PDF p. 299</td>
+</tr>
+<tr>
+<td>5.5</td>
+<td>X05_YS1007</td>
+<td>Youth</td>
+<td>replaced_by_derived</td>
+<td>X05R_Y_YS1007</td>
+<td>Age range when first started using smokeless tobacco fairly
+regularly (3 levels)</td>
+<td>User guide E.14, PDF p. 299</td>
+</tr>
+<tr>
+<td>5.5</td>
+<td>X05_YS1011_OS</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Flavor of first smokeless tobacco product used: Some other flavor –
+specify</td>
+<td>User guide E.13, PDF p. 290</td>
+</tr>
+<tr>
+<td>5.5</td>
+<td>X05_YS1033_OS</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Retail location where your smokeless tobacco is purchased most of
+the time: Somewhere else – specify</td>
+<td>User guide E.13, PDF p. 290</td>
+</tr>
+<tr>
+<td>5.5</td>
+<td>X05_YS1049</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Brand of smokeless tobacco usually/last used – specify</td>
+<td>User guide E.13, PDF p. 290</td>
+</tr>
+<tr>
+<td>5.5</td>
+<td>X05_YS1071</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Sub-brand of smokeless tobacco product usually/last used –
+specify</td>
+<td>User guide E.13, PDF p. 290</td>
+</tr>
+<tr>
+<td>5.5</td>
+<td>X05_YS1118_OS</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>In past 30 days, how you usually got your own smokeless tobacco –
+specify</td>
+<td>User guide E.13, PDF p. 290</td>
+</tr>
+<tr>
+<td>5.5</td>
+<td>X05_YS1120_NB</td>
+<td>Youth</td>
+<td>replaced_by_derived</td>
+<td>X05R_Y_YS1006_NB</td>
+<td>Age range when first tried smokeless tobacco, even one or two times
+(3 levels)</td>
+<td>User guide E.14, PDF p. 299</td>
+</tr>
+<tr>
+<td>5.5</td>
+<td>X05_YS1121</td>
+<td>Youth</td>
+<td>replaced_by_derived</td>
+<td>X05R_Y_YS1007</td>
+<td>Age range when first started using smokeless tobacco fairly
+regularly (3 levels)</td>
+<td>User guide E.14, PDF p. 299</td>
+</tr>
+<tr>
+<td>5.5</td>
+<td>X05_YS1131_OS</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>In past 30 days, used smokeless tobacco flavored to taste like: Some
+other flavor – specify</td>
+<td>User guide E.13, PDF p. 290</td>
+</tr>
+<tr>
+<td>5.5</td>
+<td>X05_YS1133_OS</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>In past 30 days, flavor of smokeless tobacco used most often: Some
+other flavor – specify</td>
+<td>User guide E.13, PDF p. 290</td>
+</tr>
+<tr>
+<td>ATS</td>
+<td>T05_AS1011_OS</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Flavor of smokeless tobacco when first started using: Some other
+flavor – specify</td>
+<td>User guide E.15, PDF p. 303</td>
+</tr>
+<tr>
+<td>ATS</td>
+<td>T05_AS1033_OS</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Retail location where your smokeless tobacco is purchased most of
+the time: Somewhere else – specify</td>
+<td>User guide E.15, PDF p. 303</td>
+</tr>
+<tr>
+<td>ATS</td>
+<td>T05_AS1048_OS</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Brand of smokeless tobacco usually used – specify</td>
+<td>User guide E.15, PDF p. 303</td>
+</tr>
+<tr>
+<td>ATS</td>
+<td>T05_AS1070_OS</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Sub-brand of smokeless tobacco product usually used – specify</td>
+<td>User guide E.15, PDF p. 303</td>
+</tr>
+<tr>
+<td>ATS</td>
+<td>T05_AS1131_OS</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>In past 30 days, smokeless tobacco flavor used: Some other flavor –
+specify</td>
+<td>User guide E.15, PDF p. 303</td>
+</tr>
+<tr>
+<td>ATS</td>
+<td>T05_AS1133_OS</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>In past 30 days, flavor of smokeless tobacco used most often: Some
+other flavor – specify</td>
+<td>User guide E.15, PDF p. 303</td>
+</tr>
+<tr>
+<td>6</td>
+<td>R06_AS1006</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R06R_A_AS1006</td>
+<td>Age group when you first used smokeless tobacco, even one or two
+times (6 levels)</td>
+<td>User guide E.18, PDF p. 317</td>
+</tr>
+<tr>
+<td>6</td>
+<td>R06_AS1007</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R06R_A_AS1007</td>
+<td>Age group when you first started using smokeless tobacco fairly
+regularly (6 levels)</td>
+<td>User guide E.18, PDF p. 318</td>
+</tr>
+<tr>
+<td>6</td>
+<td>R06_AS1011_OS</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Flavor of smokeless tobacco when first started using: Some other
+flavor – specify</td>
+<td>User guide E.17, PDF p. 308</td>
+</tr>
+<tr>
+<td>6</td>
+<td>R06_AS1012_OS</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Smokeless tobacco flavor usually/last used: Some other flavor –
+specify</td>
+<td>User guide E.17, PDF p. 308</td>
+</tr>
+<tr>
+<td>6</td>
+<td>R06_AS1020</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R06R_A_AS1020</td>
+<td>Age group when you first started using smokeless tobacco every day
+(6 levels)</td>
+<td>User guide E.18, PDF p. 318</td>
+</tr>
+<tr>
+<td>6</td>
+<td>R06_AS1033_OS</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Retail location where your smokeless tobacco is purchased most of
+the time: Somewhere else – specify</td>
+<td>User guide E.17, PDF p. 308</td>
+</tr>
+<tr>
+<td>6</td>
+<td>R06_AS1049</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Brand of smokeless tobacco usually/last used – specify</td>
+<td>User guide E.17, PDF p. 308</td>
+</tr>
+<tr>
+<td>6</td>
+<td>R06_AS1071</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Sub-brand of smokeless tobacco product usually/last used –
+specify</td>
+<td>User guide E.17, PDF p. 308</td>
+</tr>
+<tr>
+<td>6</td>
+<td>R06_AS1118_OS</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>How you usually get your own smokeless tobacco: Some other way –
+specify</td>
+<td>User guide E.17, PDF p. 308</td>
+</tr>
+<tr>
+<td>6</td>
+<td>R06_AS1120</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R06R_A_AS1006</td>
+<td>Age group when you first used smokeless tobacco, even one or two
+times (6 levels)</td>
+<td>User guide E.18, PDF p. 317</td>
+</tr>
+<tr>
+<td>6</td>
+<td>R06_AS1121</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R06R_A_AS1007</td>
+<td>Age group when you first started using smokeless tobacco fairly
+regularly (6 levels)</td>
+<td>User guide E.18, PDF p. 318</td>
+</tr>
+<tr>
+<td>6</td>
+<td>R06_AS1122</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R06R_A_AS1020</td>
+<td>Age group when you first started using smokeless tobacco every day
+(6 levels)</td>
+<td>User guide E.18, PDF p. 318</td>
+</tr>
+<tr>
+<td>6</td>
+<td>R06_AS1131_OS</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>In past 30 days, smokeless tobacco flavor used: Some other flavor –
+specify</td>
+<td>User guide E.17, PDF p. 308</td>
+</tr>
+<tr>
+<td>6</td>
+<td>R06_AS1133_OS</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>In past 30 days, flavor of smokeless tobacco used most often: Some
+other flavor – specify</td>
+<td>User guide E.17, PDF p. 308</td>
+</tr>
+<tr>
+<td>6</td>
+<td>R06_YS1006</td>
+<td>Youth</td>
+<td>replaced_by_derived</td>
+<td>R06R_Y_YS1006</td>
+<td>Age range when first tried smokeless tobacco, even one or two times
+(3 levels)</td>
+<td>User guide E.18, PDF p. 325</td>
+</tr>
+<tr>
+<td>6</td>
+<td>R06_YS1007</td>
+<td>Youth</td>
+<td>replaced_by_derived</td>
+<td>R06R_Y_YS1007</td>
+<td>Age range when first started using smokeless tobacco fairly
+regularly (3 levels)</td>
+<td>User guide E.18, PDF p. 326</td>
+</tr>
+<tr>
+<td>6</td>
+<td>R06_YS1011_OS</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Flavor of first smokeless tobacco product used: Some other flavor –
+specify</td>
+<td>User guide E.17, PDF p. 314</td>
+</tr>
+<tr>
+<td>6</td>
+<td>R06_YS1033_OS</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Retail location where your smokeless tobacco is purchased most of
+the time: Somewhere else – specify</td>
+<td>User guide E.17, PDF p. 314</td>
+</tr>
+<tr>
+<td>6</td>
+<td>R06_YS1049</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Brand of smokeless tobacco usually/last used – specify</td>
+<td>User guide E.17, PDF p. 314</td>
+</tr>
+<tr>
+<td>6</td>
+<td>R06_YS1071</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Sub-brand of smokeless tobacco product usually/last used –
+specify</td>
+<td>User guide E.17, PDF p. 314</td>
+</tr>
+<tr>
+<td>6</td>
+<td>R06_YS1118_OS</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>In past 30 days, how you usually got your own smokeless tobacco:
+Some other way – specify</td>
+<td>User guide E.17, PDF p. 314</td>
+</tr>
+<tr>
+<td>6</td>
+<td>R06_YS1120</td>
+<td>Youth</td>
+<td>replaced_by_derived</td>
+<td>R06R_Y_YS1006</td>
+<td>Age range when first tried smokeless tobacco, even one or two times
+(3 levels)</td>
+<td>User guide E.18, PDF p. 325</td>
+</tr>
+<tr>
+<td>6</td>
+<td>R06_YS1121</td>
+<td>Youth</td>
+<td>replaced_by_derived</td>
+<td>R06R_Y_YS1007</td>
+<td>Age range when first started using smokeless tobacco fairly
+regularly (3 levels)</td>
+<td>User guide E.18, PDF p. 326</td>
+</tr>
+<tr>
+<td>6</td>
+<td>R06_YS1131_OS</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>In past 30 days, used smokeless tobacco flavored to taste like: Some
+other flavor – specify</td>
+<td>User guide E.17, PDF p. 314</td>
+</tr>
+<tr>
+<td>6</td>
+<td>R06_YS1133_OS</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>In past 30 days, flavor of smokeless tobacco used most often: Some
+other flavor – specify</td>
+<td>User guide E.17, PDF p. 314</td>
+</tr>
+<tr>
+<td>7</td>
+<td>R07_AS1006</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R07R_A_AS1006</td>
+<td>Age group when you first used smokeless tobacco, even one or two
+times (6 levels)</td>
+<td>User guide E.20, PDF p. 342</td>
+</tr>
+<tr>
+<td>7</td>
+<td>R07_AS1007</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R07R_A_AS1007</td>
+<td>Age group when you first started using smokeless tobacco fairly
+regularly (6 levels)</td>
+<td>User guide E.20, PDF p. 342</td>
+</tr>
+<tr>
+<td>7</td>
+<td>R07_AS1011_OS</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Flavor of smokeless tobacco when first started using: Some other
+flavor – specify</td>
+<td>User guide E.19, PDF p. 332</td>
+</tr>
+<tr>
+<td>7</td>
+<td>R07_AS1012_OS</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Smokeless tobacco flavor usually/last used: Some other flavor –
+specify</td>
+<td>User guide E.19, PDF p. 332</td>
+</tr>
+<tr>
+<td>7</td>
+<td>R07_AS1020</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R07R_A_AS1020</td>
+<td>Age group when you first started using smokeless tobacco every day
+(6 levels)</td>
+<td>User guide E.20, PDF p. 342</td>
+</tr>
+<tr>
+<td>7</td>
+<td>R07_AS1033_OS</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Retail location where your smokeless tobacco is purchased most of
+the time: Somewhere else – specify</td>
+<td>User guide E.19, PDF p. 332</td>
+</tr>
+<tr>
+<td>7</td>
+<td>R07_AS1049</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Brand of smokeless tobacco usually/last used – specify</td>
+<td>User guide E.19, PDF p. 332</td>
+</tr>
+<tr>
+<td>7</td>
+<td>R07_AS1071</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Sub-brand of smokeless tobacco product usually/last used –
+specify</td>
+<td>User guide E.19, PDF p. 332</td>
+</tr>
+<tr>
+<td>7</td>
+<td>R07_AS1118_OS</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>How you usually get your own smokeless tobacco: Some other way –
+specify</td>
+<td>User guide E.19, PDF p. 332</td>
+</tr>
+<tr>
+<td>7</td>
+<td>R07_AS1120</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R07R_A_AS1006</td>
+<td>Age group when you first used smokeless tobacco, even one or two
+times (6 levels)</td>
+<td>User guide E.20, PDF p. 342</td>
+</tr>
+<tr>
+<td>7</td>
+<td>R07_AS1121</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R07R_A_AS1007</td>
+<td>Age group when you first started using smokeless tobacco fairly
+regularly (6 levels)</td>
+<td>User guide E.20, PDF p. 342</td>
+</tr>
+<tr>
+<td>7</td>
+<td>R07_AS1122</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R07R_A_AS1020</td>
+<td>Age group when you first started using smokeless tobacco every day
+(6 levels)</td>
+<td>User guide E.20, PDF p. 342</td>
+</tr>
+<tr>
+<td>7</td>
+<td>R07_AS1131_OS</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>In past 30 days, smokeless tobacco flavor used: Some other flavor –
+specify</td>
+<td>User guide E.19, PDF p. 332</td>
+</tr>
+<tr>
+<td>7</td>
+<td>R07_AS1133_OS</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>In past 30 days, flavor of smokeless tobacco used most often: Some
+other flavor – specify</td>
+<td>User guide E.19, PDF p. 332</td>
+</tr>
+<tr>
+<td>7</td>
+<td>R07_YS1006</td>
+<td>Youth</td>
+<td>replaced_by_derived</td>
+<td>R07R_Y_YS1006</td>
+<td>Age range when first tried smokeless tobacco, even one or two times
+(3 levels)</td>
+<td>User guide E.20, PDF p. 350</td>
+</tr>
+<tr>
+<td>7</td>
+<td>R07_YS1007</td>
+<td>Youth</td>
+<td>replaced_by_derived</td>
+<td>R07R_Y_YS1007</td>
+<td>Age range when first started using smokeless tobacco fairly
+regularly (3 levels)</td>
+<td>User guide E.20, PDF p. 350</td>
+</tr>
+<tr>
+<td>7</td>
+<td>R07_YS1011_OS</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Flavor of first smokeless tobacco product used: Some other flavor –
+specify</td>
+<td>User guide E.19, PDF p. 339</td>
+</tr>
+<tr>
+<td>7</td>
+<td>R07_YS1033_OS</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Retail location where your smokeless tobacco is purchased most of
+the time: Somewhere else – specify</td>
+<td>User guide E.19, PDF p. 339</td>
+</tr>
+<tr>
+<td>7</td>
+<td>R07_YS1049</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Brand of smokeless tobacco usually/last used – specify</td>
+<td>User guide E.19, PDF p. 339</td>
+</tr>
+<tr>
+<td>7</td>
+<td>R07_YS1071</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Sub-brand of smokeless tobacco product usually/last used –
+specify</td>
+<td>User guide E.19, PDF p. 339</td>
+</tr>
+<tr>
+<td>7</td>
+<td>R07_YS1118_OS</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>In past 30 days, how you usually got your own smokeless tobacco:
+Some other way – specify</td>
+<td>User guide E.19, PDF p. 339</td>
+</tr>
+<tr>
+<td>7</td>
+<td>R07_YS1120</td>
+<td>Youth</td>
+<td>replaced_by_derived</td>
+<td>R07R_Y_YS1006</td>
+<td>Age range when first tried smokeless tobacco, even one or two times
+(3 levels)</td>
+<td>User guide E.20, PDF p. 350</td>
+</tr>
+<tr>
+<td>7</td>
+<td>R07_YS1121</td>
+<td>Youth</td>
+<td>replaced_by_derived</td>
+<td>R07R_Y_YS1007</td>
+<td>Age range when first started using smokeless tobacco fairly
+regularly (3 levels)</td>
+<td>User guide E.20, PDF p. 350</td>
+</tr>
+<tr>
+<td>7</td>
+<td>R07_YS1131_OS</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>In past 30 days, used smokeless tobacco flavored to taste like: Some
+other flavor – specify</td>
+<td>User guide E.19, PDF p. 339</td>
+</tr>
+<tr>
+<td>7</td>
+<td>R07_YS1133_OS</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>In past 30 days, flavor of smokeless tobacco used most often: Some
+other flavor – specify</td>
+<td>User guide E.19, PDF p. 339</td>
+</tr>
+<tr>
+<td>7.5</td>
+<td>X07_AS1006</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>X07R_A_AS1006</td>
+<td>Age group when you first used smokeless tobacco, even one or two
+times (6 levels)</td>
+<td>User guide E.22, PDF p. 368</td>
+</tr>
+<tr>
+<td>7.5</td>
+<td>X07_AS1007</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>X07R_A_AS1007</td>
+<td>Age group when you first started using smokeless tobacco fairly
+regularly (6 levels)</td>
+<td>User guide E.22, PDF p. 368</td>
+</tr>
+<tr>
+<td>7.5</td>
+<td>X07_AS1011_OS</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Flavor of smokeless tobacco when first started using: Some other
+flavor – specify</td>
+<td>User guide E.21, PDF p. 357</td>
+</tr>
+<tr>
+<td>7.5</td>
+<td>X07_AS1012_OS</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Smokeless tobacco flavor usually/last used: Some other flavor –
+specify</td>
+<td>User guide E.21, PDF p. 357</td>
+</tr>
+<tr>
+<td>7.5</td>
+<td>X07_AS1020</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>X07R_A_AS1020</td>
+<td>Age group when you first started using smokeless tobacco every day
+(6 levels)</td>
+<td>User guide E.22, PDF p. 368</td>
+</tr>
+<tr>
+<td>7.5</td>
+<td>X07_AS1033_OS</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Retail location where your smokeless tobacco is purchased most of
+the time: Somewhere else – specify</td>
+<td>User guide E.21, PDF p. 357</td>
+</tr>
+<tr>
+<td>7.5</td>
+<td>X07_AS1049</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Brand of smokeless tobacco usually/last used – specify</td>
+<td>User guide E.21, PDF p. 357</td>
+</tr>
+<tr>
+<td>7.5</td>
+<td>X07_AS1071</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Sub-brand of smokeless tobacco product usually/last used –
+specify</td>
+<td>User guide E.21, PDF p. 357</td>
+</tr>
+<tr>
+<td>7.5</td>
+<td>X07_AS1118_OS</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>How you usually get your own smokeless tobacco: Some other way –
+specify</td>
+<td>User guide E.21, PDF p. 357</td>
+</tr>
+<tr>
+<td>7.5</td>
+<td>X07_AS1120</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>X07R_A_AS1006</td>
+<td>Age group when you first used smokeless tobacco, even one or two
+times (6 levels)</td>
+<td>User guide E.22, PDF p. 368</td>
+</tr>
+<tr>
+<td>7.5</td>
+<td>X07_AS1121</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>X07R_A_AS1007</td>
+<td>Age group when you first started using smokeless tobacco fairly
+regularly (6 levels)</td>
+<td>User guide E.22, PDF p. 368</td>
+</tr>
+<tr>
+<td>7.5</td>
+<td>X07_AS1122</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>X07R_A_AS1020</td>
+<td>Age group when you first started using smokeless tobacco every day
+(6 levels)</td>
+<td>User guide E.22, PDF p. 368</td>
+</tr>
+<tr>
+<td>7.5</td>
+<td>X07_AS1131_OS</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>In past 30 days, smokeless tobacco flavor used: Some other flavor –
+specify</td>
+<td>User guide E.21, PDF p. 357</td>
+</tr>
+<tr>
+<td>7.5</td>
+<td>X07_AS1133_OS</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>In past 30 days, flavor of smokeless tobacco used most often: Some
+other flavor – specify</td>
+<td>User guide E.21, PDF p. 357</td>
+</tr>
+<tr>
+<td>7.5</td>
+<td>X07_YS1006</td>
+<td>Youth</td>
+<td>replaced_by_derived</td>
+<td>X07R_Y_YS1006</td>
+<td>Age range when first tried smokeless tobacco, even one or two times
+(3 levels)</td>
+<td>User guide E.22, PDF p. 375</td>
+</tr>
+<tr>
+<td>7.5</td>
+<td>X07_YS1007</td>
+<td>Youth</td>
+<td>replaced_by_derived</td>
+<td>X07R_Y_YS1007</td>
+<td>Age range when first started using smokeless tobacco fairly
+regularly (3 levels)</td>
+<td>User guide E.22, PDF p. 375</td>
+</tr>
+<tr>
+<td>7.5</td>
+<td>X07_YS1011_OS</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Flavor of first smokeless tobacco product used: Some other flavor –
+specify</td>
+<td>User guide E.21, PDF p. 364</td>
+</tr>
+<tr>
+<td>7.5</td>
+<td>X07_YS1033_OS</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Retail location where your smokeless tobacco is purchased most of
+the time: Somewhere else – specify</td>
+<td>User guide E.21, PDF p. 364</td>
+</tr>
+<tr>
+<td>7.5</td>
+<td>X07_YS1049</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Brand of smokeless tobacco usually/last used – specify</td>
+<td>User guide E.21, PDF p. 364</td>
+</tr>
+<tr>
+<td>7.5</td>
+<td>X07_YS1071</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Sub-brand of smokeless tobacco product usually/last used –
+specify</td>
+<td>User guide E.21, PDF p. 365</td>
+</tr>
+<tr>
+<td>7.5</td>
+<td>X07_YS1118_OS</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>In past 30 days, how you usually got your own smokeless tobacco:
+Some other way – specify</td>
+<td>User guide E.21, PDF p. 365</td>
+</tr>
+<tr>
+<td>7.5</td>
+<td>X07_YS1120</td>
+<td>Youth</td>
+<td>replaced_by_derived</td>
+<td>X07R_Y_YS1006</td>
+<td>Age range when first tried smokeless tobacco, even one or two times
+(3 levels)</td>
+<td>User guide E.22, PDF p. 375</td>
+</tr>
+<tr>
+<td>7.5</td>
+<td>X07_YS1121</td>
+<td>Youth</td>
+<td>replaced_by_derived</td>
+<td>X07R_Y_YS1007</td>
+<td>Age range when first started using smokeless tobacco fairly
+regularly (3 levels)</td>
+<td>User guide E.22, PDF p. 375</td>
+</tr>
+<tr>
+<td>7.5</td>
+<td>X07_YS1131_OS</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>In past 30 days, used smokeless tobacco flavored to taste like: Some
+other flavor – specify</td>
+<td>User guide E.21, PDF p. 365</td>
+</tr>
+<tr>
+<td>7.5</td>
+<td>X07_YS1133_OS</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>In past 30 days, flavor of smokeless tobacco used most often: Some
+other flavor – specify</td>
+<td>User guide E.21, PDF p. 365</td>
+</tr>
+<tr>
+<td>8</td>
+<td>R08_AS1006</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R08R_A_AS1006</td>
+<td>Age group when you first used smokeless tobacco, even one or two
+times (6 levels)</td>
+<td>User guide E.24, PDF p. 392</td>
+</tr>
+<tr>
+<td>8</td>
+<td>R08_AS1007</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R08R_A_AS1007</td>
+<td>Age group when you first started using smokeless tobacco fairly
+regularly (6 levels)</td>
+<td>User guide E.24, PDF p. 392</td>
+</tr>
+<tr>
+<td>8</td>
+<td>R08_AS1011_OS</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Flavor of smokeless tobacco when first started using: Some other
+flavor – specify</td>
+<td>User guide E.23, PDF p. 382</td>
+</tr>
+<tr>
+<td>8</td>
+<td>R08_AS1012_OS</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Smokeless tobacco flavor usually/last used: Some other flavor –
+specify</td>
+<td>User guide E.23, PDF p. 382</td>
+</tr>
+<tr>
+<td>8</td>
+<td>R08_AS1020</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R08R_A_AS1020</td>
+<td>Age group when you first started using smokeless tobacco every day
+(6 levels)</td>
+<td>User guide E.24, PDF p. 392</td>
+</tr>
+<tr>
+<td>8</td>
+<td>R08_AS1033_OS</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Retail location where your smokeless tobacco is purchased most of
+the time: Somewhere else – specify</td>
+<td>User guide E.23, PDF p. 382</td>
+</tr>
+<tr>
+<td>8</td>
+<td>R08_AS1049</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Brand of smokeless tobacco usually/last used – specify</td>
+<td>User guide E.23, PDF p. 382</td>
+</tr>
+<tr>
+<td>8</td>
+<td>R08_AS1071</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Sub-brand of smokeless tobacco product usually/last used –
+specify</td>
+<td>User guide E.23, PDF p. 382</td>
+</tr>
+<tr>
+<td>8</td>
+<td>R08_AS1118_OS</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>How you usually get your own smokeless tobacco: Some other way –
+specify</td>
+<td>User guide E.23, PDF p. 382</td>
+</tr>
+<tr>
+<td>8</td>
+<td>R08_AS1120</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R08R_A_AS1006</td>
+<td>Age group when you first used smokeless tobacco, even one or two
+times (6 levels)</td>
+<td>User guide E.24, PDF p. 392</td>
+</tr>
+<tr>
+<td>8</td>
+<td>R08_AS1121</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R08R_A_AS1007</td>
+<td>Age group when you first started using smokeless tobacco fairly
+regularly (6 levels)</td>
+<td>User guide E.24, PDF p. 392</td>
+</tr>
+<tr>
+<td>8</td>
+<td>R08_AS1122</td>
+<td>Adult</td>
+<td>replaced_by_derived</td>
+<td>R08R_A_AS1020</td>
+<td>Age group when you first started using smokeless tobacco every day
+(6 levels)</td>
+<td>User guide E.24, PDF p. 392</td>
+</tr>
+<tr>
+<td>8</td>
+<td>R08_AS1131_OS</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>In past 30 days, smokeless tobacco flavor used: Some other flavor –
+specify</td>
+<td>User guide E.23, PDF p. 382</td>
+</tr>
+<tr>
+<td>8</td>
+<td>R08_AS1133_OS</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>In past 30 days, flavor of smokeless tobacco used most often: Some
+other flavor – specify</td>
+<td>User guide E.23, PDF p. 382</td>
+</tr>
+<tr>
+<td>8</td>
+<td>R08_AX0245S_OS</td>
+<td>Adult</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>In past 30 days, noticed smokeless tobacco being advertised:
+Somewhere else – specify</td>
+<td>User guide E.23, PDF p. 383</td>
+</tr>
+<tr>
+<td>8</td>
+<td>R08_YS1006</td>
+<td>Youth</td>
+<td>replaced_by_derived</td>
+<td>R08R_Y_YS1006</td>
+<td>Age range when first tried smokeless tobacco, even one or two times
+(3 levels)</td>
+<td>User guide E.24, PDF p. 399</td>
+</tr>
+<tr>
+<td>8</td>
+<td>R08_YS1007</td>
+<td>Youth</td>
+<td>replaced_by_derived</td>
+<td>R08R_Y_YS1007</td>
+<td>Age range when first started using smokeless tobacco fairly
+regularly (3 levels)</td>
+<td>User guide E.24, PDF p. 400</td>
+</tr>
+<tr>
+<td>8</td>
+<td>R08_YS1011_OS</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Flavor of first smokeless tobacco product used: Some other flavor –
+specify</td>
+<td>User guide E.23, PDF p. 388</td>
+</tr>
+<tr>
+<td>8</td>
+<td>R08_YS1033_OS</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Retail location where your smokeless tobacco is purchased most of
+the time: Somewhere else – specify</td>
+<td>User guide E.23, PDF p. 388</td>
+</tr>
+<tr>
+<td>8</td>
+<td>R08_YS1049</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Brand of smokeless tobacco usually/last used – specify</td>
+<td>User guide E.23, PDF p. 388</td>
+</tr>
+<tr>
+<td>8</td>
+<td>R08_YS1071</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Sub-brand of smokeless tobacco product usually/last used –
+specify</td>
+<td>User guide E.23, PDF p. 388</td>
+</tr>
+<tr>
+<td>8</td>
+<td>R08_YS1118_OS</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>In past 30 days, how you usually got your own smokeless tobacco:
+Some other way – specify</td>
+<td>User guide E.23, PDF p. 388</td>
+</tr>
+<tr>
+<td>8</td>
+<td>R08_YS1120</td>
+<td>Youth</td>
+<td>replaced_by_derived</td>
+<td>R08R_Y_YS1006</td>
+<td>Age range when first tried smokeless tobacco, even one or two times
+(3 levels)</td>
+<td>User guide E.24, PDF p. 399</td>
+</tr>
+<tr>
+<td>8</td>
+<td>R08_YS1121</td>
+<td>Youth</td>
+<td>replaced_by_derived</td>
+<td>R08R_Y_YS1007</td>
+<td>Age range when first started using smokeless tobacco fairly
+regularly (3 levels)</td>
+<td>User guide E.24, PDF p. 400</td>
+</tr>
+<tr>
+<td>8</td>
+<td>R08_YS1131_OS</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>In past 30 days, used smokeless tobacco flavored to taste like: Some
+other flavor – specify</td>
+<td>User guide E.23, PDF p. 388</td>
+</tr>
+<tr>
+<td>8</td>
+<td>R08_YS1133_OS</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>In past 30 days, flavor of smokeless tobacco used most often: Some
+other flavor – specify</td>
+<td>User guide E.23, PDF p. 388</td>
+</tr>
+<tr>
+<td>8</td>
+<td>R08_YX0245S_OS</td>
+<td>Youth</td>
+<td>entirely_excluded</td>
+<td></td>
+<td>Somewhere else – specify In past 30 days, noticed smokeless tobacco
+being advertised: Somewhere else – specify</td>
+<td>User guide E.23, PDF p. 390</td>
+</tr>
+</tbody>
+</table>
+<p>Annotated instruments: 174 items have a skip error noted in at least
+one wave and 262 a data error (listed in
+products/smokeless_skip_patterns.md).</p>
+</body>
+</html>
