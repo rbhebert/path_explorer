@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PATH Study documentation explorer</title>
+<meta name="description" content="Unofficial searchable guide to the PATH Study documentation: find survey items by topic, product type, flavor, wave and survey, see who was asked each question, and go to the codebook page. No microdata.">
 <style>:root {
   --bg: #f7f7f5; --panel: #ffffff; --ink: #1d1f23; --muted: #5d6470; --line: #e2e2dc;
   --accent: #2b5d8a; --accent-soft: #e6eef6; --warn: #a1521b; --warn-soft: #fbeee3;
@@ -350,13 +351,13 @@ a.ref { cursor: pointer; text-decoration: underline dotted; }</style>
 
   <h3>Steps</h3>
   <ol class="steps">
-    <li><b>Register and unpack</b>. The ICPSR zip is recorded with a SHA-256 checksum and unpacked add-only.</li>
-    <li><b>Parse the codebooks</b>. <span data-meta="n_codebooks"></span> codebooks become one table of <span data-meta="n_codebook_vars"></span> variable entries and one of value labels. Checks on every codebook: variable counts, one type and valid-N line per variable, no duplicate names, frequency tables summing to their totals.</li>
+    <li><b>Register and unpack</b>. Each ICPSR documentation bundle is unpacked as downloaded, and every file is logged with a checksum so that a later version can be compared file by file.</li>
+    <li><b>Parse the codebooks</b>. The codebooks of all six studies are parsed; the <span data-meta="n_codebooks"></span> public-use codebooks (36498 and 37786) become one table of <span data-meta="n_codebook_vars"></span> variable entries and one of value labels. Checks on every codebook: variable counts, one type and valid-N line per variable, no duplicate names, frequency tables summing to their totals.</li>
     <li><b>Skip patterns</b>. Each item's ASK text per wave, normalized, compared between consecutive waves along Waves 1-8 (<span data-meta="n_changes"></span> changes); each special collection (4.5, 5.5, PATH-ATS, 7.5) is also compared with the primary waves before and after it (<span data-meta="n_changes_special"></span> changes). <span data-meta="n_skip_items"></span> items have ASK text.</li>
     <li><b>Topic tags</b> (Claude Opus 5.5). Every questionnaire item gets product and topic-domain codes: <span data-meta="n_vars"></span> variables, <span data-meta="n_items"></span> items. In the special collections, <span data-meta="n_label_match"></span> variables whose label matches already-tagged items (all with the same tags) took those tags without being sent to the model; they are marked <span class="tag lm">label match</span>.</li>
     <li><b>Product types and flavors</b> (Claude Opus 5.5). Items about tobacco, nicotine, or cannabis get the device or form, flavors, the use they refer to, how they measure use, and nicotine attributes (<span data-meta="n_tagged_05b"></span> variables). The words naming each type and flavor are copied from the item and checked against its text in code; flavors listed only as examples are kept apart; for items recording one flavor option, the code is checked against the option's own words.</li>
     <li><b>Skip-pattern changes</b> (Claude Sonnet 5.5). Each distinct pair of ASK texts is classified (definitions under Codes): <span data-meta="n_changes"></span> changes along Waves 1-8 and <span data-meta="n_changes_special"></span> special-collection comparisons.</li>
-    <li><b>Document facts</b>. Facts from the user guide and nonresponse reports with page and verbatim quote, the quote checked against the PDF text (<span data-meta="n_facts_verified"></span> of <span data-meta="n_facts"></span> verified on the cited page). Not in this explorer; the verified ones are in <a href="kb/study_design.html">study_design.md</a> in the knowledge base.</li>
+    <li><b>Document facts</b>. Facts from the user guide and nonresponse reports with page and verbatim quote, the quote checked against the PDF text (<span data-meta="n_facts_verified"></span> of <span data-meta="n_facts"></span> verified on the cited page). Kept for reference; not published on this site.</li>
     <li><b>Reference tables</b>. Crosswalks, brand guide, user guide Appendices E (withheld items) and F (outliers).</li>
     <li><b>Annotated instruments</b>. The questionnaire PDFs give routing for items whose codebook entry has no ASK text, and mark skip errors (<code>**</code>) and data errors (<code>***</code>): <span data-meta="n_inst_matched"></span> variables matched to an instrument block, <span data-meta="n_skip_error"></span> with a skip error, <span data-meta="n_data_error"></span> with a data error.</li>
     <li><b>Instrument routing changes</b> (Claude Sonnet 5.5). Where the codebook lacks ASK text in one of two waves, both waves' instrument texts are compared and classified like step 6: <span data-meta="n_changes_instrument"></span> changes.</li>

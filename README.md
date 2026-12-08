@@ -8,11 +8,11 @@ An unofficial, searchable guide to the documentation of the Population Assessmen
 
 It is built from the ICPSR "Documentation Only" bundles of six PATH Study releases: the public-use files (Waves 1-8) and special collections (Waves 4.5, 5.5, 7.5 and PATH-ATS), plus the codebooks of the restricted-use, biomarker and master linkage files. Those bundles hold 567 documentation PDFs (141,071 pages); the site is built from 407 of them (94,178 pages): the codebooks, annotated questionnaires, user guide and nonresponse reports.
 
-The site contains **no PATH microdata**. To use the data, apply through ICPSR.
+The site contains **no PATH microdata**. The data are distributed by ICPSR: the public-use files to registered users, the restricted-use and biomarker files under a data use agreement.
 
 ## What is in this repository
 
-The built site only: one self-contained `index.html`, and a Markdown and HTML knowledge base in `kb/`. The pipeline that builds it (parsing the codebooks and questionnaires, tagging items, comparing skip patterns) is not public.
+The built site only: one self-contained `index.html` and a Markdown and HTML knowledge base in `kb/`. The pipeline that builds it (parsing the codebooks and questionnaires, tagging items, comparing skip patterns) is not public.
 
 ## Read before relying on it
 

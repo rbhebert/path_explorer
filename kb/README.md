@@ -8,8 +8,6 @@ Source: ICPSR 36498 (PATH Study public-use files), version V25, and ICPSR 37786 
 
 - Lines that cite a file and page (e.g. `36498-7001-Codebook.pdf p. 186`) restate the documentation.
 - `[model tag]`: assigned by a Claude model reading item text (product/topic codes, skip-change types and their one-line descriptions). Useful for finding items; check the codebook before relying on it.
-- Facts in study_design.md were extracted by a Claude model with a verbatim quote; only facts whose quote
-  was found on the cited page by a text search are listed.
 
 ## What is and is not covered
 
@@ -19,7 +17,7 @@ Source: ICPSR 36498 (PATH Study public-use files), version V25, and ICPSR 37786 
   those comparisons are listed with the items, marked (special collection), and counted separately.
 - The annotated instruments (instrument ASK text, skip errors, data errors) cover Waves 1-8 only.
 - No geography below the national level, and some questionnaire items, are withheld from the
-  public-use files; see excluded_and_outliers.md and study_design.md (restricted_use).
+  public-use files; see excluded_and_outliers.md.
 
 ## Naming conventions
 
@@ -42,7 +40,6 @@ Source: ICPSR 36498 (PATH Study public-use files), version V25, and ICPSR 37786 
 | products/<code>.md | Per product overview: coverage by survey and wave, topic domains, brand variables, withheld items |
 | products/<code>_items.md | Per product: every item by topic domain (waves, variable name, valid N, codebook page) |
 | products/<code>_skip_patterns.md | Per product: who was asked each item and how that changed between waves |
-| study_design.md | Design, weights, linking, response and nonresponse facts with page and quote |
 | skip_patterns.md | How skip patterns were compared, change counts, and skip and data errors noted in the annotated instruments |
 | brands.md | Tobacco Brand and Product Guide summary |
 | excluded_and_outliers.md | Items withheld from the public-use files, and variables with coded outliers |
